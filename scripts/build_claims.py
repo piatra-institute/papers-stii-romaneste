@@ -41,7 +41,7 @@ def other(cid, kind, para, rationale):
 ABS = "is quoted as proof that Romanians always called themselves Romans, dated to a journey"
 CLAIM = "In this set the question is first recorded in Latin"
 PRIOR = "The texts themselves are known."
-CORR = "The catalogue corrects five points in common retellings"
+CORR = "The catalogue corrects six points in common retellings"
 CONTEXT = "Three texts bear on the witnesses without recording the question."
 
 
@@ -76,7 +76,7 @@ SPECS = [
     other("claim-statement", "interpretation", CLAIM,
           "Restates findings argued witness by witness: recension after July 1570 (Gullino; Della Valle pp. 13-14); Junimea's 1866 preface (Maiorescu); Nicholas's text in the 1470s. 'First' means first in the set."),
     other("prior-work", "interpretation", PRIOR,
-          "Positions the paper: Holban 1968 (pp. 243-244, 317-318, 395 read), Pop 2000 (read in full), Manea-Grgin 2005 (read), Spoljaric 2019 (abstract), Boia 2001 (identity only). Pop's subject is the sixteenth century. 'One item' is a figure of speech for a single piece of evidence."),
+          "Positions the paper: Armbruster 2012 (p. 182 only), Holban 1968 (pp. 243-244, 317-318, 395 read), Pop 2000 (read in full), Manea-Grgin 2005 (read), Spoljaric 2019 (abstract), Boia 2001 (identity only). Pop's subject is the sixteenth century. 'One item' is a figure of speech for a single piece of evidence."),
     other("def-witness", "definition", "A witness here is a text that records a question about knowing the language",
           "Inclusion criterion of the catalogue; self-name-only texts are context."),
     other("def-dates", "definition", "Each witness has up to three dates",
@@ -164,14 +164,14 @@ SPECS = [
     src("costin-question", "Costin's *De neamul moldovenilor* is the first witness", "giurescu1914", "p. 48",
         "Page image sources/giurescu1914/giurescu1914-p048.png, lines 1-19 and apparatus: 'Rumân LGI' at lines 16 and 24 (three manuscripts L, G, I). 'First' means first in the set to quote the question as evidence about the writer's own people.",
         "Că săvai ne răspundem acmu Moldoveni, iară nu întrebăm: ştii moldoveneşte? ce: ştii româneşte? adecă râmleneşte."),
-    src("costin-giurescu", "Two datings stand against each other.", "giurescu1914", "pp. XVIII, XLI, XLVI, L-LI",
-        "Page images in sources/giurescu1914/: p. XLI (signature as former logofat and the weakened-age passage judged inauthentic; death in 1691), p. XLVI (rejects the writing after the return from Poland, 1686-91), pp. L-LI ('cartea dintâi', first book; 1673-74: 1673, 74; Kogalniceanu 1852), p. XVIII (oldest known copy 25 July 1713). Two datings. Wolf a century later (about 1780). Costin sets the old general name above a regional one.",
+    src("costin-giurescu", "Two datings stand against each other.", "giurescu1914", "pp. XIII, XVII, XLI, XLVI, L-LI",
+        "Page images in sources/giurescu1914/: p. XLI (signature as former logofat and the weakened-age passage judged inauthentic; death in 1691), p. XLVI (rejects the writing after the return from Poland, 1686-91), pp. L-LI ('cartea dintâi', first book; 1673-74: 1673, 74; Kogalniceanu 1852), pp. XIII and XVII (oldest known copy 25 July 1713). Two datings. Wolf a century later (about 1780). Costin sets the old general name above a regional one.",
         "Alcătuirea cărţii De neamul Moldovenilor trebue pusă, cred, prin anii 1673—74."),
     src("costin-cartojan", "Two datings stand against each other.", "cartojan1980", "pp. 298-299",
         "Read the Internet Archive text pp. 298-299: Italian bishop identified by Panaitescu as Vito Pilluzo, bishop of Buzau only in 1679, so written after the return from Polish exile, after 1686; signature 'carele am fost logofăt mare în Moldova': great logofat in 1677, removed early 1678, restored, lost in 1684, so after 1678 and very probably after 1684; aged 52 in 1686; 'pînă la această vîrstă acum şi slăbită'.",
         "dovedesc cá opera a fost scrisă după întoarcerea din exilul polon, adică după 1686"),
-    src("costin-armbruster", "Two datings stand against each other.", "armbruster2012", "p. 181 and n. 129",
-        "Read p. 181 of the 2012 edition (Internet Archive text): 'la bătrânețe, Miron Costin a reușit să redacteze scrierea despre originea neamului său', n. 129 citing Panaitescu's Opere pp. 403-408 (not inspected).",
+    src("costin-armbruster", "Two datings stand against each other.", "armbruster2012", "p. 182 and n. 129",
+        "Read p. 182 of the 2012 edition (Internet Archive text): 'la bătrânețe, Miron Costin a reușit să redacteze scrierea despre originea neamului său', n. 129 citing Panaitescu's Opere pp. 403-408 (not inspected).",
         "la bátránete, Miron Costin a reuşit să redacteze scrierea despre originea neamului său"),
     # Cantemir
     src("cantemir-dating", "Cantemir, prince of Moldavia, repeats the argument", "tarnauceanu2019", "p. 151 n. 2",
@@ -187,8 +187,11 @@ SPECS = [
           "Locators of Pavel 2018 cited in prose (pp. 30, 1437, 1439) and the anthology's descriptions (first printed grammar; fifth dialogue; first line; first edition). Labels only: the anthology is cited but not bound as a source claim because it is not reachable for independent review."),
     date("elementa-1780", "appeared at Vienna in 1780", "elementa", "first_print", 1780),
     src("elementa-1805", "The first printed grammar of Romanian", "sincai1805", "p. 108",
-        "Read the scan of the 1805 edition p. 108: 'Shtíi Domniea taá Romanéſte?' (long s rendered as s) and the same Latin gloss; edition of 1805.",
-        "Shtíi Domniea taá Romanéste? Callesne Dominatio tua Daco-Romanice?"),
+        "Read the scan of the 1805 edition p. 108: 'Shtíi Domniea taá Românéſte ?' and 'Callesne Dominatio tua Daco-Romanice ?' (lowercase tua; the 1780 print has Tua); edition of 1805.",
+        "Shtíi Domniea taá Românéſte ? Callesne Dominatio tua Daco-Romanice ?"),
+    src("elementa-1780-scan", "The first printed grammar of Romanian", "micu1780", "p. 98",
+        "Read the BCU Cluj DSpace scan (PDF page 109 = p. 98): heading 'ACINCEA VORBIRE / V. DIALOGUS' (fifth dialogue), 'Un nermernic intreaba delá un cetatián unde ſede cutáre', first line 'Scii Domniea taa Romaneſce ?', Latin 'Callesne Dominatio Tua Daco-Romanice ?', answer 'Sciu, quaci ? ſáu dora ái ávere cevá deá mi poruncire ?'. Printed 1780; first edition.",
+        "Scii Domniea taa Romaneſce ? Callesne Dominatio Tua Daco-Romanice ? Sciu, quaci ? ſáu dora ái ávere cevá deá mi poruncire ?"),
     other("elementa-scope", "interpretation", "The dialogue records no encounter.",
           "The two Transylvanian scholars are Micu and Sincai; the reading of their intent is an inference from the dialogue's setting."),
     # Wolf
@@ -240,11 +243,11 @@ SPECS = [
     src("corr-bogrea", CORR, "bogrea1923", "p. 369",
         "Bogrea p. 369 cites Sabbadini 1915; Bogrea reprinted the passage in 1923."),
     other("corr-list", "interpretation", CORR,
-          "Five corrections, each argued above (first printed dates as established in the catalogue): Della Valle not a record of 1532, surviving text after July 1570, Pop's 1545 from Holban's 'after 1545'; Nicholas 1472-73 (1472, 73) printed in extract 1915 and by Bogrea 1923; Vrancic unrevised and in print by 1798 (Kovachich); Cantemir unavailable to nineteenth-century readers; Junimea 1866 orthography; Costin usually dated 1686-91 (1686, 91; Cartojan) against Giurescu's 1673-74 (1673, 74)."),
+          "Six corrections, each argued above (first printed dates as established in the catalogue): Della Valle not a record of 1532, surviving text after July 1570, Pop's 1545 from Holban's 'after 1545'; Nicholas 1472-73 (1472, 73) printed in extract 1915 and by Bogrea 1923; Vrancic unrevised and in print by 1798 (Kovachich); Cantemir unavailable to nineteenth-century readers; Junimea 1866 orthography; Costin usually dated 1686-91 (1686, 91; Cartojan) against Giurescu's 1673-74 (1673, 74)."),
     src("corr-pop", CORR, "pop2000", "p. 48", "Pop's table p. 48 gives Della Valle as '(? - 1545)'; Holban 1968 p. 317 has 'după 1545', after 1545."),
     # When and why
-    src("why-debate", "The question appears in the record in the 1470s", "pop2000", "p. 45",
-        "Pop pp. 39-45 surveys fifteenth- and sixteenth-century Italian authors on Romanian origin; p. 45 on Della Valle and Andronico. The 1470s is the decade of Nicholas's text (1472-73). Costin and Cantemir argue the true general name is the Roman one."),
+    src("why-debate", "The question appears in the record in the 1470s", "pop2000", "p. 40",
+        "Pop p. 40: by 1500 the Italians already had a tradition on the Roman origin of the Romanians (Poggio, Biondo, Piccolomini, Nicholas of Modrus), the fifteenth-century debate. The 1470s is the decade of Nicholas's text (1472-73). Costin and Cantemir argue the true general name is the Roman one."),
     other("why-conditions", "interpretation", "The conditions of its being asked are visible in the same texts.",
           "First condition: the general self-name rendered with Roma-family words (Romanus, Romei, Român/Rumân, rumenește) in the texts quoted, alongside regional names (Moldoveni in Costin p. 48; moldovenește in Wolf p. 179). Second condition: encounters with strangers (cum ignotis congressi; alienigena; nemernic; Wolf as newcomer)."),
     other("why-did", "interpretation", "What the question did follows from those two conditions.",
@@ -267,7 +270,7 @@ SPECS = [
           "Restates the Maiorescu 1866 preface and the catalogue from the 1470s (Nicholas 1472-73); 1860 is the date in the question as posed."),
     other("data-2", "definition", "The frozen witness table, the counting code", "Two volumes of 1805 (Wolf; Sincai's Elementa) and two of 1914 (Giurescu; Veress) are listed."),
     other("data-1", "definition", "The frozen witness table, the counting code",
-          "Lists the editions inspected: Kovachich 1798, Armbruster 2012 (p. 181), Cartojan (pp. 298-299), Vrancic and Della Valle 1857, Giurescu 1914, Bogrea 1923, Wolf 1805, Sincai 1805, Veress 1914, Picot 1878, Maiorescu 1866, Eperjessy 1944, Manuscriptum 1976, Holban 1968, Pavel 2018."),
+          "Lists the editions inspected: Kovachich 1798, Armbruster 2012 (p. 182), Elementa 1780, Cartojan (pp. 298-299), Vrancic and Della Valle 1857, Giurescu 1914, Bogrea 1923, Wolf 1805, Sincai 1805, Veress 1914, Picot 1878, Maiorescu 1866, Eperjessy 1944, Manuscriptum 1976, Holban 1968, Pavel 2018."),
 ]
 
 

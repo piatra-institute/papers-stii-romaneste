@@ -11,21 +11,21 @@ All source claims in `claims.yaml` are `verified: false`; an independent reviewe
 | gullino1986 | Treccani DBI web text | Dandolo's Trent mission and death date. |
 | vrancic1857 | Seed scan and OCR, pp. XII, 120, 126, 134-135 | Quotations; Szalay's mention of Kovachich (checked against Kovachich 1798). |
 | vrancic1944 | Full PDF (szovegtar.iti.mta.hu) | Biography and death pp. III-IV; dating and draft status p. VI; §87 p. 38. |
-| pop2000 | Full PDF (BCU Cluj dspace) | Survey p. 45; table p. 48. Bibliographic data from the dspace record (Revue roumaine d'histoire 39, 1-4, 39-49). |
-| armbruster2012 | Internet Archive text of the 2012 2nd edition, p. 181 and n. 129 only | Costin's dating to his old age following Panaitescu; otherwise cited for its scope, not read in full. |
+| pop2000 | Full PDF (BCU Cluj dspace) | Fifteenth-century background p. 40; table p. 48. Bibliographic data from the dspace record (Revue roumaine d'histoire 39, 1-4, 39-49). |
+| armbruster2012 | Internet Archive text and page images of the 2012 2nd edition, p. 182 and n. 129 only | Costin's dating to his old age following Panaitescu; named in the prior-work paragraph only at that depth. |
 | kovachich1798 | Internet Archive scan of vol. 2: contents list, page images pp. 89, 98 | First printing of Vrančić's De situ fragment (from p. 82). |
 | veress1914 | Internet Archive text, No. 203, pp. 242-243 | Andronico's letter, date and wording; Veress's note on the 1903 printing. |
 | holban1968 | Internet Archive text of vol. 1, pp. 243-244, 317-318, 395 | Andronico's copy and dependence on Vrančić; Della Valle's dates and recensions; Vrančić's 1549 letter. Scan of a copyrighted edition, used for reading only. |
 | panaitescu1958 | OpenLibrary record only | Cited, as edited by Panaitescu, as the edition whose dating Armbruster and Cartojan report; pp. 403-408 not inspected. |
 | boia2001 | Crossref record (DOI) only | Thesis cited for its known content; text not inspected; no source claim bound. |
 | picot1878 | Archive.org djvu text and page images n42, n44 | Dating and publication history pp. XI, XIV-XV; Cyrillic passage pp. 10, 12 transliterated by us. |
-| giurescu1914 | Seed scan; page images of pp. XVIII, XLI, XLVI, XLIX, L, LI and 48 copied to `sources/giurescu1914/` (public domain) | Quotation, apparatus, Giurescu's dating and his rejection of the later dating. Cited as edited by Giurescu. |
+| giurescu1914 | Seed scan; page images of pp. XIII, XVII, XLI, XLVI, XLIX, L, LI and 48 copied to `sources/giurescu1914/` (public domain) | Quotation, apparatus, Giurescu's dating and his rejection of the later dating. Cited as edited by Giurescu. |
 | cartojan1980 | Internet Archive text, pp. 298-299 | The reasons for dating Costin's work after 1686 (Panaitescu's bishop identification, the logofăt signature, Costin's age). |
-| cantemir1976 | *Manuscriptum* 3/1976 PDF (bibliotecadeva.ro), pp. 23-24 | Latin text, folio, editor's note. Cited in prose only; not bound as a source claim because the reviewer could not reach it. |
+| cantemir1976 | Issue PDF (203 pages) retrieved by the author on 2 December 2026 from https://www.bibliotecadeva.ro/periodice/manuscriptum/1976/manuscriptum_1976_03.pdf; pp. 23-24 read | Latin text, folio, editor's note. The independent reviewer could not reach this file, so it is cited in prose only and not bound as a source claim. |
 | tarnauceanu2019 | Full PDF (diacronia.ro) | Dating and publication history p. 151 n. 2. |
-| micu1780 | Not inspected directly | Cited through Pavel 2018, which transcribes the 1780 edition. |
-| sincai1805 | Seed scan, p. 108 image | 1805 form of the dialogue. Publisher and place taken from Pavel's note (p. 1437) and the title page facsimile. |
-| pavel2018 | Full PDF (inst-puscariu.ro) | Dialogue p. 30; notes pp. 1437, 1439. Cited in prose only; not bound as a source claim because the reviewer could not reach it; the 1780 date is bound to the frozen table. |
+| micu1780 | BCU Cluj DSpace scan (https://dspace.bcucluj.ro/handle/123456789/12482), PDF page 109 = p. 98 | Fifth dialogue: the question, the Latin gloss and the answer, quoted from the 1780 print. |
+| sincai1805 | Seed scan, p. 108 image | 1805 form of the dialogue, transcribed with long s and circumflex; the Latin has lowercase tua where 1780 has Tua. |
+| pavel2018 | Volume PDF (1728 pages) retrieved by the author on 2 December 2026 from https://ebib.inst-puscariu.ro/bibliotecadigitala/editiicritice/pdf/Scoala-Ardeleana_Vol-02.pdf; pp. 30, 1437, 1439 read | Editorial notes on the 1780 and 1805 editions. The independent reviewer could not reach this file (only a brochure at another address), so it is cited in prose only and not bound as a source claim; the 1780 dialogue is now bound to the 1780 scan. |
 | wolf1805 | Seed scan, pp. VII-VIII, 179 (images) | Exchange and residence dates. Fraktur read by eye. |
 | maiorescu1866 | Archive.org text of the Library of Congress copy | Preface first sentence. Page of the preface unnumbered; cited as Prefață. |
 | theodoropoulos2021 | Full PDF (Cambridge open access) | pp. 25, 40 on the term "Byzantine" and Wolf. |
@@ -33,4 +33,4 @@ All source claims in `claims.yaml` are `verified: false`; an independent reviewe
 
 Transcription notes: long s is rendered as s; superscript abbreviations in Della Valle's dedication are expanded only in the claims notes; Ureche is transliterated from Picot's Cyrillic. No reference titles contain arrows or other glyphs outside the build fonts.
 
-Absences (facts about this search): Andronico's manuscript and the 1903 Történelmi Tár printing were not inspected (Veress's text was); Panaitescu's editions of Costin and Ureche were not inspected; no primary for the 1866 constitution naming the state *România* was inspected; Armbruster was read only at p. 181 and Boia not at all; Isopescu 1929 was not consulted.
+Absences (facts about this search): Andronico's manuscript and the 1903 Történelmi Tár printing were not inspected (Veress's text was); Panaitescu's editions of Costin and Ureche were not inspected; no primary for the 1866 constitution naming the state *România* was inspected; Armbruster was read only at p. 182 and Boia not at all; Isopescu 1929 was not consulted.

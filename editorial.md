@@ -44,6 +44,14 @@ The emblem is a nineteenth-century construction (Boia). The paper accepts this f
 | F7 Armbruster | Removed from the prior-work and debate sentences; kept only for p. 181 and n. 129. |
 | Minors | German count bound; 7 and 1780 in the introduction and the Boia paragraph bound as computations; editors sentence corrected (Kovachich 1798 for Vrančić, Kogălniceanu for Costin); em-dash removed; sources.md pp. 13-60; Giurescu and Panaitescu cited as editors; audit now counts occurrences per sentence and computation passages are single sentences. |
 
+## Closure round 2 (Gemini 4)
+
+| Item | Fix |
+|---|---|
+| Locators | Armbruster p. 182 (not 181) and named in prior work at that depth; Giurescu 25 July 1713 copy at pp. XIII and XVII (images replaced); Pop's fifteenth-century debate at p. 40. |
+| Elementa | 1805 transcribed exactly ("Shtíi Domniea taá Românéſte ?", lowercase tua); 1780 print inspected on BCU Cluj DSpace (p. 98) and cited directly. |
+| Counts and provenance | "six points" in Corrections; sources.md gives the exact URLs and retrieval date of the Manuscriptum and Pavel PDFs, which the author read and the reviewer could not reach; Panaitescu still disclosed as not inspected. |
+
 ## Decisions
 
 - The seed draft was treated as leads only.

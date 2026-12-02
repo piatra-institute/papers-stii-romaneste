@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "references_sha256": "f5f94c6e80b8b98cb9a8dfd9b74e3de9fb9bceddfa5f32af0d71e92aca5417ca",
+  "references_sha256": "56761ad803039babb64191c28407889b6d230f68a2b6cd436dc9fd928f208f9c",
   "bibliography_inputs": {
-    "references.yaml": "f5f94c6e80b8b98cb9a8dfd9b74e3de9fb9bceddfa5f32af0d71e92aca5417ca"
+    "references.yaml": "56761ad803039babb64191c28407889b6d230f68a2b6cd436dc9fd928f208f9c"
   },
   "entries": [
     {
@@ -11,7 +11,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:36:55.593858+00:00",
+      "fetched_at": "2026-12-02T20:26:43.741201+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -45,7 +45,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:36:56.152491+00:00",
+      "fetched_at": "2026-12-02T20:26:44.301799+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -127,7 +127,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-02T19:36:56.904866+00:00",
+      "fetched_at": "2026-12-02T20:26:45.126441+00:00",
       "record_sha256": "4946dbec03159f86a95ff96acf2e1c10070d8e6eab84dd47a42f66239ab9bc00",
       "suggestions": [],
       "message": "identity matches"
@@ -138,7 +138,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:36:57.399400+00:00",
+      "fetched_at": "2026-12-02T20:26:45.644689+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -172,7 +172,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:36:57.821867+00:00",
+      "fetched_at": "2026-12-02T20:26:46.235538+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -206,7 +206,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:36:58.290832+00:00",
+      "fetched_at": "2026-12-02T20:26:46.724870+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -240,7 +240,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:36:59.928744+00:00",
+      "fetched_at": "2026-12-02T20:26:49.385963+00:00",
       "record_sha256": null,
       "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
@@ -252,7 +252,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:00.680151+00:00",
+      "fetched_at": "2026-12-02T20:26:49.897323+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -286,7 +286,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:01.535555+00:00",
+      "fetched_at": "2026-12-02T20:26:50.447593+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -320,7 +320,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:02.705060+00:00",
+      "fetched_at": "2026-12-02T20:26:50.989224+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -354,7 +354,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:03.893809+00:00",
+      "fetched_at": "2026-12-02T20:26:51.550317+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -388,31 +388,9 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:04.664165+00:00",
+      "fetched_at": "2026-12-02T20:26:53.040780+00:00",
       "record_sha256": null,
-      "suggestions": [
-        {
-          "DOI": "10.5682/9786062814908",
-          "title": [
-            "Petru Emanoil Efesiu si importanta operei sale pentru muzica bisericeasca de traditie bizantina din Tarile Romane"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.2307/1873032",
-          "title": [
-            "Tarile Romane in contextul politic international (1621-1672)"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.2307/1867326",
-          "title": [
-            "Traditia politica bizantina in tarile romane in secolele XVI-XVIII"
-          ],
-          "registry": "Crossref"
-        }
-      ],
+      "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -422,7 +400,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:05.306697+00:00",
+      "fetched_at": "2026-12-02T20:26:53.600192+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -505,7 +483,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-02T19:37:05.921356+00:00",
+      "fetched_at": "2026-12-02T20:26:54.152139+00:00",
       "record_sha256": "a808b0718f9c2f4d98768adbceb2e9cbe6e741f21354ecdffcfb8d195e20a66a",
       "suggestions": [],
       "message": "identity matches"
@@ -516,7 +494,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:06.399500+00:00",
+      "fetched_at": "2026-12-02T20:26:54.653490+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -550,9 +528,33 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:08.109340+00:00",
+      "fetched_at": "2026-12-02T20:26:55.141412+00:00",
       "record_sha256": null,
-      "suggestions": [],
+      "suggestions": [
+        {
+          "DOI": "10.31261/flpi.2020.02.12",
+          "title": [
+            "Miron Costin – cronista e poeta",
+            "Miron Costin – Chronicler and Poet",
+            "Miron Costin – cronista e poeta [Miron Costin – kronikarz i poeta]"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.17684/i7a105ro",
+          "title": [
+            "„Au greșit” în Iv, 4, 11; de ce nu și în Pv, 30, 30? Implicit, despre limite filologice și acceptarea lor"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.5682/9786062808167",
+          "title": [
+            "Sarbatorile Sfintilor. Istoricitatea, semnificatia si importanta lor liturgica, religioasa si etnografica"
+          ],
+          "registry": "Crossref"
+        }
+      ],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -562,31 +564,9 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:08.603833+00:00",
+      "fetched_at": "2026-12-02T20:26:59.329313+00:00",
       "record_sha256": null,
-      "suggestions": [
-        {
-          "DOI": "10.17684/i5a68ro",
-          "title": [
-            "Note despre numele proprii în traducerile românești din secolul al XVIII-lea ale Vieții lui Petru (de Antonio Catiforo)"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.52846/scol.2024.1-2.08",
-          "title": [
-            "Nume de familie derivate din numele anotimpurilor, ale lunilor și ale  zilelor"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.55201/ezdd8994",
-          "title": [
-            "Anotimpuri ale mortii. Date despre o metoda arheologico-astronomica pentru studierea riturilor funerare antice / Seasons of Death. Towards an Archaeological-Astronomical Method for Studying Ancient Burial Rites"
-          ],
-          "registry": "Crossref"
-        }
-      ],
+      "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -596,7 +576,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:09.044649+00:00",
+      "fetched_at": "2026-12-02T20:26:59.780972+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -630,9 +610,31 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:10.292285+00:00",
+      "fetched_at": "2026-12-02T20:27:00.234881+00:00",
       "record_sha256": null,
-      "suggestions": [],
+      "suggestions": [
+        {
+          "DOI": "10.1163/9789004525863-cp093518",
+          "title": [
+            "ELEMENTA SYRIACAE LINGUAE PRIMA"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1163/9789004525863-cpo-a0854eleme",
+          "title": [
+            "ELEMENTA SYRIACAE LINGUAE PRIMA"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1163/9789004525863_cpo_cp093518",
+          "title": [
+            "ELEMENTA SYRIACAE LINGUAE PRIMA"
+          ],
+          "registry": "Crossref"
+        }
+      ],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -642,7 +644,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:11.118571+00:00",
+      "fetched_at": "2026-12-02T20:27:00.849217+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -676,7 +678,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:12.240397+00:00",
+      "fetched_at": "2026-12-02T20:27:03.412039+00:00",
       "record_sha256": null,
       "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
@@ -688,7 +690,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:12.965407+00:00",
+      "fetched_at": "2026-12-02T20:27:03.896451+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -722,7 +724,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:13.625992+00:00",
+      "fetched_at": "2026-12-02T20:27:04.599111+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -805,7 +807,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-02T19:37:14.260291+00:00",
+      "fetched_at": "2026-12-02T20:27:05.179729+00:00",
       "record_sha256": "33f7abdf4715643cedd04011d41642ef62eb42171e8ae479df07ae91ae7a0d19",
       "suggestions": [],
       "message": "identity matches"
@@ -864,7 +866,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-02T19:37:14.986522+00:00",
+      "fetched_at": "2026-12-02T20:27:05.772541+00:00",
       "record_sha256": "4d1d7e7e948002c2c73e8088913d473ddc1a21fc9cd810c5ffe2451beef80fec",
       "suggestions": [],
       "message": "different fields: volume, issue"
@@ -875,7 +877,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T19:37:15.407349+00:00",
+      "fetched_at": "2026-12-02T20:27:06.284158+00:00",
       "record_sha256": null,
       "suggestions": [
         {

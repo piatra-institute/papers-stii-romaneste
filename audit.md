@@ -11,3 +11,7 @@ Addressed referee findings F1-F9 (table in `editorial.md`). Inspected Kovachich 
 ## 2026-12-02: closure round 1
 
 Split multi-fact row claims, removed claims on unreachable sources (Manuscriptum 1976, Pavel 2018), added Giurescu page images under `sources/giurescu1914/`, added Cartojan 1980 pp. 298-299 for the Costin dating, removed unread Armbruster citations, and made the numeral audit count each occurrence (computation passages are now single sentences). Added per-witness dates to the results and re-recorded run `catalogue`. 115 claims; audit 0 unbound. Rebuilt and inspected the PDF.
+
+## 2026-12-02: closure round 2
+
+Fixed locators (Armbruster p. 182, Giurescu pp. XIII and XVII, Pop p. 40), replaced the Giurescu p. XVIII image with pp. XIII and XVII, transcribed the 1805 dialogue exactly, inspected and cited the 1780 Elementa scan (BCU Cluj, p. 98), corrected the corrections count to six, and stated the provenance of the Manuscriptum and Pavel PDFs. 116 claims; audit 0 unbound; rebuilt and inspected the changed pages.
