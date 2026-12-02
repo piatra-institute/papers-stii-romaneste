@@ -6,8 +6,8 @@ Roman numeral of two or more letters elsewhere (regnal numbers, pages), and any 
 thousand, million, first to twentieth, once, twice, single, double, half, century words with an
 ordinal prefix are caught through the ordinal).
 
-A token is bound when some claim in claims.yaml has a passage that contains the token's whole
-sentence (or table row) and either
+Every occurrence is checked separately: each occurrence of a token in a sentence must be bound by a
+distinct claim whose passage contains that whole sentence (or table row), and that claim either
   (a) is a computation whose evidence.reported equals the token, or
   (b) is a source, definition, interpretation or assumption claim whose locator, quote,
       verification_note, units, conditions or rationale contain the token as a whole token.
@@ -107,21 +107,31 @@ def main() -> int:
                 continue
             ns = norm(sent)
             covering = [c for c, p in cl if ns in p]
+            used: set[str] = set()
             for t in toks:
+                # Each occurrence must be consumed by a distinct covering claim: a repeated numeral
+                # in one sentence needs as many bindings as occurrences, and a claim bound to a
+                # neighbouring sentence cannot cover it (computation passages are single sentences).
                 how = None
                 for c in covering:
                     ev = c.get("evidence") or {}
+                    if (c["id"], t) in used:
+                        continue
                     if c["kind"] in ("computation", "empirical") and norm(ev.get("reported", "")) == t:
                         how = f"computation {c['id']}"
+                        used.add((c["id"], t))
                         break
                 if how is None:
                     for c in covering:
+                        if (c["id"], t) in used:
+                            continue
                         ev = c.get("evidence") or {}
                         fields = [c.get("rationale", "")] + [ev.get(k, "") for k in
                                   ("locator", "quote", "verification_note", "units", "conditions")]
                         if c["kind"] in ("source", "definition", "interpretation", "assumption") and \
                                 any(t in field_tokens(f) for f in fields):
                             how = f"{c['kind']} {c['id']}"
+                            used.add((c["id"], t))
                             break
                 rows.append(("body", t, how or "UNBOUND", sent[:90]))
                 if how is None:

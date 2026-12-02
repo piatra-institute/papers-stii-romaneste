@@ -1,54 +1,111 @@
 {
-  "n_rows": 10,
-  "n_early_witnesses": 9,
-  "question": {
-    "n": 7,
-    "in_romanian_words": 5,
-    "latin_only": 2,
-    "insiders": 3,
-    "outsiders": 4,
-    "by_remove": {
-      "constructed": 1,
-      "heard": 1,
-      "reported": 5
-    }
-  },
-  "self_name": {
-    "n": 5
-  },
+  "n_witnesses": 7,
+  "in_romanian_words": 5,
+  "latin_only": 2,
+  "insiders": 3,
+  "outsiders": 4,
   "by_remove": {
     "constructed": 1,
-    "copied": 1,
     "heard": 1,
-    "reported": 6
+    "reported": 5
   },
   "by_report_language": {
     "German": 1,
     "Italian": 1,
-    "Latin": 4,
-    "Romanian": 3
+    "Latin": 3,
+    "Romanian": 2
+  },
+  "dates": {
+    "nicholas": {
+      "text_date_min": 1472,
+      "text_date_max": 1473,
+      "first_print": 1915,
+      "event_date": null
+    },
+    "vrancic": {
+      "text_date_min": 1538,
+      "text_date_max": 1573,
+      "first_print": 1798,
+      "event_date": null
+    },
+    "dellavalle": {
+      "text_date_min": 1570,
+      "text_date_max": null,
+      "first_print": 1857,
+      "event_date": 1532
+    },
+    "costin": {
+      "text_date_min": 1673,
+      "text_date_max": 1691,
+      "first_print": 1852,
+      "event_date": null
+    },
+    "cantemir": {
+      "text_date_min": 1714,
+      "text_date_max": 1716,
+      "first_print": 1976,
+      "event_date": null
+    },
+    "elementa": {
+      "text_date_min": 1780,
+      "text_date_max": 1780,
+      "first_print": 1780,
+      "event_date": null
+    },
+    "wolf": {
+      "text_date_min": 1797,
+      "text_date_max": 1805,
+      "first_print": 1805,
+      "event_date": 1780
+    }
   },
   "print_gap_years": {
-    "cantemir": 260,
-    "costin": 178,
-    "dellavalle": 287,
-    "elementa": 0,
-    "nicholas": 442,
-    "ureche": 195,
-    "wolf": 0
+    "nicholas": {
+      "min": 442,
+      "max": 443
+    },
+    "vrancic": {
+      "min": 225,
+      "max": 260
+    },
+    "dellavalle": {
+      "min": null,
+      "max": 287
+    },
+    "costin": {
+      "min": 161,
+      "max": 179
+    },
+    "cantemir": {
+      "min": 260,
+      "max": 262
+    },
+    "elementa": {
+      "min": 0,
+      "max": 0
+    },
+    "wolf": {
+      "min": 0,
+      "max": 8
+    }
   },
-  "question_print_gap": {
-    "n_dated": 6,
-    "n_undated": 1,
-    "n_at_least_century": 4,
-    "n_printed_at_composition": 2,
-    "max_years": 442,
-    "earliest_print_year": 1780
-  },
+  "n_gap_at_least_century_certain": 4,
+  "n_gap_at_least_century_possible_only": 1,
+  "n_gap_at_most_decade": 2,
+  "earliest_first_print": 1780,
+  "first_prints_sorted": [
+    1780,
+    1798,
+    1805,
+    1852,
+    1857,
+    1915,
+    1976
+  ],
   "wolf_event_to_print_years": 25,
-  "dellavalle_journey_to_surviving_recension_min_years": 38,
+  "dellavalle_journey_to_recension_min_years": 38,
   "provenance": {
-    "data_sha256": "8268b423a568b0bbb372386db8dd51601e2114b7e2e39ad60903cc86ec431fc2",
+    "data_sha256": "408c1e0e6be0ebd04206a2388b9d0ac72f11e5f3d4a9c9187464174cb460ed8a",
     "python": "3.14.3"
   }
 }

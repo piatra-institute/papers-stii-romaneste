@@ -2,118 +2,134 @@ schema: 1
 coverage: pending
 reviewed_manuscript_sha256: null
 claims:
-- id: abs-n-early
+- id: abs-n
   kind: computation
-  passage: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting each with page or folio from an inspected scan or edition, and counts them from a frozen table in a recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473 that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses with a dated first printing, 4 reached print at least a century after writing; the question
-    first appeared in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument, to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set of texts, not how often anyone asked.'
+  passage: This paper studies a set of 7 texts, from 1472–73 to 1805, that record a question about knowing the language.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /n_early_witnesses
-    reported: '9'
-    scale: 1
-    decimals: 0
-    units: early witnesses in the catalogue
-    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: abs-n-question
-  kind: computation
-  passage: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting each with page or folio from an inspected scan or edition, and counts them from a frozen table in a recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473 that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses with a dated first printing, 4 reached print at least a century after writing; the question
-    first appeared in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument, to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set of texts, not how often anyone asked.'
-  evidence:
-    file: simulation/output/results.json
-    run_id: catalogue
-    pointer: /question/n
+    pointer: /n_witnesses
     reported: '7'
     scale: 1
     decimals: 0
-    units: witnesses recording the question
+    units: witnesses in the set
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: abs-1805
+  kind: computation
+  passage: This paper studies a set of 7 texts, from 1472–73 to 1805, that record a question about knowing the language.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dates/wolf/first_print
+    reported: '1805'
+    scale: 1
+    decimals: 0
+    units: first_print of wolf in the frozen table
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: abs-romanian-words
   kind: computation
-  passage: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting each with page or folio from an inspected scan or edition, and counts them from a frozen table in a recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473 that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses with a dated first printing, 4 reached print at least a century after writing; the question
-    first appeared in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument, to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set of texts, not how often anyone asked.'
+  passage: In this set, 5 texts give the question in Romanian words and 2 only in Latin, and 4 come from outsiders.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question/in_romanian_words
+    pointer: /in_romanian_words
     reported: '5'
     scale: 1
     decimals: 0
-    units: question witnesses giving Romanian words
+    units: witnesses giving the question in Romanian words
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: abs-latin-only
   kind: computation
-  passage: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting each with page or folio from an inspected scan or edition, and counts them from a frozen table in a recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473 that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses with a dated first printing, 4 reached print at least a century after writing; the question
-    first appeared in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument, to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set of texts, not how often anyone asked.'
+  passage: In this set, 5 texts give the question in Romanian words and 2 only in Latin, and 4 come from outsiders.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question/latin_only
+    pointer: /latin_only
     reported: '2'
     scale: 1
     decimals: 0
-    units: question witnesses giving the question only in Latin
+    units: witnesses giving the question only in Latin
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: abs-outsiders
   kind: computation
-  passage: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting each with page or folio from an inspected scan or edition, and counts them from a frozen table in a recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473 that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses with a dated first printing, 4 reached print at least a century after writing; the question
-    first appeared in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument, to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set of texts, not how often anyone asked.'
+  passage: In this set, 5 texts give the question in Romanian words and 2 only in Latin, and 4 come from outsiders.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question/outsiders
+    pointer: /outsiders
     reported: '4'
     scale: 1
     decimals: 0
-    units: question witnesses who were outsiders
+    units: outsider witnesses
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: abs-dated
+- id: abs-n2
   kind: computation
-  passage: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting each with page or folio from an inspected scan or edition, and counts them from a frozen table in a recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473 that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses with a dated first printing, 4 reached print at least a century after writing; the question
-    first appeared in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument, to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set of texts, not how often anyone asked.'
+  passage: Of the 7, 4 were first printed at least 161 years after writing, and the earliest printing is the 1780 grammar, where the question is a model sentence for learners.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question_print_gap/n_dated
-    reported: '6'
+    pointer: /n_witnesses
+    reported: '7'
     scale: 1
     decimals: 0
-    units: question witnesses with a dated first printing
+    units: witnesses in the set
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: abs-century
   kind: computation
-  passage: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting each with page or folio from an inspected scan or edition, and counts them from a frozen table in a recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473 that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses with a dated first printing, 4 reached print at least a century after writing; the question
-    first appeared in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument, to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set of texts, not how often anyone asked.'
+  passage: Of the 7, 4 were first printed at least 161 years after writing, and the earliest printing is the 1780 grammar, where the question is a model sentence for learners.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question_print_gap/n_at_least_century
+    pointer: /n_gap_at_least_century_certain
     reported: '4'
     scale: 1
     decimals: 0
-    units: question witnesses printed at least 100 years after writing
+    units: witnesses whose lower gap bound is at least 100 years
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: abs-1780
+- id: abs-161
   kind: computation
-  passage: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting each with page or folio from an inspected scan or edition, and counts them from a frozen table in a recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473 that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses with a dated first printing, 4 reached print at least a century after writing; the question
-    first appeared in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument, to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set of texts, not how often anyone asked.'
+  passage: Of the 7, 4 were first printed at least 161 years after writing, and the earliest printing is the 1780 grammar, where the question is a model sentence for learners.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question_print_gap/earliest_print_year
+    pointer: /print_gap_years/costin/min
+    reported: '161'
+    scale: 1
+    decimals: 0
+    units: smallest lower gap bound among those 4 (Costin, 1852 minus 1691)
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: abs-1780
+  kind: computation
+  passage: Of the 7, 4 were first printed at least 161 years after writing, and the earliest printing is the 1780 grammar, where the question is a model sentence for learners.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /earliest_first_print
     reported: '1780'
     scale: 1
     decimals: 0
-    units: earliest year of first printing among dated question witnesses
+    units: earliest first-print year in the set
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: abs-1976
+  kind: computation
+  passage: Costin's text is usually dated 1686–91, against Giurescu's 1673–74; Cantemir's was first printed in 1976; Junimea in 1866 sought an orthography for a language these texts had named since the 1470s.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dates/cantemir/first_print
+    reported: '1976'
+    scale: 1
+    decimals: 0
+    units: first_print of cantemir in the frozen table
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: abs-dates
   kind: interpretation
-  passage: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting each with page or folio from an inspected scan or edition, and counts them from a frozen table in a recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473 that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses with a dated first printing, 4 reached print at least a century after writing; the question
-    first appeared in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument, to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set of texts, not how often anyone asked.'
-  rationale: 'Summary of dated findings argued in the body: the journey of 1532 is Della Valle''s (pp. 21-22); 1866 is the date of Maiorescu''s Junimea preface; about 1473 is Manea-Grgin''s dating (p. 110); July 1570 is Dandolo''s death (Gullino), after which the surviving recension was written; 1673 to 1674 is Giurescu''s dating (pp. L-LI); 1976 is the first printing of Cantemir''s text (Tarnauceanu p. 151). ''First'' means first among the witnesses catalogued; ''nineteenth century'' names the period of the retelling being tested. The ''century'' gap is the computed count of witnesses printed at least 100 years after writing.'
+  passage: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to Junimea in the 1860s. This paper studies a set of 7 texts, from 1472–73 to 1805, that record a question about knowing the language. It quotes each from an inspected scan or edition with page or folio, codes its remove from the speakers and the interval between writing and first printing, and counts the set in a recorded run over a frozen table. In this set, 5 texts give the question in Romanian words and 2 only in Latin, and 4 come from outsiders. The earliest is Nicholas of Modruš''s Latin report that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording in the set, survives in a recension written after July 1570, which also explains Pop''s misdating of its author. Of the 7, 4 were first printed at least 161 years after writing, and the earliest printing is the
+    1780 grammar, where the question is a model sentence for learners. Costin''s text is usually dated 1686–91, against Giurescu''s 1673–74; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language these texts had named since the 1470s. Learned writers recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own general name for their language to outsiders, alongside regional names such as *moldovenește*.'
+  rationale: 'Summary of dated findings argued in the body: 1532 is Della Valle''s journey (pp. 21-22); the 1860s and 1866 refer to Junimea and Maiorescu''s 1866 preface; 1472-73 (1472, 73) is Spoljaric''s dating of Nicholas; July 1570 is Dandolo''s death (Gullino); 1686-91 (1686, 91) is the prevailing dating of Costin reported by Cartojan pp. 298-299; 1673-74 (1673, 74) is Giurescu''s; the 1470s is the decade of Nicholas''s text. ''First'' means first in the set; ''first printing'' and ''first printed'' mean the earliest printing established by the sources inspected.'
 - id: wolf-exchange
   kind: source
-  passage: 'In the first days of his residence in Iași, the physician Andreas Wolf, who knew the Romanian of Transylvania, heard people speaking a language he knew and was still asked *Sti moldovenæschte?*, "Can you speak Moldavian?". He answered *Rumenæschte stiu; dare moldovenæschte nustiu*: "I know Romanian, but I do not know Moldavian". He was told it was one language, and he noticed that many words differed from the Romanian he knew in Transylvania [@wolf1805, p. 179]. The exchange contains in small the subject of this paper: a question about competence in a language, put through the name of that language, between people who were not sure what they shared.'
+  passage: 'In the first days of his residence in Iași, the physician Andreas Wolf, who knew the Romanian of Transylvania, heard people speaking a language he knew and was still asked *Sti moldovenæschte?*, "Can you speak Moldavian?". He answered *Rumenæschte stiu; dare moldovenæschte nustiu*: "I know Romanian, but I do not know Moldavian". He was told it was one language, and he noticed that many words differed from the Romanian he knew in Transylvania [@wolf1805, p. 179]. The exchange is a question about competence in a language, put through the name of that language, between people who were not sure what they shared.'
   evidence:
     citation_id: wolf1805
     locator: p. 179
@@ -121,130 +137,239 @@ claims:
     verified: false
     verification_note: 'Read the scan of vol. I p. 179 (Fraktur): Wolf was asked ''Sti moldovenæschte?'' in the first days of his stay in Moldavia, answered that he knew Romanian but not Moldavian, was told it was one (''eine'') language, and noted that many words differed from the Romanian usual in Transylvania. ''First days'' renders ''in den ersten Tagen''.'
     quote: 'Sti moldovenæschte? (Kanst du moldauisch sprechen?) — Ich erwiederte: Rumenæschte stiu; dare moldovenæschte nustiu. (Walachisch kan ich, aber moldauisch kan ich nicht.) — Man sagte mir zwar, daß es eine Sprache sei'
-- id: scope-question
+- id: scope-n
+  kind: computation
+  passage: Its object is a set of 7 texts, from Nicholas of Modruš in 1472–73 to Wolf's book of 1805, that record a question about knowing the language.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /n_witnesses
+    reported: '7'
+    scale: 1
+    decimals: 0
+    units: witnesses in the set
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: scope-1805
+  kind: computation
+  passage: Its object is a set of 7 texts, from Nicholas of Modruš in 1472–73 to Wolf's book of 1805, that record a question about knowing the language.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dates/wolf/first_print
+    reported: '1805'
+    scale: 1
+    decimals: 0
+    units: first_print of wolf in the frozen table
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: scope-def
   kind: definition
-  passage: 'The Romanian question *Știi românește?*, "Do you know Romanian?", is often treated as an emblem. It is quoted as proof that Romanians always called themselves Romans, it is dated to a Venetian journey of 1532, and it is sometimes placed in the 1860s, when the Iași society Junimea is said to have founded the Romanian language. This paper asks a narrower historical question: who recorded the question and the self-name *rumân/român* before the nineteenth century, in what words, at what distance from the speakers, and when those records were written and printed. The answer is a catalogue of dated and located witnesses, each quoted from a scan or a critical edition that was inspected for this paper, with a statement of what each witness can and cannot show.'
-  rationale: 'Defines the scope: the retellings tested are the dating to 1532 (Della Valle''s journey), the placing in the 1860s (Junimea), and the period before the nineteenth century as the window of the catalogue.'
+  passage: The Romanian question *Știi românește?*, "Do you know Romanian?", is often treated as an emblem. It is quoted as proof that Romanians always called themselves Romans, it is dated to a Venetian journey of 1532, and it is sometimes placed in the 1860s, when the Iași society Junimea is said to have founded the Romanian language. This paper asks who recorded the question before Junimea, in what words, at what distance from the speakers, and when those records were written and printed. Its object is a set of 7 texts, from Nicholas of Modruš in 1472–73 to Wolf's book of 1805, that record a question about knowing the language. Each is quoted from a scan or a critical edition inspected for this paper. All counts in the paper describe this set.
+  rationale: 'Defines the object: the texts in the frozen table, from Nicholas (1472-73, Spoljaric) to Wolf''s book. The retellings tested are the dating to 1532 (Della Valle''s journey) and the placing in the 1860s (Junimea).'
+- id: claim-7
+  kind: computation
+  passage: The earliest of the 7 texts to reach print is the grammar of 1780, where the question is a model sentence for learners.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /n_witnesses
+    reported: '7'
+    scale: 1
+    decimals: 0
+    units: witnesses in the set
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: claim-1780
+  kind: computation
+  passage: The earliest of the 7 texts to reach print is the grammar of 1780, where the question is a model sentence for learners.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /earliest_first_print
+    reported: '1780'
+    scale: 1
+    decimals: 0
+    units: earliest first-print year in the set
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: claim-statement
   kind: interpretation
-  passage: 'The claim defended is the following. The question is first recorded around 1473, in Latin, by an outside observer, as a practice of Vlachs meeting strangers; it is first recorded in Romanian words in an Italian narrative whose surviving recension was written after 1570, not in 1532; most of the witnesses stayed in manuscript for centuries, and the question first reached print as a model sentence for learners in a grammar of 1780. The conditions that made the question possible and recordable are plain ones: a self-name heard by outsiders as "Roman", encounters in which a stranger''s competence was uncertain, and learned observers who read the question as evidence of Roman descent. Junimea''s part, on the evidence of its own 1866 statement, was to fix the spelling of a language that these witnesses had named since the fifteenth century.'
-  rationale: 'The thesis restates findings argued witness by witness: about 1473 (Nicholas, Manea-Grgin p. 110); recension after 1570 (Gullino; Della Valle pp. 13-14); 1532 is the journey; 1780 the grammar''s printing (Pavel p. 1437; computed earliest print year); 1866 Junimea''s preface (Maiorescu); ''first'' means first among catalogued witnesses; ''fifteenth century'' refers to Nicholas''s report of about 1473.'
+  passage: In this set the question is first recorded in Latin, by an outside observer, as a practice of Vlachs meeting strangers. It is first recorded in Romanian words in an Italian narrative whose surviving recension was written after July 1570. The earliest of the 7 texts to reach print is the grammar of 1780, where the question is a model sentence for learners. The texts were recorded because learned writers read the question as evidence of Roman descent, and they show it asked in encounters with strangers, where it carried the speakers' own name for their language to outsiders. Junimea's 1866 statement asks for a spelling of a language that the earliest of these texts already named in the 1470s.
+  rationale: 'Restates findings argued witness by witness: recension after July 1570 (Gullino; Della Valle pp. 13-14); Junimea''s 1866 preface (Maiorescu); Nicholas''s text in the 1470s. ''First'' means first in the set.'
 - id: prior-work
   kind: interpretation
-  passage: The closest prior work is the history of the idea of Romanian Romanity written by Adolf Armbruster [@armbruster1972], which gathers foreign and domestic testimonies to the Roman origin of the Romanians, and Ioan-Aurel Pop's survey of sixteenth-century Italian authors, which tabulates what each author says about origin, language and name [@pop2000]. Castilia Manea-Grgin and Luka Špoljarić have studied Nicholas of Modruš and his work in detail [@manea2005; @spoljaric2019]. Lucian Boia's account of the uses of origins in Romanian historical culture is the main statement of the view that continuity claims were shaped by later national projects [@boia2001]. These works treat the question as one item of evidence for an origin. This paper follows the question itself and records, witness by witness, the distance between speaker and page and between writing and print. Several corrections follow from that bookkeeping, including one to the dates given in Pop's table.
-  rationale: Positions the paper against Armbruster (identity verified only), Pop 2000 (read in full), Manea-Grgin 2005 (read), Spoljaric 2019 (identity only) and Boia 2001 (identity only); Pop's title concerns the sixteenth century. 'One' correction refers to Pop's table dates for Della Valle, argued in the Della Valle section.
+  passage: The texts themselves are known. Maria Holban's edition of foreign travellers introduces Della Valle, Tranquillo Andronico and Vrančić with dates and transmission histories [@holban1968]. Ioan-Aurel Pop tabulates what sixteenth-century Italian authors say about origin, language and name [@pop2000], and Castilia Manea-Grgin and Luka Špoljarić have studied Nicholas of Modruš [@manea2005; @spoljaric2019]. Lucian Boia's account of the uses of origins in Romanian historical culture argues that continuity claims were shaped by later national projects [@boia2001]. These works use the question as one item of evidence for an origin. This paper isolates the line of texts that record the question itself, codes each by its remove from the speakers and by the interval between writing and printing, and fixes the date of Della Valle's surviving recension, which explains an error in Pop's table.
+  rationale: 'Positions the paper: Holban 1968 (pp. 243-244, 317-318, 395 read), Pop 2000 (read in full), Manea-Grgin 2005 (read), Spoljaric 2019 (abstract), Boia 2001 (identity only). Pop''s subject is the sixteenth century. ''One item'' is a figure of speech for a single piece of evidence.'
+- id: def-witness
+  kind: definition
+  passage: A witness here is a text that records a question about knowing the language, in any spelling, under any language name, or in translation. Texts that record only the self-name *rumân/român*, or only a claim of Roman descent, are discussed where they bear on a witness but are not coded or counted.
+  rationale: Inclusion criterion of the catalogue; self-name-only texts are context.
 - id: def-dates
   kind: definition
-  passage: 'Each witness has up to three dates: the date of an event it narrates, the date or date range of the surviving text, and the year of first printing. For several witnesses the surviving text is a later recension or copy, and for most the first printing came long after the writing. The distinction matters because a text that stayed in manuscript could not shape the opinions of readers who never saw it.'
-  rationale: 'Three dates per witness: event, surviving text, first printing; defined for the catalogue.'
+  passage: 'Each witness has up to three dates: an event it narrates, the date of the surviving text, and the year of first printing. The date of the surviving text is an interval, and where only a lower limit is known the interval is left open. The gap between writing and printing is therefore a pair of bounds.'
+  rationale: 'Three dates per witness: event, surviving text (an interval, possibly open), first printing; the gap is a pair of bounds.'
 - id: def-conditions
   kind: definition
-  passage: '"Conditions of possibility" is used here in a plain sense: what had to exist for the question to be asked, and what had to exist for it to be written down and to survive. The first set concerns speakers; the second concerns observers, their purposes and the transmission of their texts.'
+  passage: '"Conditions of possibility" means what had to exist for the question to be asked, and what had to exist for it to be written down and to survive. The first set concerns speakers; the second concerns observers, their purposes and the transmission of their texts.'
   rationale: Defines a first set of conditions (speakers) and a second (observers and transmission).
+- id: cat-n
+  kind: computation
+  passage: The table lists the 7 witnesses in order of the date of the surviving text.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /n_witnesses
+    reported: '7'
+    scale: 1
+    decimals: 0
+    units: witnesses in the set
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: row-header
   kind: definition
   passage: '| Witness | Language of report | Remove | Surviving text | First printed |'
-  rationale: Column 'First printed' gives the first printing established by the sources inspected; 'Surviving text' gives the date or range of the text that survives.
-- id: row-nicholas
+  rationale: Column 'First printed' gives the first printing established by the sources inspected; 'Surviving text' gives the interval of writing of the surviving text.
+- id: row-nicholas-date
   kind: source
-  passage: '| Nicholas of Modruš | Latin | reported | about 1473 | extract 1915 |'
+  passage: '| Nicholas of Modruš | Latin | reported | 1472–73 | extract 1915 |'
   evidence:
-    citation_id: manea2005
-    locator: pp. 110, 111 n. 30
+    citation_id: spoljaric2019
+    locator: abstract
+    depth: abstract
+    verified: false
+    verification_note: 'OpenAlex abstract of Spoljaric 2019: De bellis Gothorum ''written in 1472-73'' (1472, 73).'
+- id: row-nicholas-print
+  kind: source
+  passage: '| Nicholas of Modruš | Latin | reported | 1472–73 | extract 1915 |'
+  evidence:
+    citation_id: bogrea1923
+    locator: pp. 369-370
     depth: fulltext
     verified: false
-    verification_note: Manea-Grgin p. 110 dates De bellis Gothorum to about 1473 ('oko 1473'); n. 30 on p. 111 cites Sabbadini 1915 as the article that made the passage known; Bogrea 1923 pp. 369-370 reprints it from Sabbadini 1915.
-- id: row-andronico
+    verification_note: Bogrea p. 369 cites Sabbadini's 1915 article as the printing of the passage (extract 1915) and p. 370 reprints the Latin, a report of a practice.
+- id: row-vrancic-print
   kind: source
-  passage: '| Tranquillo Andronico | Latin | copied | not dated here | not established |'
+  passage: '| Antun Vrančić | Latin | reported | between 1538 and 1573; unrevised draft | 1798 |'
   evidence:
-    citation_id: pop2000
-    locator: p. 45
+    citation_id: kovachich1798
+    locator: pp. 82, 89, 98
     depth: fulltext
     verified: false
-    verification_note: Pop p. 45 quotes 'et nunc se Romanos vocant' citing Armbruster and Holban; no Latin original or dated edition was inspected, so the row records the absence.
-- id: row-vrancic
+    verification_note: 'Kovachich vol. 2 (1798): contents item XIII ''De Situ ... Fragmentum. Farrago indigesta ... p. 82''; Latin text with the question on p. 98. First printing 1798.'
+- id: row-vrancic-dates
   kind: source
-  passage: '| Antun Vrančić | Latin | reported | begun 1538 or the next year; draft | before 1857 |'
+  passage: '| Antun Vrančić | Latin | reported | between 1538 and 1573; unrevised draft | 1798 |'
   evidence:
     citation_id: vrancic1944
-    locator: p. VI; Szalay 1857 p. XII
+    locator: pp. IV, VI
     depth: fulltext
     verified: false
-    verification_note: 'Eperjessy p. VI: Wrancius began the work in 1538 or the next year (''a. 1538. vel proximo''); sections 86-182 of book III unrevised. Szalay 1857 p. XII notes an earlier partial printing by Kovachich, not dated by us; the 1857 edition is therefore the latest possible first printing.'
-- id: row-dellavalle
+    verification_note: 'Eperjessy p. VI: work begun in 1538 or the next year; sections 86-182 of book III unrevised (draft); p. IV: died 15 June 1573.'
+- id: row-dellavalle-text
   kind: source
-  passage: '| Francesco della Valle | Italian | reported | first version by 1563; surviving recension after July 1570 | 1857 |'
+  passage: '| Francesco della Valle | Italian | reported | after July 1570 | 1857 |'
+  evidence:
+    citation_id: dellavalle1857
+    locator: pp. 12-14, 22-23
+    depth: fulltext
+    verified: false
+    verification_note: Nagy 1857 prints the Italian text (pp. 22-23 the question, a reported practice) and the dedication to Pisani (pp. 13-14) calling Dandolo deceased; printed 1857.
+- id: row-dellavalle-1570
+  kind: source
+  passage: '| Francesco della Valle | Italian | reported | after July 1570 | 1857 |'
   evidence:
     citation_id: gullino1986
-    locator: Dandolo entry, career at Trent and death
+    locator: Dandolo entry, death
     depth: fulltext
     verified: false
-    verification_note: 'Gullino: Dandolo reached Trent 24 April 1562 and stayed to the end of the council (1563); died 29 July 1570. Della Valle''s dedication (Nagy 1857 pp. 13-14) sent the first version to Dandolo at Trent and calls him ''di felice memoria''; Nagy printed the text in 1857.'
-- id: row-ureche
+    verification_note: 'Gullino: Dandolo died 29 July 1570, the terminus post quem of the Pisani recension.'
+- id: row-costin-giurescu
   kind: source
-  passage: '| Grigore Ureche | Romanian | reported | 1643 to about 1650 | 1845 |'
-  evidence:
-    citation_id: picot1878
-    locator: pp. XI, XIV
-    depth: fulltext
-    verified: false
-    verification_note: 'Picot p. XI: Ureche could not begin before 1643 and probably died before 1650; p. XIV: Kogalniceanu first published the chronicle in 1845.'
-- id: row-costin
-  kind: source
-  passage: '| Miron Costin | Romanian | reported | 1673 to 1674 (Giurescu) | 1852 |'
+  passage: '| Miron Costin | Romanian | reported | 1673–74 or 1686–91 | 1852 |'
   evidence:
     citation_id: giurescu1914
     locator: pp. L-LI
     depth: fulltext
     verified: false
-    verification_note: 'Giurescu pp. L-LI places the writing in 1673-74 (1673 to 1674); p. LI: first edited by Kogalniceanu in vol. I of the Letopisete, 1852.'
+    verification_note: 'Giurescu pp. L-LI (images in sources/giurescu1914/): writing in 1673-74 (1673, 74); first edition by Kogalniceanu 1852 (p. LI).'
+- id: row-costin-cartojan
+  kind: source
+  passage: '| Miron Costin | Romanian | reported | 1673–74 or 1686–91 | 1852 |'
+  evidence:
+    citation_id: cartojan1980
+    locator: pp. 298-299
+    depth: fulltext
+    verified: false
+    verification_note: 'Cartojan pp. 298-299: written after the return from Polish exile in 1686 and before Costin''s death in 1691 (1686-91: 1686, 91).'
 - id: row-cantemir
   kind: source
-  passage: '| Dimitrie Cantemir | Latin, quoting Romanian | reported | 1714 to 1716 | 1976 |'
+  passage: '| Dimitrie Cantemir | Latin, quoting Romanian | reported | 1714–16 | 1976 |'
   evidence:
     citation_id: tarnauceanu2019
     locator: p. 151 n. 2
     depth: fulltext
     verified: false
-    verification_note: 'Tarnauceanu p. 151 n. 2: De antiquis redacted probably 1714-1716 (1714 to 1716); first published as a feuilleton in Manuscriptum 1976 and 1977.'
-- id: row-elementa
-  kind: source
+    verification_note: 'Tarnauceanu p. 151 n. 2: Latin work redacted probably 1714-1716 (1714, 16); first published in Manuscriptum 1976 and 1977.'
+- id: row-elementa-text
+  kind: computation
   passage: '| Micu and Șincai, *Elementa* | Romanian with Latin | constructed | 1780 | 1780 |'
   evidence:
-    citation_id: pavel2018
-    locator: p. 1437
-    depth: fulltext
-    verified: false
-    verification_note: 'Pavel II p. 1437: published 1780 at Vienna by Kurzböck; the printing is the composition date for this row.'
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dates/elementa/text_date_min
+    reported: '1780'
+    scale: 1
+    decimals: 0
+    units: text_date_min of elementa in the frozen table
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: row-elementa-print
+  kind: computation
+  passage: '| Micu and Șincai, *Elementa* | Romanian with Latin | constructed | 1780 | 1780 |'
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dates/elementa/first_print
+    reported: '1780'
+    scale: 1
+    decimals: 0
+    units: first_print of elementa in the frozen table
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: row-wolf
   kind: source
-  passage: '| Andreas Wolf | German, quoting Romanian | heard | event of 1780; book 1805 | 1805 |'
+  passage: '| Andreas Wolf | German, quoting Romanian | heard | 1797–1805; event of 1780 | 1805 |'
   evidence:
     citation_id: wolf1805
     locator: pp. VII-VIII, 179
     depth: fulltext
     verified: false
-    verification_note: 'Wolf''s preface pp. VII-VIII: first stay in the Moldavian capital from 1780; the encounter (p. 179) happened in the first days of his stay; the book was printed at Hermannstadt in 1805.'
-- id: row-maiorescu
-  kind: source
-  passage: '| Titu Maiorescu for Junimea | Romanian | own usage | 1866 | 1866 |'
+    verification_note: 'Preface pp. VII-VIII: stays from 1780; last stay ended February 1797, so the book was written 1797-1805 (1797 to 1805). Encounter in the first days of his residence (event of 1780).'
+- id: row-wolf-print
+  kind: computation
+  passage: '| Andreas Wolf | German, quoting Romanian | heard | 1797–1805; event of 1780 | 1805 |'
   evidence:
-    citation_id: maiorescu1866
-    locator: title page and Prefață
-    depth: fulltext
-    verified: false
-    verification_note: 'Title page: Iassi, Edițiunea și Imprimeria Societății Junimea, 1866; preface uses ''limbei rumăne''.'
-- id: nicholas-text
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dates/wolf/first_print
+    reported: '1805'
+    scale: 1
+    decimals: 0
+    units: first_print of wolf in the frozen table
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: nicholas-date
   kind: source
-  passage: 'Nicholas, bishop of Modruš, wrote *De bellis Gothorum* about 1473 [@manea2005, p. 110]. In its first book he describes the lands between the Danube and the Dnieper, as far as the Black Sea, as held by the Vlachs, whom he takes for Roman exiles or soldiers. His evidence for their origin is their speech: "quod quamvis Mysorum lingua, quae Illyrica est, omnes utantur, vernaculo tamen sermone hoc est latino haud prorsus obsoleto ab incunabulis loquuntur, et cum ignotis congressi, dum linguae explorant comercium, an Romane loqui norint interrogant" [@manea2005, p. 130]. Although all of them use the Illyrian (Slavonic) language, they speak from the cradle a vernacular that is Latin and not wholly decayed, and when they meet strangers, testing whether they share a language, they ask whether they know how to speak Roman.'
+  passage: 'Nicholas, bishop of Modruš, wrote *De bellis Gothorum* in 1472–73 [@spoljaric2019]; Manea-Grgin dates it to about 1473 [@manea2005, p. 110]. In its first book he describes the lands between the Danube and the Dnieper, as far as the Black Sea, as held by the Vlachs, whom he takes for Roman exiles or soldiers. His evidence for their origin is their speech: "quod quamvis Mysorum lingua, quae Illyrica est, omnes utantur, vernaculo tamen sermone hoc est latino haud prorsus obsoleto ab incunabulis loquuntur, et cum ignotis congressi, dum linguae explorant comercium, an Romane loqui norint interrogant" [@manea2005, p. 130]. Although all of them use the Illyrian (Slavonic) language, they speak from the cradle a vernacular that is Latin and not wholly decayed, and when they meet strangers, testing whether they share a language, they ask whether they know how to speak Roman.'
   evidence:
     citation_id: manea2005
     locator: pp. 110, 130
     depth: fulltext
     verified: false
-    verification_note: Read p. 110 (dating 'oko 1473', about 1473, in the first book's opening on territory) and the Latin appendix p. 130 reproducing Mercati's transcription; English rendering is ours.
+    verification_note: Read p. 110 ('oko 1473', about 1473) and the Latin appendix p. 130 (Mercati's transcription); 'first book' as in Manea-Grgin p. 110. English rendering is ours.
     quote: et cum ignotis congressi, dum linguae explorant comercium, an Romane loqui norint interrogant
+- id: nicholas-date-sp
+  kind: source
+  passage: 'Nicholas, bishop of Modruš, wrote *De bellis Gothorum* in 1472–73 [@spoljaric2019]; Manea-Grgin dates it to about 1473 [@manea2005, p. 110]. In its first book he describes the lands between the Danube and the Dnieper, as far as the Black Sea, as held by the Vlachs, whom he takes for Roman exiles or soldiers. His evidence for their origin is their speech: "quod quamvis Mysorum lingua, quae Illyrica est, omnes utantur, vernaculo tamen sermone hoc est latino haud prorsus obsoleto ab incunabulis loquuntur, et cum ignotis congressi, dum linguae explorant comercium, an Romane loqui norint interrogant" [@manea2005, p. 130]. Although all of them use the Illyrian (Slavonic) language, they speak from the cradle a vernacular that is Latin and not wholly decayed, and when they meet strangers, testing whether they share a language, they ask whether they know how to speak Roman.'
+  evidence:
+    citation_id: spoljaric2019
+    locator: abstract
+    depth: abstract
+    verified: false
+    verification_note: 'OpenAlex abstract: ''written in 1472-73 by Nicholas of Modrus'' (1472, 73).'
 - id: nicholas-transmission
   kind: source
   passage: 'The text survives in a fifteenth-century paper codex in Rome, Codex Corsinianus 43.E.3, where the passage stands on folio 1v. Vasile Bogrea reprinted it in 1923 from Remigio Sabbadini''s article of 1915 and called the codex unpublished; he judged Nicholas a direct witness because the bishop had been sent to Hungary in 1463 and had seen Vlad the Impaler there as a prisoner [@bogrea1923, pp. 369-370]. The two printed transcriptions differ: Bogrea''s reads "lingua quae illyrica est" and adds the gloss "[sc. in ecclesia]", while the text that Manea-Grgin reproduces from Giovanni Mercati reads "Mysorum lingua, quae Illyrica est" [@bogrea1923, p. 370; @manea2005, p. 130].'
@@ -253,70 +378,79 @@ claims:
     locator: pp. 369-370
     depth: fulltext
     verified: false
-    verification_note: 'Read the scan of both pages: Bogrea cites Sabbadini, Atene e Roma XVIII (1915) pp. 83-85; calls the ''Codex Corsinianus 43,E,3'' (sec. XV, fifteenth century) ''inedit''; passage at f. 1v; Nicholas sent to Hungary 1463 by Pius II and saw Vlad as prisoner. Reprinted in 1923.'
+    verification_note: 'Read the scan of both pages: Bogrea cites Sabbadini, Atene e Roma XVIII (1915) pp. 83-85; calls the ''Codex Corsinianus 43,E,3'' (sec. XV, fifteenth century) ''inedit''; passage at f. 1v; Nicholas sent to Hungary 1463 by Pius II and saw Vlad as prisoner. Reprinted in 1923. Two transcriptions compared: Bogrea p. 370 and Manea-Grgin p. 130.'
     quote: este extras din cartaceul inedit „Codex Corsinianus 43,E,3“ (sec. XV)
-- id: nicholas-variants
+- id: nicholas-manea130
   kind: source
   passage: 'The text survives in a fifteenth-century paper codex in Rome, Codex Corsinianus 43.E.3, where the passage stands on folio 1v. Vasile Bogrea reprinted it in 1923 from Remigio Sabbadini''s article of 1915 and called the codex unpublished; he judged Nicholas a direct witness because the bishop had been sent to Hungary in 1463 and had seen Vlad the Impaler there as a prisoner [@bogrea1923, pp. 369-370]. The two printed transcriptions differ: Bogrea''s reads "lingua quae illyrica est" and adds the gloss "[sc. in ecclesia]", while the text that Manea-Grgin reproduces from Giovanni Mercati reads "Mysorum lingua, quae Illyrica est" [@bogrea1923, p. 370; @manea2005, p. 130].'
   evidence:
-    citation_id: bogrea1923
-    locator: p. 370
+    citation_id: manea2005
+    locator: p. 130
     depth: fulltext
     verified: false
-    verification_note: Compared Bogrea p. 370 ('quamvis lingua quae illyrica est omnes utantur [sc. in ecclesia]') with Manea-Grgin p. 130 ('quamvis Mysorum lingua, quae Illyrica est, omnes utantur'). Two transcriptions compared.
+    verification_note: Manea-Grgin p. 130 reproduces Mercati's text with 'Mysorum lingua, quae Illyrica est'.
 - id: nicholas-scope
   kind: interpretation
-  passage: The witness shows that by the 1470s an outside observer described the question as a practice, attached to an encounter with strangers and to a language name that he rendered as "Roman". It cannot show the Romanian words, the frequency of the practice, or who used it; it is a generalization in a humanist argument about descent, and the adverb *Romane* is Nicholas's Latin.
-  rationale: 'Inference from the Latin wording (about 1473, Manea-Grgin p. 110): a generalized report, the 1470s being the decade of composition.'
-- id: andronico
-  kind: source
-  passage: Pop quotes Tranquillo Andronico, a secretary of Alvise Gritti, as saying that the Romanians "et nunc se Romanos vocant", "and now call themselves Romans" [@pop2000, p. 45]. Pop cites Armbruster and the first volume of the Romanian collection of foreign travellers for the passage. Neither the Latin original nor those collections were inspected for this paper, and the search did not find a dated edition of the letter that is usually cited for this phrase. The witness is therefore entered as copied and undated. If the original confirms the quotation, it is an outsider's report of the self-name from the circle of Gritti, whom Della Valle also served.
-  evidence:
-    citation_id: pop2000
-    locator: p. 45
-    depth: fulltext
-    verified: false
-    verification_note: Read Pop p. 45 and nn. 50-51 (Armbruster p. 90; Holban, Calatori, first volume, pp. 246-255). The Latin original was not inspected; one search for a dated edition failed.
-    quote: alleges that Flaccus instituted marriages between Dacians and Romans, the result being the Romanians, who call themselves Romans (... et nunc se Romanos vocant)
+  passage: By the 1470s, then, an outside observer described the question as a practice tied to meetings with strangers and to a language name that he rendered as "Roman". The Romanian words, the frequency of the practice and the identity of its users lie outside the text, which is a generalization in a humanist argument about descent; *Romane* is Nicholas's Latin.
+  rationale: 'Inference from the Latin wording, written 1472-73: the 1470s is the decade of composition.'
 - id: vrancic-context
   kind: source
-  passage: The Dalmatian humanist Antun Vrančić (Antonius Wrancius), raised in Transylvania at the court of his uncle the bishop, began his account of Suleiman's campaign of 1538 in that year or the next and later added a third book on the situation of Transylvania, Moldavia and Wallachia [@vrancic1944, pp. III, VI]. He states that he saw much with his own eyes, having lived long in Transylvania, and learned more from the custom and reports of the inhabitants [@vrancic1857, p. 120].
+  passage: The Dalmatian humanist Antun Vrančić (Antonius Wrancius), raised in Transylvania by his uncle the bishop, began his account of Suleiman's campaign of 1538 in that year or the next and later added a third book on the situation of Transylvania, Moldavia and Wallachia [@vrancic1944, pp. III, VI]. Holban cites his letters to Pomarius showing that in July 1549 he did not yet consider the description finished [@holban1968, p. 395]; he died in June 1573 [@vrancic1944, p. IV]. He states that he saw much with his own eyes, having lived long in Transylvania, and learned more from the custom and reports of the inhabitants [@vrancic1857, p. 120].
   evidence:
     citation_id: vrancic1944
-    locator: pp. III, VI; Szalay 1857 p. 120
+    locator: pp. III, IV, VI
     depth: fulltext
     verified: false
-    verification_note: 'Eperjessy p. III: educated in Transylvania from age ten by his uncle Ioannes Statilius, bishop of Transylvania; p. VI: began the work in 1538 or the next year and added the third book later. Szalay 1857 p. 120: ''Multa enim propriis oculis sum consequutus, utpote diu in Transsylvania versatus''.'
+    verification_note: 'Eperjessy p. III: educated in Transylvania by his uncle Ioannes Statilius, bishop; p. VI: began the work in 1538 or the next year and added the third book later; p. IV: died 15 June 1573.'
     quote: Wrancius, cum hoc opusculum a. 1538. vel proximo scribere aggressus est, tantum duos libros
-- id: vrancic-selfname
+- id: vrancic-holban
   kind: source
-  passage: 'The self-name comes first. Western authors, he writes, call the Moldavians and Wallachians by princely names, "quippe quibus nec ipsi Valacchi utuntur, qui se Romanos nominant": names that the Vlachs themselves do not use, since they call themselves Romans [@vrancic1857, p. 126; @vrancic1944, p. 33]. The question follows as one of two proofs of Roman origin: "interrogantes quempiam, an sciret Valacchice: scisne, inquiunt, Romane? et an Valacchus esset: num Romanus sit? quaerunt" [@vrancic1857, p. 135]. When they ask someone whether he knows Wallachian, they say "do you know Roman?", and when they ask whether he is a Vlach, they ask "is he a Roman?".'
+  passage: The Dalmatian humanist Antun Vrančić (Antonius Wrancius), raised in Transylvania by his uncle the bishop, began his account of Suleiman's campaign of 1538 in that year or the next and later added a third book on the situation of Transylvania, Moldavia and Wallachia [@vrancic1944, pp. III, VI]. Holban cites his letters to Pomarius showing that in July 1549 he did not yet consider the description finished [@holban1968, p. 395]; he died in June 1573 [@vrancic1944, p. IV]. He states that he saw much with his own eyes, having lived long in Transylvania, and learned more from the custom and reports of the inhabitants [@vrancic1857, p. 120].
+  evidence:
+    citation_id: holban1968
+    locator: p. 395
+    depth: fulltext
+    verified: false
+    verification_note: 'Read the Internet Archive text of vol. 1 p. 395: in July 1549 he did not yet consider the description finished.'
+    quote: aflăm că în iulie 1549 el nu considera încă descrierea sa ca terminată
+- id: vrancic-szalay120
+  kind: source
+  passage: The Dalmatian humanist Antun Vrančić (Antonius Wrancius), raised in Transylvania by his uncle the bishop, began his account of Suleiman's campaign of 1538 in that year or the next and later added a third book on the situation of Transylvania, Moldavia and Wallachia [@vrancic1944, pp. III, VI]. Holban cites his letters to Pomarius showing that in July 1549 he did not yet consider the description finished [@holban1968, p. 395]; he died in June 1573 [@vrancic1944, p. IV]. He states that he saw much with his own eyes, having lived long in Transylvania, and learned more from the custom and reports of the inhabitants [@vrancic1857, p. 120].
   evidence:
     citation_id: vrancic1857
-    locator: p. 126; Eperjessy p. 33
+    locator: p. 120
     depth: fulltext
     verified: false
-    verification_note: 'Read Szalay p. 126 and Eperjessy p. 33: ''qui se Romanos nominant''. ''First'' refers to the order of the paper''s exposition.'
-    quote: quippe quibus nec ipsi Valacchi utuntur, qui se Romanos nominant
+    verification_note: 'Szalay p. 120: ''Multa enim propriis oculis sum consequutus, utpote diu in Transsylvania versatus''.'
 - id: vrancic-question
   kind: source
-  passage: 'The self-name comes first. Western authors, he writes, call the Moldavians and Wallachians by princely names, "quippe quibus nec ipsi Valacchi utuntur, qui se Romanos nominant": names that the Vlachs themselves do not use, since they call themselves Romans [@vrancic1857, p. 126; @vrancic1944, p. 33]. The question follows as one of two proofs of Roman origin: "interrogantes quempiam, an sciret Valacchice: scisne, inquiunt, Romane? et an Valacchus esset: num Romanus sit? quaerunt" [@vrancic1857, p. 135]. When they ask someone whether he knows Wallachian, they say "do you know Roman?", and when they ask whether he is a Vlach, they ask "is he a Roman?".'
+  passage: 'The question appears as one of two proofs of Roman origin: "interrogantes quempiam, an sciret Valacchice: scisne, inquiunt Romane? et an Valacchus esset: num Romanus sit? quaerunt" [@vrancic1857, pp. 134-135]. When they ask someone whether he knows Wallachian, they say "do you know Roman?", and when they ask whether he is a Vlach, they ask "is he a Roman?". A few pages earlier he writes that the Vlachs do not use the princely names that Westerners give them, "qui se Romanos nominant", since they call themselves Romans [@vrancic1857, p. 126].'
   evidence:
     citation_id: vrancic1857
-    locator: p. 135
+    locator: pp. 126, 134-135
     depth: fulltext
     verified: false
-    verification_note: 'Read Szalay p. 135 (and Eperjessy p. 38, section 87): two proofs (''duo referam''), the vocabulary and the questions. One of two.'
+    verification_note: Read Szalay pp. 134-135 (passage spans the page break; 'duo referam', two proofs; one of two) and p. 126 ('qui se Romanos nominant').
     quote: 'interrogantes quempiam, an sciret Valacchice: scisne, inquiunt Romane? et an Valacchus esset: num Romanus sit? quaerunt'
+- id: vrancic-kovachich
+  kind: source
+  passage: The passage belongs to the second part of the third book, which Kálmán Eperjessy describes as composed in a raw style and never revised by the author [@vrancic1944, pp. VI, 38]. It was first printed in 1798, in the second volume of Martin Georg Kovachich's *Scriptores rerum Hungaricarum minores*, which prints the fragment with both the self-name and the question [@kovachich1798, pp. 82, 89, 98]. Vrančić places a competence question next to an identity question, both in Latin, as evidence for descent; the pairing is his, and the Romanian wording is absent.
+  evidence:
+    citation_id: kovachich1798
+    locator: pp. 82, 89, 98
+    depth: fulltext
+    verified: false
+    verification_note: 'Inspected Kovachich vol. 2 (1798) on the Internet Archive: fragment XIII from p. 82 (contents list), ''qui se Romanos nominant'' on p. 89 and the question on p. 98 (page images). Second volume; the section was first printed here.'
+    quote: Interrogantes quempiam, an sciret Valachice, scisne? inquiunt, Romane, & an Valachus esset? num Romanus sit? quaerunt.
 - id: vrancic-draft
   kind: source
-  passage: The passage belongs to the second part of the third book, which Kálmán Eperjessy's edition describes as composed in a raw style and never revised by the author [@vrancic1944, p. VI; @vrancic1944, p. 38]. László Szalay's description of the manuscript records an earlier partial printing by Kovachich, whose edition was not inspected [@vrancic1857, p. XII]. The passage shows a learned observer with long residence placing a competence question next to an identity question, both rendered in Latin, as evidence for descent. He cannot show the Romanian wording, and his pairing shows that observers took the two questions together; it does not show that speakers did.
+  passage: The passage belongs to the second part of the third book, which Kálmán Eperjessy describes as composed in a raw style and never revised by the author [@vrancic1944, pp. VI, 38]. It was first printed in 1798, in the second volume of Martin Georg Kovachich's *Scriptores rerum Hungaricarum minores*, which prints the fragment with both the self-name and the question [@kovachich1798, pp. 82, 89, 98]. Vrančić places a competence question next to an identity question, both in Latin, as evidence for descent; the pairing is his, and the Romanian wording is absent.
   evidence:
     citation_id: vrancic1944
-    locator: pp. VI, 38; Szalay 1857 p. XII
+    locator: pp. VI, 38
     depth: fulltext
     verified: false
-    verification_note: 'Eperjessy p. VI: sections 86-182 of book III (the second part of the third book) were never revised (''crudo stilo primum composita est''); the passage is section 87 on p. 38. Szalay p. XII mentions Kovachich''s printing (Script. min. II, 82). The pairing of the two questions is Vrancic''s.'
+    verification_note: 'Eperjessy p. VI: sections 86-182 of book III (the second part of the third book) never revised (''crudo stilo primum composita est''); the passage is section 87 on p. 38.'
 - id: dv-journey
   kind: source
   passage: 'Francesco della Valle of Padua served Alvise Gritti and travelled with him through Wallachia in 1532 [@dellavalle1857, pp. 21-22]. His narrative was printed by Iván Nagy in 1857 from a manuscript in the Marciana library [@dellavalle1857, pp. 12-13]. At Târgoviște he reports the people''s name and their question: "si dimandono in lingva loro Romei perche dicono esser venuti anticamj da Roma ad habitar in quel paese, et se alcuno dimanda se sano parlar in la lor lingva valacca dicono a questo modosti Rominest'', che vol dire, sai tu Romano, per esser corotta la lingva" [@dellavalle1857, pp. 22-23]. They call themselves in their language Romei, because they say they came long ago from Rome; and if anyone asks whether they can speak their Wallachian language, they say it in this way, *sti Rominest''*, which means "do you know Roman", the language being corrupted. The 1857 print runs *modo* and *sti* together. A few lines later Greek monks near the town tell the Trajanic colony story
@@ -326,64 +460,75 @@ claims:
     locator: pp. 12-13, 21-23
     depth: fulltext
     verified: false
-    verification_note: 'Read the scans of pp. 22-23 (self-name Romei and the question) and p. 23 (monks: ''al presente si dimandano Romei''); pp. 21-22 the 1532 departure; pp. 12-13 Nagy on the Marciana manuscript; printed 1857. The print runs ''modo'' and ''sti'' together (''modosti'').'
+    verification_note: Read the scans of pp. 22-23 (self-name Romei and the question) and p. 23 (monks); pp. 21-22 the 1532 departure; pp. 12-13 Nagy on the Marciana manuscript; printed 1857. The print runs 'modo' and 'sti' together ('modosti').
     quote: si dimandono in lingva loro Romei perche dicono esser venuti anticamj da Roma ad habitar in quel paese, et se alcuno dimanda se sano parlar in la lor lingva valacca dicono a questo modosti Rominest', che vol dire, sai tu Romano
-- id: dv-dedication
+- id: dv-holban
   kind: source
-  passage: The dates need correcting. Della Valle's dedication to Alvise Pisani says that he had written the narrative at the request of Matteo Dandolo, now "di felice memoria", and had sent the first copy to him at Trent, while Dandolo was the Republic's orator at the council; two more copies followed before the fourth, revised, for Pisani [@dellavalle1857, pp. 13-14]. Dandolo reached Trent on 24 April 1562, stayed to the end of the council, and died on 29 July 1570 [@gullino1986]. The first version therefore existed by 1563, and the recension that survives was written after July 1570. Nagy judged the Marciana manuscript a good copy no older than the seventeenth century [@dellavalle1857, p. 12]. Pop's table gives the travelogue as 1532 or 1534 and Della Valle's death as 1545 [@pop2000, p. 48]; the dedication rules out both a narrative of 1532 and an author dead by 1545.
+  passage: Holban already noted that Della Valle wrote the narrative more than ten years after the events, at Matteo Dandolo's request, in three copies, and later produced a corrected and amplified version for Alvise Pisani, of which only a seventeenth-century copy survives; she gives his death as "după 1545", after 1545 [@holban1968, pp. 317-318]. The dedication to Pisani fixes the date further. It calls Dandolo "di felice memoria" and says that the first copy was sent to him at Trent, while he was the Republic's orator at the council [@dellavalle1857, pp. 13-14]. Dandolo reached Trent on 24 April 1562, stayed to the end of the council, and died on 29 July 1570 [@gullino1986]. The first version therefore existed by 1563, and the surviving recension was written after July 1570. Pop's table gives the travelogue as 1532 or 1534 and Della Valle's dates as "? - 1545" [@pop2000, p. 48], which turns Holban's "after 1545" into a death date; the dedication shows the author alive after 1570.
   evidence:
-    citation_id: dellavalle1857
-    locator: pp. 12-14
+    citation_id: holban1968
+    locator: pp. 317-318
     depth: fulltext
     verified: false
-    verification_note: 'Read the dedication pp. 13-14: Dandolo ''di felice memoria''; first copy sent ''fin a Trento'' while he was orator at the council; the second and third copies for Collalto and Giovanni Gritti (two more copies); the fourth emended for Pisani. Nagy p. 12: copy not older than the seventeenth century. Dates 24 April 1562, 29 July 1570 from Gullino; first version by 1563 inferred.'
+    verification_note: 'Read vol. 1 pp. 317-318: heading gives his death as after 1545 (''după 1545''); more than ten years later at Dandolo''s request, three copies; later a corrected and amplified version for Pisani; only a seventeenth-century copy survives.'
+    quote: Din toate aceste manuscrise nu a rămas decît o copie din secolul al XVII-lea, făcută după acest ultim text.
+- id: dv-dedication
+  kind: source
+  passage: Holban already noted that Della Valle wrote the narrative more than ten years after the events, at Matteo Dandolo's request, in three copies, and later produced a corrected and amplified version for Alvise Pisani, of which only a seventeenth-century copy survives; she gives his death as "după 1545", after 1545 [@holban1968, pp. 317-318]. The dedication to Pisani fixes the date further. It calls Dandolo "di felice memoria" and says that the first copy was sent to him at Trent, while he was the Republic's orator at the council [@dellavalle1857, pp. 13-14]. Dandolo reached Trent on 24 April 1562, stayed to the end of the council, and died on 29 July 1570 [@gullino1986]. The first version therefore existed by 1563, and the surviving recension was written after July 1570. Pop's table gives the travelogue as 1532 or 1534 and Della Valle's dates as "? - 1545" [@pop2000, p. 48], which turns Holban's "after 1545" into a death date; the dedication shows the author alive after 1570.
+  evidence:
+    citation_id: dellavalle1857
+    locator: pp. 13-14
+    depth: fulltext
+    verified: false
+    verification_note: 'Read the dedication pp. 13-14: Dandolo ''di felice memoria''; first copy sent ''fin a Trento'' while he was orator at the council; the fourth emended for Pisani. First version by 1563 inferred from Gullino''s dates.'
     quote: quando la mandai a quel Clarsmo et Illmo Procurator di bona memoria fin a Trento, al tempo ch'era Orator di questa Sesma Repca nel santo concilio
 - id: dv-gullino
   kind: source
-  passage: The dates need correcting. Della Valle's dedication to Alvise Pisani says that he had written the narrative at the request of Matteo Dandolo, now "di felice memoria", and had sent the first copy to him at Trent, while Dandolo was the Republic's orator at the council; two more copies followed before the fourth, revised, for Pisani [@dellavalle1857, pp. 13-14]. Dandolo reached Trent on 24 April 1562, stayed to the end of the council, and died on 29 July 1570 [@gullino1986]. The first version therefore existed by 1563, and the recension that survives was written after July 1570. Nagy judged the Marciana manuscript a good copy no older than the seventeenth century [@dellavalle1857, p. 12]. Pop's table gives the travelogue as 1532 or 1534 and Della Valle's death as 1545 [@pop2000, p. 48]; the dedication rules out both a narrative of 1532 and an author dead by 1545.
+  passage: Holban already noted that Della Valle wrote the narrative more than ten years after the events, at Matteo Dandolo's request, in three copies, and later produced a corrected and amplified version for Alvise Pisani, of which only a seventeenth-century copy survives; she gives his death as "după 1545", after 1545 [@holban1968, pp. 317-318]. The dedication to Pisani fixes the date further. It calls Dandolo "di felice memoria" and says that the first copy was sent to him at Trent, while he was the Republic's orator at the council [@dellavalle1857, pp. 13-14]. Dandolo reached Trent on 24 April 1562, stayed to the end of the council, and died on 29 July 1570 [@gullino1986]. The first version therefore existed by 1563, and the surviving recension was written after July 1570. Pop's table gives the travelogue as 1532 or 1534 and Della Valle's dates as "? - 1545" [@pop2000, p. 48], which turns Holban's "after 1545" into a death date; the dedication shows the author alive after 1570.
   evidence:
     citation_id: gullino1986
     locator: Dandolo entry, Trent mission and death
     depth: fulltext
     verified: false
-    verification_note: 'Read the DBI entry: named 29 Sept. 1561, arrived at Trent 24 April 1562 (''giunse colà il 24 apr. 62'') and stayed to the end of the council; died at Venice 29 July 1570. Hence the first version existed by 1563 and the surviving recension postdates July 1570.'
+    verification_note: 'Read the DBI entry: arrived at Trent 24 April 1562 and stayed to the end of the council (1563); died at Venice 29 July 1570 (July 1570).'
     quote: morì a Venezia il 29 luglio 1570
 - id: dv-pop-table
   kind: source
-  passage: The dates need correcting. Della Valle's dedication to Alvise Pisani says that he had written the narrative at the request of Matteo Dandolo, now "di felice memoria", and had sent the first copy to him at Trent, while Dandolo was the Republic's orator at the council; two more copies followed before the fourth, revised, for Pisani [@dellavalle1857, pp. 13-14]. Dandolo reached Trent on 24 April 1562, stayed to the end of the council, and died on 29 July 1570 [@gullino1986]. The first version therefore existed by 1563, and the recension that survives was written after July 1570. Nagy judged the Marciana manuscript a good copy no older than the seventeenth century [@dellavalle1857, p. 12]. Pop's table gives the travelogue as 1532 or 1534 and Della Valle's death as 1545 [@pop2000, p. 48]; the dedication rules out both a narrative of 1532 and an author dead by 1545.
+  passage: Holban already noted that Della Valle wrote the narrative more than ten years after the events, at Matteo Dandolo's request, in three copies, and later produced a corrected and amplified version for Alvise Pisani, of which only a seventeenth-century copy survives; she gives his death as "după 1545", after 1545 [@holban1968, pp. 317-318]. The dedication to Pisani fixes the date further. It calls Dandolo "di felice memoria" and says that the first copy was sent to him at Trent, while he was the Republic's orator at the council [@dellavalle1857, pp. 13-14]. Dandolo reached Trent on 24 April 1562, stayed to the end of the council, and died on 29 July 1570 [@gullino1986]. The first version therefore existed by 1563, and the surviving recension was written after July 1570. Pop's table gives the travelogue as 1532 or 1534 and Della Valle's dates as "? - 1545" [@pop2000, p. 48], which turns Holban's "after 1545" into a death date; the dedication shows the author alive after 1570.
   evidence:
     citation_id: pop2000
     locator: p. 48
     depth: fulltext
     verified: false
-    verification_note: 'Read Pop''s table (p. 48): ''Francesco della Valle (? - 1545)'', ''Travelogue 1532;1534''. Contradicted by the dedication (1532 journey; author alive after Dandolo''s death in 1570).'
-- id: dv-38
+    verification_note: 'Read Pop''s table (p. 48): ''Francesco della Valle (? - 1545)'', ''Travelogue 1532;1534''. Holban''s ''after 1545'' is the likely source; the dedication shows the author alive after 1570.'
+- id: dv-7
   kind: computation
-  passage: 'What the witness shows is the first known rendering of the question in Romanian words, in Italian spelling, and the self-name in the form *Romei*. What it cannot show is a dated utterance: the sentence is a generalization that survives in a recension made at least 38 years after the journey, by a writer who heard Romanian as corrupted Italian.'
+  passage: This is the first rendering of the question in Romanian words among the 7 witnesses, in Italian spelling, with the self-name in the form *Romei*.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /dellavalle_journey_to_surviving_recension_min_years
+    pointer: /n_witnesses
+    reported: '7'
+    scale: 1
+    decimals: 0
+    units: witnesses in the set
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: dv-first
+  kind: interpretation
+  passage: This is the first rendering of the question in Romanian words among the 7 witnesses, in Italian spelling, with the self-name in the form *Romei*. It is a generalization in a recension made at least 38 years after the journey, by a writer who heard Romanian as corrupted Italian, and it dates no utterance.
+  rationale: '''First'' means first in the set to give the question in Romanian words (Nicholas and Vrancic give only Latin).'
+- id: dv-38
+  kind: computation
+  passage: It is a generalization in a recension made at least 38 years after the journey, by a writer who heard Romanian as corrupted Italian, and it dates no utterance.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dellavalle_journey_to_recension_min_years
     reported: '38'
     scale: 1
     decimals: 0
     units: minimum years from the 1532 journey to the surviving recension (after 1570)
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: dv-first
-  kind: interpretation
-  passage: 'What the witness shows is the first known rendering of the question in Romanian words, in Italian spelling, and the self-name in the form *Romei*. What it cannot show is a dated utterance: the sentence is a generalization that survives in a recension made at least 38 years after the journey, by a writer who heard Romanian as corrupted Italian.'
-  rationale: '''First'' means first among the witnesses catalogued to render the question in Romanian words (Nicholas gives only Latin).'
-- id: ureche
-  kind: source
-  passage: 'Ureche''s chronicle of Moldavia is the first Romanian-language witness in the catalogue, though not to the question. Émile Picot, its nineteenth-century editor, argued that Ureche could not have begun writing before 1643 and probably died before 1650, and that Mihail Kogălniceanu first published the chronicle in 1845 from a copy that carried additions by later compilers [@picot1878, pp. XI, XIV-XV]. On language Ureche writes, in Picot''s Cyrillic text here transliterated, "Așijderea și limba, sau graiul nostru, den multe limbi iaste făcut, și ne iaste amesticat graiul nostru cu a vecinilor de penpregiur, măcară că dela Râm ne tragem" [@picot1878, pp. 10, 12]: our language too is made of many languages, and our speech is mixed with that of our neighbours, although we descend from Rome. Ureche shows a Moldavian author claiming Roman descent for his own people in the vernacular by the 1640s. He does not record the question, and the passage makes the mixed state of the language,
-    not its name, the point.'
-  evidence:
-    citation_id: picot1878
-    locator: pp. 10, 12, XI, XIV-XV
-    depth: fulltext
-    verified: false
-    verification_note: Picot is the chronicle's nineteenth-century editor (1878). Read Picot pp. XI (not before 1643, probably dead before 1650; mid-seventeenth century, i.e. the 1640s), XIV-XV (Kogalniceanu first published it in 1845; later compilers' additions), and the Cyrillic text pp. 10 and 12, transliterated by us. 'First' means the first Romanian-language witness in the catalogue.
-    quote: Ашijдерѣ ши лимба, сау граюл ностру, ден мулте лимбй ꙗсте фѫкут ... мѫкарѫ кѫ дела Рѫм не трацем
 - id: costin-question
   kind: source
   passage: 'Costin''s *De neamul moldovenilor* is the first witness in which a member of the community quotes the question as evidence about his own people. After listing the names that foreigners gave them, Vlach, Bogdan and others, he writes: "Că săvai ne răspundem acmu Moldoveni, iară nu întrebăm: ştii moldoveneşte? ce: ştii româneşte? adecă râmleneşte. Puţin nu este: scis romanice? pe limba latinească" [@giurescu1914, p. 48]. Although we now answer to "Moldavians", we do not ask "do you know Moldavian?" but "do you know Romanian?", that is, "Roman", hardly different from *scis romanice?* in Latin. On the same page he says that the Wallachians "zic şi scriu: Ţara Românească", like the Romanians of Transylvania. The critical apparatus shows that three of the manuscripts read *Rumân* where the edited text prints *Român* [@giurescu1914, p. 48].'
@@ -392,245 +537,278 @@ claims:
     locator: p. 48
     depth: fulltext
     verified: false
-    verification_note: 'Read the scan of p. 48, lines 1-19 and apparatus: ''Rumân LGI'' at lines 16 and 24 (three manuscripts L, G, I). ''First'' means first among catalogued witnesses quoting the question as evidence about the writer''s own people.'
+    verification_note: 'Page image sources/giurescu1914/giurescu1914-p048.png, lines 1-19 and apparatus: ''Rumân LGI'' at lines 16 and 24 (three manuscripts L, G, I). ''First'' means first in the set to quote the question as evidence about the writer''s own people.'
     quote: 'Că săvai ne răspundem acmu Moldoveni, iară nu întrebăm: ştii moldoveneşte? ce: ştii româneşte? adecă râmleneşte.'
-- id: costin-dating
+- id: costin-giurescu
   kind: source
-  passage: The edition also corrects the usual dating. Constantin Giurescu argues that the work is the unfinished first book of a chronicle and places its writing in 1673 to 1674, rejecting the dating to Costin's last years after his return from Poland [@giurescu1914, pp. XLIX-LI]. The oldest copy he knew is dated 25 July 1713, and Kogălniceanu first printed the work in 1852 [@giurescu1914, pp. XVIII, LI]. Costin shows that a Moldavian boyar historian held the question to be current practice and used it to set an old general name above a regional one. He cannot show that nobody asked about *moldovenește*, and Wolf's experience a century later shows that people did.
+  passage: 'Two datings stand against each other. Constantin Giurescu argued that the work is the unfinished first book of a chronicle and placed it in 1673–74 [@giurescu1914, pp. L-LI]. He rejected the dating to Costin''s last years after his return from Poland, and he judged the passages that support it, Costin''s signature as former great logofăt and his reference to his weakened age, to be later interpolations [@giurescu1914, pp. XLI, XLVI]. Nicolae Cartojan reports the case that later prevailed: a conversation with an Italian bishop whom Panaitescu identified as Vito Pilluzo, appointed bishop in 1679, places the writing after the return from Polish exile in 1686; Costin first became great logofăt in 1677 and lost the office in 1684, so the signature dates the preface after 1678 and very probably after that loss; and Costin, who was 52 in 1686, writes of his age as weakened [@cartojan1980, pp. 298-299]. Armbruster likewise places the work in Costin''s old age, citing Panaitescu''s edition
+    [@armbruster2012, p. 181], which was not inspected for this paper [@panaitescu1958]. The dating to 1686–91 is the prevailing one; the catalogue keeps the interval from 1673 to Costin''s death in 1691 [@giurescu1914, p. XLI]. The oldest copy Giurescu knew is dated 25 July 1713, and Kogălniceanu first printed the work in 1852 [@giurescu1914, pp. XVIII, LI]. Costin held the question to be current practice and used it to set an old general name above a regional one, while admitting that his people answered to the regional name; Wolf''s experience a century later shows the regional form in the question itself.'
   evidence:
     citation_id: giurescu1914
-    locator: pp. XVIII, XLIX-LI
+    locator: pp. XVIII, XLI, XLVI, L-LI
     depth: fulltext
     verified: false
-    verification_note: 'Read pp. XLIX-LI: the work is ''cartea dintâi'' (first book) of an unfinished chronicle; written 1673-74 (1673 to 1674); the dating after the return from Poland (1686-91) is rejected. p. XVIII: oldest known copy 25 July 1713. p. LI: first edition Kogalniceanu 1852. Two corrections. Wolf''s exchange (about 1780) is a century later. Costin sets the old general name above a regional one.'
+    verification_note: 'Page images in sources/giurescu1914/: p. XLI (signature as former logofat and the weakened-age passage judged inauthentic; death in 1691), p. XLVI (rejects the writing after the return from Poland, 1686-91), pp. L-LI (''cartea dintâi'', first book; 1673-74: 1673, 74; Kogalniceanu 1852), p. XVIII (oldest known copy 25 July 1713). Two datings. Wolf a century later (about 1780). Costin sets the old general name above a regional one.'
     quote: Alcătuirea cărţii De neamul Moldovenilor trebue pusă, cred, prin anii 1673—74.
+- id: costin-cartojan
+  kind: source
+  passage: 'Two datings stand against each other. Constantin Giurescu argued that the work is the unfinished first book of a chronicle and placed it in 1673–74 [@giurescu1914, pp. L-LI]. He rejected the dating to Costin''s last years after his return from Poland, and he judged the passages that support it, Costin''s signature as former great logofăt and his reference to his weakened age, to be later interpolations [@giurescu1914, pp. XLI, XLVI]. Nicolae Cartojan reports the case that later prevailed: a conversation with an Italian bishop whom Panaitescu identified as Vito Pilluzo, appointed bishop in 1679, places the writing after the return from Polish exile in 1686; Costin first became great logofăt in 1677 and lost the office in 1684, so the signature dates the preface after 1678 and very probably after that loss; and Costin, who was 52 in 1686, writes of his age as weakened [@cartojan1980, pp. 298-299]. Armbruster likewise places the work in Costin''s old age, citing Panaitescu''s edition
+    [@armbruster2012, p. 181], which was not inspected for this paper [@panaitescu1958]. The dating to 1686–91 is the prevailing one; the catalogue keeps the interval from 1673 to Costin''s death in 1691 [@giurescu1914, p. XLI]. The oldest copy Giurescu knew is dated 25 July 1713, and Kogălniceanu first printed the work in 1852 [@giurescu1914, pp. XVIII, LI]. Costin held the question to be current practice and used it to set an old general name above a regional one, while admitting that his people answered to the regional name; Wolf''s experience a century later shows the regional form in the question itself.'
+  evidence:
+    citation_id: cartojan1980
+    locator: pp. 298-299
+    depth: fulltext
+    verified: false
+    verification_note: 'Read the Internet Archive text pp. 298-299: Italian bishop identified by Panaitescu as Vito Pilluzo, bishop of Buzau only in 1679, so written after the return from Polish exile, after 1686; signature ''carele am fost logofăt mare în Moldova'': great logofat in 1677, removed early 1678, restored, lost in 1684, so after 1678 and very probably after 1684; aged 52 in 1686; ''pînă la această vîrstă acum şi slăbită''.'
+    quote: dovedesc cá opera a fost scrisă după întoarcerea din exilul polon, adică după 1686
+- id: costin-armbruster
+  kind: source
+  passage: 'Two datings stand against each other. Constantin Giurescu argued that the work is the unfinished first book of a chronicle and placed it in 1673–74 [@giurescu1914, pp. L-LI]. He rejected the dating to Costin''s last years after his return from Poland, and he judged the passages that support it, Costin''s signature as former great logofăt and his reference to his weakened age, to be later interpolations [@giurescu1914, pp. XLI, XLVI]. Nicolae Cartojan reports the case that later prevailed: a conversation with an Italian bishop whom Panaitescu identified as Vito Pilluzo, appointed bishop in 1679, places the writing after the return from Polish exile in 1686; Costin first became great logofăt in 1677 and lost the office in 1684, so the signature dates the preface after 1678 and very probably after that loss; and Costin, who was 52 in 1686, writes of his age as weakened [@cartojan1980, pp. 298-299]. Armbruster likewise places the work in Costin''s old age, citing Panaitescu''s edition
+    [@armbruster2012, p. 181], which was not inspected for this paper [@panaitescu1958]. The dating to 1686–91 is the prevailing one; the catalogue keeps the interval from 1673 to Costin''s death in 1691 [@giurescu1914, p. XLI]. The oldest copy Giurescu knew is dated 25 July 1713, and Kogălniceanu first printed the work in 1852 [@giurescu1914, pp. XVIII, LI]. Costin held the question to be current practice and used it to set an old general name above a regional one, while admitting that his people answered to the regional name; Wolf''s experience a century later shows the regional form in the question itself.'
+  evidence:
+    citation_id: armbruster2012
+    locator: p. 181 and n. 129
+    depth: fulltext
+    verified: false
+    verification_note: 'Read p. 181 of the 2012 edition (Internet Archive text): ''la bătrânețe, Miron Costin a reușit să redacteze scrierea despre originea neamului său'', n. 129 citing Panaitescu''s Opere pp. 403-408 (not inspected).'
+    quote: la bátránete, Miron Costin a reuşit să redacteze scrierea despre originea neamului său
 - id: cantemir-dating
   kind: source
-  passage: Cantemir, prince of Moldavia, repeats the argument in Latin in *De antiquis et hodiernis Moldaviae nominibus*, a work he did not develop further; Claudia Tărnăuceanu reports its probable dating to 1714 to 1716 and notes that it was first published in instalments in *Manuscriptum* in 1976 and 1977 [@tarnauceanu2019, p. 151]. In the manuscript, folio 152v, he writes that the Vlachs of Transylvania "se non Valachos, sed Romanos appellant", that the Wallachians call their land "Czarra Romanasca, h(oc) e(st) terram Romanam", and that "Nos Moldavi similiter nos Romanos dicimus", so that "si aliquem alienigenam vellemus interrogare, an sciret nostram linguam, non interrogamus «Scis Moldavice?», sed «Știi Românește?» id est, «Scis Romanice?»" [@cantemir1976, pp. 23-24]. The editor's note records that the question stands in Romanian in the Latin text [@cantemir1976, p. 23].
+  passage: Cantemir, prince of Moldavia, repeats the argument in Latin in *De antiquis et hodiernis Moldaviae nominibus*, a work he did not develop further; Claudia Tărnăuceanu reports its probable dating to 1714–16 and notes that it was first published in instalments in *Manuscriptum* in 1976 and 1977 [@tarnauceanu2019, p. 151]. In the manuscript, folio 152v, he writes that the Vlachs of Transylvania "se non Valachos, sed Romanos appellant", that the Wallachians call their land "Czarra Romanasca, h(oc) e(st) terram Romanam", and that "Nos Moldavi similiter nos Romanos dicimus", so that "si aliquem alienigenam vellemus interrogare, an sciret nostram linguam, non interrogamus «Scis Moldavice?», sed «Știi Românește?» id est, «Scis Romanice?»" [@cantemir1976, pp. 23-24]. The editor's note records that the question stands in Romanian in the Latin text [@cantemir1976, p. 23].
   evidence:
     citation_id: tarnauceanu2019
     locator: p. 151 n. 2
     depth: fulltext
     verified: false
-    verification_note: 'Read n. 2 p. 151: redacted ''se pare'' in 1714-1716 (1714 to 1716); first published as feuilleton in Manuscriptum 1976 and 1977.'
+    verification_note: 'Read n. 2 p. 151: redacted ''se pare'' in 1714-1716 (1714, 16); first published as feuilleton in Manuscriptum 1976 and 1977.'
     quote: redactată, se pare, în perioada 1714–1716
-- id: cantemir-text
-  kind: source
-  passage: Cantemir, prince of Moldavia, repeats the argument in Latin in *De antiquis et hodiernis Moldaviae nominibus*, a work he did not develop further; Claudia Tărnăuceanu reports its probable dating to 1714 to 1716 and notes that it was first published in instalments in *Manuscriptum* in 1976 and 1977 [@tarnauceanu2019, p. 151]. In the manuscript, folio 152v, he writes that the Vlachs of Transylvania "se non Valachos, sed Romanos appellant", that the Wallachians call their land "Czarra Romanasca, h(oc) e(st) terram Romanam", and that "Nos Moldavi similiter nos Romanos dicimus", so that "si aliquem alienigenam vellemus interrogare, an sciret nostram linguam, non interrogamus «Scis Moldavice?», sed «Știi Românește?» id est, «Scis Romanice?»" [@cantemir1976, pp. 23-24]. The editor's note records that the question stands in Romanian in the Latin text [@cantemir1976, p. 23].
-  evidence:
-    citation_id: cantemir1976
-    locator: pp. 23-24, fol. 152v
-    depth: fulltext
-    verified: false
-    verification_note: 'Read Manuscriptum 3/1976 pp. 23-24 (PDF pages 25-26): Latin text with folio marker 152v; note 65 on p. 23 (''în românește în text'').'
-    quote: non interrogamus «Scis Moldavice?», sed «Știi Românește?» id est, «Scis Romanice?»
+- id: cantemir-locators
+  kind: definition
+  passage: Cantemir, prince of Moldavia, repeats the argument in Latin in *De antiquis et hodiernis Moldaviae nominibus*, a work he did not develop further; Claudia Tărnăuceanu reports its probable dating to 1714–16 and notes that it was first published in instalments in *Manuscriptum* in 1976 and 1977 [@tarnauceanu2019, p. 151]. In the manuscript, folio 152v, he writes that the Vlachs of Transylvania "se non Valachos, sed Romanos appellant", that the Wallachians call their land "Czarra Romanasca, h(oc) e(st) terram Romanam", and that "Nos Moldavi similiter nos Romanos dicimus", so that "si aliquem alienigenam vellemus interrogare, an sciret nostram linguam, non interrogamus «Scis Moldavice?», sed «Știi Românește?» id est, «Scis Romanice?»" [@cantemir1976, pp. 23-24]. The editor's note records that the question stands in Romanian in the Latin text [@cantemir1976, p. 23].
+  rationale: 'Locators of the Manuscriptum 1976 edition cited in prose (fol. 152v; pp. 23-24; editor''s note p. 23). Labels only: the edition is cited but not bound as a source claim because it is not reachable for independent review.'
 - id: cantemir-scope
   kind: interpretation
-  passage: Cantemir adds the explicit addressee, *alienigena*, a foreigner, and puts the self-name and the land name together. His argument repeats Costin's contrast, so his testimony is not independent observation of a second practice. Because the text was not printed until 1976, it could not have influenced nineteenth-century readers through print.
-  rationale: 'Not a second independent practice: Cantemir repeats Costin''s contrast. Printed only in 1976 (Tarnauceanu p. 151), so no nineteenth-century print influence.'
-- id: elementa-1780
-  kind: source
-  passage: 'The first printed grammar of Romanian, by Samuil Micu with revisions and a preface by Gheorghe Șincai, appeared at Vienna in 1780 [@pavel2018, p. 1437]. Its fifth dialogue, between a stranger and a townsman, opens with the question as the first line a learner should say: "Scii Domniea taa Romanesce?", glossed "Callesne Dominatio Tua Daco-Romanice?", "Do you, sir, know Romanian?", and answered "Sciu, quaci? sáu dora ái ávere cevá deá mi poruncire?", "I do; why? or perhaps you have something to ask of me?" [@micu1780; @pavel2018, p. 30]. Eugen Pavel transcribes this dialogue from the first edition [@pavel2018, p. 1439]. Șincai''s revised edition of 1805 keeps it on page 108, spelled *Shtíi Domniea taá Romanéste?*, with the same Latin [@sincai1805, p. 108].'
+  passage: Cantemir adds the explicit addressee, *alienigena*, a foreigner, and puts the self-name and the land name together. His argument repeats Costin's contrast and is evidence for a shared argument more than for a second observation of the practice. The text reached print in 1976, too late to shape nineteenth-century opinion through print.
+  rationale: Cantemir repeats Costin's contrast; a second observation is not shown. Printed in 1976, after the nineteenth-century debates.
+- id: cantemir-1976
+  kind: computation
+  passage: The text reached print in 1976, too late to shape nineteenth-century opinion through print.
   evidence:
-    citation_id: pavel2018
-    locator: pp. 30, 1437, 1439
-    depth: fulltext
-    verified: false
-    verification_note: Read Pavel II p. 30 (fifth dialogue, 'A CINCEA VORBIRE / V. DIALOGUS'; first line of the dialogue), p. 1437 (published 1780 at Vienna; first printed grammar), p. 1439 (transcribed from the first edition, pp. 98-100).
-    quote: Scii Domniea taa Romanesce? Callesne Dominatio Tua Daco-Romanice?
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dates/cantemir/first_print
+    reported: '1976'
+    scale: 1
+    decimals: 0
+    units: first_print of cantemir in the frozen table
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: elementa-locators
+  kind: definition
+  passage: 'The first printed grammar of Romanian, by Samuil Micu with revisions and a preface by Gheorghe Șincai, appeared at Vienna in 1780 [@pavel2018, p. 1437]. Its fifth dialogue, between a stranger and a townsman, opens with the question as the first line a learner should say: "Scii Domniea taa Romanesce?", glossed "Callesne Dominatio Tua Daco-Romanice?", "Do you, sir, know Romanian?", and answered "Sciu, quaci? sáu dora ái ávere cevá deá mi poruncire?", "I do; why? or perhaps you have something to ask of me?" [@micu1780; @pavel2018, p. 30]. Eugen Pavel transcribes this dialogue from the first edition [@pavel2018, p. 1439]. Șincai''s revised edition of 1805 keeps it, spelled *Shtíi Domniea taá Romanéste?*, with the same Latin [@sincai1805, p. 108].'
+  rationale: 'Locators of Pavel 2018 cited in prose (pp. 30, 1437, 1439) and the anthology''s descriptions (first printed grammar; fifth dialogue; first line; first edition). Labels only: the anthology is cited but not bound as a source claim because it is not reachable for independent review.'
+- id: elementa-1780
+  kind: computation
+  passage: The first printed grammar of Romanian, by Samuil Micu with revisions and a preface by Gheorghe Șincai, appeared at Vienna in 1780 [@pavel2018, p. 1437].
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dates/elementa/first_print
+    reported: '1780'
+    scale: 1
+    decimals: 0
+    units: first_print of elementa in the frozen table
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: elementa-1805
   kind: source
-  passage: 'The first printed grammar of Romanian, by Samuil Micu with revisions and a preface by Gheorghe Șincai, appeared at Vienna in 1780 [@pavel2018, p. 1437]. Its fifth dialogue, between a stranger and a townsman, opens with the question as the first line a learner should say: "Scii Domniea taa Romanesce?", glossed "Callesne Dominatio Tua Daco-Romanice?", "Do you, sir, know Romanian?", and answered "Sciu, quaci? sáu dora ái ávere cevá deá mi poruncire?", "I do; why? or perhaps you have something to ask of me?" [@micu1780; @pavel2018, p. 30]. Eugen Pavel transcribes this dialogue from the first edition [@pavel2018, p. 1439]. Șincai''s revised edition of 1805 keeps it on page 108, spelled *Shtíi Domniea taá Romanéste?*, with the same Latin [@sincai1805, p. 108].'
+  passage: 'The first printed grammar of Romanian, by Samuil Micu with revisions and a preface by Gheorghe Șincai, appeared at Vienna in 1780 [@pavel2018, p. 1437]. Its fifth dialogue, between a stranger and a townsman, opens with the question as the first line a learner should say: "Scii Domniea taa Romanesce?", glossed "Callesne Dominatio Tua Daco-Romanice?", "Do you, sir, know Romanian?", and answered "Sciu, quaci? sáu dora ái ávere cevá deá mi poruncire?", "I do; why? or perhaps you have something to ask of me?" [@micu1780; @pavel2018, p. 30]. Eugen Pavel transcribes this dialogue from the first edition [@pavel2018, p. 1439]. Șincai''s revised edition of 1805 keeps it, spelled *Shtíi Domniea taá Romanéste?*, with the same Latin [@sincai1805, p. 108].'
   evidence:
     citation_id: sincai1805
     locator: p. 108
     depth: fulltext
     verified: false
-    verification_note: 'Read the scan of the 1805 edition p. 108: ''Shtíi Domniea taá Romanéſte?'' (long s rendered as s) and the same Latin gloss.'
+    verification_note: 'Read the scan of the 1805 edition p. 108: ''Shtíi Domniea taá Romanéſte?'' (long s rendered as s) and the same Latin gloss; edition of 1805.'
     quote: Shtíi Domniea taá Romanéste? Callesne Dominatio tua Daco-Romanice?
 - id: elementa-scope
   kind: interpretation
-  passage: This is a constructed witness. It records no encounter; it records that two Transylvanian scholars thought the question the right opening for a foreigner who needed directions, and that its Latin equivalent should name the language "Daco-Roman". It shows the question used in the direction Nicholas described, from a stranger to a native, and it shows the language name and its learned Latin interpretation printed side by side.
-  rationale: The two Transylvanian scholars are Micu and Sincai (Pavel p. 1437); the reading of their intent is an inference from the dialogue's setting.
+  passage: The dialogue records no encounter. It records that two Transylvanian scholars thought the question the right opening for a foreigner who needed directions, and that its Latin equivalent should name the language "Daco-Roman". The question runs in the direction Nicholas described, from a stranger to a native, and the language name and its learned Latin interpretation are printed side by side.
+  rationale: The two Transylvanian scholars are Micu and Sincai; the reading of their intent is an inference from the dialogue's setting.
 - id: wolf-residence
   kind: source
-  passage: Wolf's preface states that, as a physician, he lived in the Moldavian capital three whole years from 1780 to the end of 1782, again during the last Austro-Russian war against the Ottomans in 1788 and in 1794, and from 1795 to February 1797, and that he spoke, read and wrote Romanian [@wolf1805, pp. VII-VIII]. The exchange quoted at the opening happened "in den ersten Tagen meines Aufenthalts in der Moldau" [@wolf1805, p. 179]. Wolf is the only witness in the catalogue who was himself asked the question. He shows that the regional form *moldovenește* was in use as a question to a newcomer, that a Transylvanian speaker answered with *rumenește*, and that his interlocutors treated the two names as naming one language. He cannot show how common either form was.
+  passage: Wolf's preface states that, as a physician, he lived in the Moldavian capital three whole years from 1780 to the end of 1782, again during the last Austro-Russian war against the Ottomans in 1788 and in 1794, and from 1795 to February 1797, and that he spoke, read and wrote Romanian [@wolf1805, pp. VII-VIII]. The exchange quoted at the opening happened "in den ersten Tagen meines Aufenthalts in der Moldau" [@wolf1805, p. 179]. Wolf is the only witness who was himself asked the question. The regional form *moldovenește* was in use as a question to a newcomer, a Transylvanian speaker answered with *rumenește*, and his interlocutors treated the two names as naming one language. How common either form was, the anecdote does not say.
   evidence:
     citation_id: wolf1805
     locator: pp. VII-VIII, 179
     depth: fulltext
     verified: false
-    verification_note: 'Read the preface pp. VII-VIII: three whole years from 1780 to the end of 1782; then in the last Austro-Russian-Turkish war 1788; 1794 (ten months); from 1795 to February 1797; familiar with Romanian in speaking, reading and writing. p. 179: first days of his stay. Only heard witness; his interlocutors treated the two names as one language.'
+    verification_note: 'Read the preface pp. VII-VIII: three whole years from 1780 to the end of 1782; then in the last Austro-Russian-Turkish war 1788; 1794; from 1795 to February 1797; speaks, reads and writes Romanian. p. 179: first days of his stay. Only heard witness; two names treated as one language.'
     quote: erstens drei ganzer Jahre (von 1780 bis zu Ende des J. 1782)
-- id: maiorescu
+- id: ctx-veress
   kind: source
-  passage: 'The preface of Titu Maiorescu''s *Despre scrierea limbei rumăne*, printed at Iași by the press of the Junimea society, states the society''s need in one sentence: "In Iassi s''a formatu o Societate literară, „Junimea", pentru a cărei scopuri era neapărat de trebuinţă a se stabili o ortografie a limbei rumăne" [@maiorescu1866, Prefață]. A literary society had formed in Iași, and for its purposes it needed to establish an orthography of the Romanian language. The language and its name are given; the task is spelling. Maiorescu himself writes *rumăne*, the form that Costin''s manuscripts and Wolf''s answer also show.'
+  passage: 'Three texts bear on the witnesses without recording the question. Tranquillo Andronico''s letter on Gritti''s death, addressed to Jan Tarnowski and dated Radnot, 16 December 1534, says of the Vlachs that "nunc se Romanos vocant" [@veress1914, p. 243]. Holban notes that it survives in a copy presented in 1578, that it contains a passage drawn from Vrančić''s unpublished *De situ*, which its author could not have used in 1534, and that it was first printed in 1903 [@holban1968, pp. 243-244]; its testimony to the self-name therefore depends in part on Vrančić. Grigore Ureche''s chronicle, which Émile Picot dated between 1643 and about 1650 and printed from a copy that he warned carried later compilers'' additions, says of the language "măcară că dela Râm ne tragem", "although we descend from Rome" [@picot1878, pp. XI, XIV-XV, 12]; Panaitescu''s critical edition of Ureche was not consulted. Titu Maiorescu''s preface of 1866, printed by the Junimea society, states that "In Iassi s''a
+    formatu o Societate literară, „Junimea", pentru a cărei scopuri era neapărat de trebuinţă a se stabili o ortografie a limbei rumăne" [@maiorescu1866, Prefață]: the society needed an orthography of the Romanian language. Maiorescu himself writes *rumăne*, the form that Costin''s manuscripts and Wolf''s answer also show.'
+  evidence:
+    citation_id: veress1914
+    locator: pp. 242-243
+    depth: fulltext
+    verified: false
+    verification_note: 'Read the Internet Archive text: No. 203, ''Radnot, 16. Decembris 1534'', Tranquillus Andronicus to Joannes Tarnowski (p. 242); p. 243: ''nunc se Romanos vocant''. Three context texts.'
+    quote: brevi quasi in unum corpus coaluerunt et nunc se Romanos vocant ; sed nihil Romani habent, praeter linguam
+- id: ctx-holban
+  kind: source
+  passage: 'Three texts bear on the witnesses without recording the question. Tranquillo Andronico''s letter on Gritti''s death, addressed to Jan Tarnowski and dated Radnot, 16 December 1534, says of the Vlachs that "nunc se Romanos vocant" [@veress1914, p. 243]. Holban notes that it survives in a copy presented in 1578, that it contains a passage drawn from Vrančić''s unpublished *De situ*, which its author could not have used in 1534, and that it was first printed in 1903 [@holban1968, pp. 243-244]; its testimony to the self-name therefore depends in part on Vrančić. Grigore Ureche''s chronicle, which Émile Picot dated between 1643 and about 1650 and printed from a copy that he warned carried later compilers'' additions, says of the language "măcară că dela Râm ne tragem", "although we descend from Rome" [@picot1878, pp. XI, XIV-XV, 12]; Panaitescu''s critical edition of Ureche was not consulted. Titu Maiorescu''s preface of 1866, printed by the Junimea society, states that "In Iassi s''a
+    formatu o Societate literară, „Junimea", pentru a cărei scopuri era neapărat de trebuinţă a se stabili o ortografie a limbei rumăne" [@maiorescu1866, Prefață]: the society needed an orthography of the Romanian language. Maiorescu himself writes *rumăne*, the form that Costin''s manuscripts and Wolf''s answer also show.'
+  evidence:
+    citation_id: holban1968
+    locator: pp. 243-244
+    depth: fulltext
+    verified: false
+    verification_note: 'Read vol. 1 pp. 243-244: copy presented late (1578) to Albert Laski; declared date 16 December 1534; contains a fragment inspired by Vrancic''s unpublished De situ, not available in 1534; printed in full in Történelmi Tár 1903.'
+    quote: 'Data declarată a „epistolei” e 16 decembrie 1534. Ea conţine însă un fragment inspirat din lucrarea inedită a lui Verancsics: de Situ'
+- id: ctx-picot
+  kind: source
+  passage: 'Three texts bear on the witnesses without recording the question. Tranquillo Andronico''s letter on Gritti''s death, addressed to Jan Tarnowski and dated Radnot, 16 December 1534, says of the Vlachs that "nunc se Romanos vocant" [@veress1914, p. 243]. Holban notes that it survives in a copy presented in 1578, that it contains a passage drawn from Vrančić''s unpublished *De situ*, which its author could not have used in 1534, and that it was first printed in 1903 [@holban1968, pp. 243-244]; its testimony to the self-name therefore depends in part on Vrančić. Grigore Ureche''s chronicle, which Émile Picot dated between 1643 and about 1650 and printed from a copy that he warned carried later compilers'' additions, says of the language "măcară că dela Râm ne tragem", "although we descend from Rome" [@picot1878, pp. XI, XIV-XV, 12]; Panaitescu''s critical edition of Ureche was not consulted. Titu Maiorescu''s preface of 1866, printed by the Junimea society, states that "In Iassi s''a
+    formatu o Societate literară, „Junimea", pentru a cărei scopuri era neapărat de trebuinţă a se stabili o ortografie a limbei rumăne" [@maiorescu1866, Prefață]: the society needed an orthography of the Romanian language. Maiorescu himself writes *rumăne*, the form that Costin''s manuscripts and Wolf''s answer also show.'
+  evidence:
+    citation_id: picot1878
+    locator: pp. XI, XIV-XV, 12
+    depth: fulltext
+    verified: false
+    verification_note: Read Picot p. XI (not before 1643, probably dead before 1650), pp. XIV-XV (Kogalniceanu's copy carries compilers' additions), and the Cyrillic text p. 12, transliterated by us.
+    quote: мѫкарѫ кѫ дела Рѫм не трацем
+- id: ctx-maiorescu
+  kind: source
+  passage: 'Three texts bear on the witnesses without recording the question. Tranquillo Andronico''s letter on Gritti''s death, addressed to Jan Tarnowski and dated Radnot, 16 December 1534, says of the Vlachs that "nunc se Romanos vocant" [@veress1914, p. 243]. Holban notes that it survives in a copy presented in 1578, that it contains a passage drawn from Vrančić''s unpublished *De situ*, which its author could not have used in 1534, and that it was first printed in 1903 [@holban1968, pp. 243-244]; its testimony to the self-name therefore depends in part on Vrančić. Grigore Ureche''s chronicle, which Émile Picot dated between 1643 and about 1650 and printed from a copy that he warned carried later compilers'' additions, says of the language "măcară că dela Râm ne tragem", "although we descend from Rome" [@picot1878, pp. XI, XIV-XV, 12]; Panaitescu''s critical edition of Ureche was not consulted. Titu Maiorescu''s preface of 1866, printed by the Junimea society, states that "In Iassi s''a
+    formatu o Societate literară, „Junimea", pentru a cărei scopuri era neapărat de trebuinţă a se stabili o ortografie a limbei rumăne" [@maiorescu1866, Prefață]: the society needed an orthography of the Romanian language. Maiorescu himself writes *rumăne*, the form that Costin''s manuscripts and Wolf''s answer also show.'
   evidence:
     citation_id: maiorescu1866
     locator: Prefață, first paragraph
     depth: fulltext
     verified: false
-    verification_note: 'Read the Library of Congress scan text: the first sentence of the preface states the society''s need in one sentence; title page Iassi 1866.'
+    verification_note: 'Read the Library of Congress scan text: first sentence of the preface; title page Iassi 1866.'
     quote: In Iassi s'a formatu o Societate literară, „Junimea", pentru a cărei scopuri era neapărat de trebuinţă a se stabili o ortografie a limbei rumăne.
-- id: c-rows
+- id: c-n
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: Of the 7 witnesses, 5 give the question in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /n_rows
-    reported: '10'
-    scale: 1
-    decimals: 0
-    units: rows in the frozen table
-    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: c-early
-  kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
-  evidence:
-    file: simulation/output/results.json
-    run_id: catalogue
-    pointer: /n_early_witnesses
-    reported: '9'
-    scale: 1
-    decimals: 0
-    units: early witnesses
-    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: c-q
-  kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
-  evidence:
-    file: simulation/output/results.json
-    run_id: catalogue
-    pointer: /question/n
+    pointer: /n_witnesses
     reported: '7'
     scale: 1
     decimals: 0
-    units: question witnesses
-    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: c-self
-  kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
-  evidence:
-    file: simulation/output/results.json
-    run_id: catalogue
-    pointer: /self_name/n
-    reported: '5'
-    scale: 1
-    decimals: 0
-    units: self-name witnesses
+    units: witnesses in the set
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: c-rw
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: Of the 7 witnesses, 5 give the question in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question/in_romanian_words
+    pointer: /in_romanian_words
     reported: '5'
     scale: 1
     decimals: 0
-    units: question witnesses in Romanian words
+    units: witnesses in Romanian words
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: c-lat
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: Of the 7 witnesses, 5 give the question in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question/latin_only
+    pointer: /latin_only
     reported: '2'
     scale: 1
     decimals: 0
-    units: question witnesses in Latin only
+    units: witnesses in Latin only
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: c-out
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: They split into 4 outsiders, Nicholas, Vrančić, Della Valle and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question/outsiders
+    pointer: /outsiders
     reported: '4'
     scale: 1
     decimals: 0
-    units: outsider question witnesses
+    units: outsider witnesses
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: c-in
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: They split into 4 outsiders, Nicholas, Vrančić, Della Valle and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question/insiders
+    pointer: /insiders
     reported: '3'
     scale: 1
     decimals: 0
-    units: insider question witnesses
+    units: insider witnesses
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: c-rep
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: By remove, 5 are reported, 1 is heard and 1 is constructed.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question/by_remove/reported
+    pointer: /by_remove/reported
     reported: '5'
     scale: 1
     decimals: 0
-    units: reported question witnesses
+    units: reported witnesses
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: c-heard
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: By remove, 5 are reported, 1 is heard and 1 is constructed.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question/by_remove/heard
+    pointer: /by_remove/heard
     reported: '1'
     scale: 1
     decimals: 0
-    units: heard question witnesses
+    units: heard witnesses
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: c-con
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: By remove, 5 are reported, 1 is heard and 1 is constructed.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question/by_remove/constructed
+    pointer: /by_remove/constructed
     reported: '1'
     scale: 1
     decimals: 0
-    units: constructed question witnesses
+    units: constructed witnesses
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: c-latin
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: The language of report is Latin in 3 cases, Romanian in 2, Italian in 1 and German in 1.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
     pointer: /by_report_language/Latin
-    reported: '4'
+    reported: '3'
     scale: 1
     decimals: 0
-    units: early witnesses reported in Latin
+    units: witnesses reported in Latin
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: c-rom
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: The language of report is Latin in 3 cases, Romanian in 2, Italian in 1 and German in 1.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
     pointer: /by_report_language/Romanian
-    reported: '3'
+    reported: '2'
     scale: 1
     decimals: 0
-    units: early witnesses reported in Romanian
+    units: witnesses reported in Romanian
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: c-it
   kind: computation
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
+  passage: The language of report is Latin in 3 cases, Romanian in 2, Italian in 1 and German in 1.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
@@ -638,63 +816,111 @@ claims:
     reported: '1'
     scale: 1
     decimals: 0
-    units: early witnesses reported in Italian
+    units: witnesses reported in Italian
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: c-endpoint
-  kind: definition
-  passage: 'The frozen table behind the catalogue has 10 rows: 9 early witnesses and the 1866 endpoint. Of the early witnesses, 7 record the question and 5 record the self-name. Of the 7 witnesses to the question, 5 give it in Romanian words, in Italian, Cyrillic or Latin-based spelling, and 2 give it only in Latin. The question witnesses split into 4 outsiders, Nicholas, Della Valle, Vrančić and Wolf, and 3 members of the community, Costin, Cantemir and the authors of the *Elementa*. By remove, 5 of the question witnesses are reported, 1 is heard and 1 is constructed. Across all early witnesses the language of report is Latin in 4 cases, Romanian in 3, and Italian and German in 1 each.'
-  rationale: The 1866 endpoint is Maiorescu's Junimea preface, kept in the table but excluded from the early witnesses.
-- id: g-dated
+- id: c-de
   kind: computation
-  passage: 'The gap between writing and printing is the most consistent feature of the series. For the 6 question witnesses whose first printing could be dated, 4 were first printed at least a century after the surviving text was written, and the longest gap, Nicholas''s, is 442 years. The other 2 were printed when written: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years. Among the question witnesses with a dated first printing, the earliest year in print is 1780. Della Valle''s surviving recension is at least 38 years later than the journey it describes.'
+  passage: The language of report is Latin in 3 cases, Romanian in 2, Italian in 1 and German in 1.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question_print_gap/n_dated
-    reported: '6'
+    pointer: /by_report_language/German
+    reported: '1'
     scale: 1
     decimals: 0
-    units: question witnesses with dated first printing
+    units: witnesses reported in German
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: g-century
   kind: computation
-  passage: 'The gap between writing and printing is the most consistent feature of the series. For the 6 question witnesses whose first printing could be dated, 4 were first printed at least a century after the surviving text was written, and the longest gap, Nicholas''s, is 442 years. The other 2 were printed when written: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years. Among the question witnesses with a dated first printing, the earliest year in print is 1780. Della Valle''s surviving recension is at least 38 years later than the journey it describes.'
+  passage: 'In this set, 4 witnesses were first printed at least 161 years after the latest possible date of writing: Nicholas, whose extract appeared 442 to 443 years after he wrote, Vrančić, Costin and Cantemir.'
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question_print_gap/n_at_least_century
+    pointer: /n_gap_at_least_century_certain
     reported: '4'
     scale: 1
     decimals: 0
-    units: question witnesses printed at least 100 years after writing
+    units: witnesses whose lower gap bound is at least 100 years
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: g-max
+- id: g-161
   kind: computation
-  passage: 'The gap between writing and printing is the most consistent feature of the series. For the 6 question witnesses whose first printing could be dated, 4 were first printed at least a century after the surviving text was written, and the longest gap, Nicholas''s, is 442 years. The other 2 were printed when written: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years. Among the question witnesses with a dated first printing, the earliest year in print is 1780. Della Valle''s surviving recension is at least 38 years later than the journey it describes.'
+  passage: 'In this set, 4 witnesses were first printed at least 161 years after the latest possible date of writing: Nicholas, whose extract appeared 442 to 443 years after he wrote, Vrančić, Costin and Cantemir.'
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question_print_gap/max_years
+    pointer: /print_gap_years/costin/min
+    reported: '161'
+    scale: 1
+    decimals: 0
+    units: smallest lower gap bound among those 4
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: g-442
+  kind: computation
+  passage: 'In this set, 4 witnesses were first printed at least 161 years after the latest possible date of writing: Nicholas, whose extract appeared 442 to 443 years after he wrote, Vrančić, Costin and Cantemir.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /print_gap_years/nicholas/min
     reported: '442'
     scale: 1
     decimals: 0
-    units: years from writing to first printing, Nicholas
+    units: lower gap bound for Nicholas
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: g-zero
+- id: g-443
   kind: computation
-  passage: 'The gap between writing and printing is the most consistent feature of the series. For the 6 question witnesses whose first printing could be dated, 4 were first printed at least a century after the surviving text was written, and the longest gap, Nicholas''s, is 442 years. The other 2 were printed when written: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years. Among the question witnesses with a dated first printing, the earliest year in print is 1780. Della Valle''s surviving recension is at least 38 years later than the journey it describes.'
+  passage: 'In this set, 4 witnesses were first printed at least 161 years after the latest possible date of writing: Nicholas, whose extract appeared 442 to 443 years after he wrote, Vrančić, Costin and Cantemir.'
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question_print_gap/n_printed_at_composition
+    pointer: /print_gap_years/nicholas/max
+    reported: '443'
+    scale: 1
+    decimals: 0
+    units: upper gap bound for Nicholas
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: g-first
+  kind: definition
+  passage: 'In this set, 4 witnesses were first printed at least 161 years after the latest possible date of writing: Nicholas, whose extract appeared 442 to 443 years after he wrote, Vrančić, Costin and Cantemir. Della Valle''s surviving recension was printed at most 287 years after it was written; its upper date is open, so the lower bound is unknown. The other 2 reached print within 8 years of writing: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years. The earliest first printing in the set is 1780, followed by Vrančić in 1798. Della Valle''s surviving recension is at least 38 years later than the journey it describes.'
+  rationale: '''First printed'' and ''first printing'' mean the earliest printing established by the sources inspected (Kovachich 1798 for Vrancic; Sabbadini''s 1915 extract for Nicholas).'
+- id: g-287
+  kind: computation
+  passage: Della Valle's surviving recension was printed at most 287 years after it was written; its upper date is open, so the lower bound is unknown.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /print_gap_years/dellavalle/max
+    reported: '287'
+    scale: 1
+    decimals: 0
+    units: upper gap bound for Della Valle
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: g-decade
+  kind: computation
+  passage: 'The other 2 reached print within 8 years of writing: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /n_gap_at_most_decade
     reported: '2'
     scale: 1
     decimals: 0
-    units: question witnesses printed when written
+    units: witnesses printed within 10 years of writing
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: g-wolf
+- id: g-8
   kind: computation
-  passage: 'The gap between writing and printing is the most consistent feature of the series. For the 6 question witnesses whose first printing could be dated, 4 were first printed at least a century after the surviving text was written, and the longest gap, Nicholas''s, is 442 years. The other 2 were printed when written: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years. Among the question witnesses with a dated first printing, the earliest year in print is 1780. Della Valle''s surviving recension is at least 38 years later than the journey it describes.'
+  passage: 'The other 2 reached print within 8 years of writing: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /print_gap_years/wolf/max
+    reported: '8'
+    scale: 1
+    decimals: 0
+    units: upper gap bound for Wolf
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: g-25
+  kind: computation
+  passage: 'The other 2 reached print within 8 years of writing: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years.'
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
@@ -704,98 +930,178 @@ claims:
     decimals: 0
     units: years from Wolf's encounter to printing
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: g-1780
+- id: g-1780b
   kind: computation
-  passage: 'The gap between writing and printing is the most consistent feature of the series. For the 6 question witnesses whose first printing could be dated, 4 were first printed at least a century after the surviving text was written, and the longest gap, Nicholas''s, is 442 years. The other 2 were printed when written: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years. Among the question witnesses with a dated first printing, the earliest year in print is 1780. Della Valle''s surviving recension is at least 38 years later than the journey it describes.'
+  passage: 'The other 2 reached print within 8 years of writing: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years.'
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /question_print_gap/earliest_print_year
+    pointer: /dates/elementa/first_print
+    reported: '1780'
+    scale: 1
+    decimals: 0
+    units: first print of the Elementa
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: g-1780
+  kind: computation
+  passage: The earliest first printing in the set is 1780, followed by Vrančić in 1798.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /earliest_first_print
     reported: '1780'
     scale: 1
     decimals: 0
     units: earliest first-print year
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: g-dv
+- id: g-1798
   kind: computation
-  passage: 'The gap between writing and printing is the most consistent feature of the series. For the 6 question witnesses whose first printing could be dated, 4 were first printed at least a century after the surviving text was written, and the longest gap, Nicholas''s, is 442 years. The other 2 were printed when written: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years. Among the question witnesses with a dated first printing, the earliest year in print is 1780. Della Valle''s surviving recension is at least 38 years later than the journey it describes.'
+  passage: The earliest first printing in the set is 1780, followed by Vrančić in 1798.
   evidence:
     file: simulation/output/results.json
     run_id: catalogue
-    pointer: /dellavalle_journey_to_surviving_recension_min_years
+    pointer: /first_prints_sorted/1
+    reported: '1798'
+    scale: 1
+    decimals: 0
+    units: second earliest first-print year (Vrancic)
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: g-first2
+  kind: definition
+  passage: 'In this set, 4 witnesses were first printed at least 161 years after the latest possible date of writing: Nicholas, whose extract appeared 442 to 443 years after he wrote, Vrančić, Costin and Cantemir. Della Valle''s surviving recension was printed at most 287 years after it was written; its upper date is open, so the lower bound is unknown. The other 2 reached print within 8 years of writing: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years. The earliest first printing in the set is 1780, followed by Vrančić in 1798. Della Valle''s surviving recension is at least 38 years later than the journey it describes.'
+  rationale: '''First printing'' as defined above.'
+- id: g-38
+  kind: computation
+  passage: Della Valle's surviving recension is at least 38 years later than the journey it describes.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dellavalle_journey_to_recension_min_years
     reported: '38'
     scale: 1
     decimals: 0
     units: minimum years from journey to surviving recension
     conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
-- id: g-first
-  kind: definition
-  passage: 'The gap between writing and printing is the most consistent feature of the series. For the 6 question witnesses whose first printing could be dated, 4 were first printed at least a century after the surviving text was written, and the longest gap, Nicholas''s, is 442 years. The other 2 were printed when written: the 1780 grammar and Wolf''s book, whose encounter preceded its printing by 25 years. Among the question witnesses with a dated first printing, the earliest year in print is 1780. Della Valle''s surviving recension is at least 38 years later than the journey it describes.'
-  rationale: '''First printed'' and ''first printing'' mean the earliest printing established by the sources inspected; the 1780 grammar is the year of its first edition (Pavel p. 1437).'
 - id: corr-bogrea
   kind: source
-  passage: 'Six corrections to common retellings follow from the catalogue. First, the earliest witness to the question is Nicholas of Modruš, about 1473, and it is a Latin report; its publication history runs through Sabbadini in 1915 and Bogrea in 1923, so the modern studies interpret a witness printed long before them [@bogrea1923, p. 369]. Second, Della Valle''s sentence is not a record of 1532; the surviving text was written after July 1570, and its author was alive after 1545. Third, Costin''s *De neamul moldovenilor* is dated by its critical editor to 1673 to 1674, not to his last years, and the editor''s dating is an argument that later scholarship can contest, not a settled fact. Fourth, the Cantemir passage belongs to *De antiquis et hodiernis Moldaviae nominibus*, first printed in 1976, not to a work that nineteenth-century readers could consult. Fifth, Vrančić''s questions stand in a part of his book that he never revised, and the Andronico quotation could not be traced to an
-    inspected original. Sixth, Junimea did not found the Romanian language: in its own words of 1866 it needed an orthography for it.'
+  passage: 'The catalogue corrects five points in common retellings and in Pop''s table. Della Valle''s sentence is not a record of 1532: the surviving text was written after July 1570, and Pop''s "1545" is Holban''s "after 1545" read as a death date. The earliest witness to the question is Nicholas''s Latin report of 1472–73, first printed in extract in 1915 and reprinted by Bogrea in 1923, so the modern studies interpret a witness printed long before them [@bogrea1923, p. 369]. Vrančić''s question stands in a part of his book that he never revised, and it was in print by 1798. The Cantemir passage belongs to *De antiquis et hodiernis Moldaviae nominibus*, which nineteenth-century readers could not consult. Junimea did not found the Romanian language: in its own words of 1866 it needed an orthography for it. Costin''s text is usually dated to 1686–91, against Giurescu''s 1673–74.'
   evidence:
     citation_id: bogrea1923
     locator: p. 369
     depth: fulltext
     verified: false
-    verification_note: 'Bogrea p. 369 cites Sabbadini 1915; Bogrea reprinted the passage in 1923. First correction: Nicholas about 1473 (Manea-Grgin p. 110).'
+    verification_note: Bogrea p. 369 cites Sabbadini 1915; Bogrea reprinted the passage in 1923.
 - id: corr-list
   kind: interpretation
-  passage: 'Six corrections to common retellings follow from the catalogue. First, the earliest witness to the question is Nicholas of Modruš, about 1473, and it is a Latin report; its publication history runs through Sabbadini in 1915 and Bogrea in 1923, so the modern studies interpret a witness printed long before them [@bogrea1923, p. 369]. Second, Della Valle''s sentence is not a record of 1532; the surviving text was written after July 1570, and its author was alive after 1545. Third, Costin''s *De neamul moldovenilor* is dated by its critical editor to 1673 to 1674, not to his last years, and the editor''s dating is an argument that later scholarship can contest, not a settled fact. Fourth, the Cantemir passage belongs to *De antiquis et hodiernis Moldaviae nominibus*, first printed in 1976, not to a work that nineteenth-century readers could consult. Fifth, Vrančić''s questions stand in a part of his book that he never revised, and the Andronico quotation could not be traced to an
-    inspected original. Sixth, Junimea did not found the Romanian language: in its own words of 1866 it needed an orthography for it.'
-  rationale: 'Six corrections, each argued above: first, Nicholas about 1473, printed by Sabbadini 1915 and Bogrea 1923; second, Della Valle not a record of 1532, surviving text after July 1570, author alive after 1545 against Pop''s table; third, Costin 1673 to 1674 per Giurescu; fourth, Cantemir first printed 1976, so not available to nineteenth-century readers; fifth, Vrancic unrevised and Andronico untraced; sixth, Junimea 1866 orthography.'
+  passage: 'The catalogue corrects five points in common retellings and in Pop''s table. Della Valle''s sentence is not a record of 1532: the surviving text was written after July 1570, and Pop''s "1545" is Holban''s "after 1545" read as a death date. The earliest witness to the question is Nicholas''s Latin report of 1472–73, first printed in extract in 1915 and reprinted by Bogrea in 1923, so the modern studies interpret a witness printed long before them [@bogrea1923, p. 369]. Vrančić''s question stands in a part of his book that he never revised, and it was in print by 1798. The Cantemir passage belongs to *De antiquis et hodiernis Moldaviae nominibus*, which nineteenth-century readers could not consult. Junimea did not found the Romanian language: in its own words of 1866 it needed an orthography for it. Costin''s text is usually dated to 1686–91, against Giurescu''s 1673–74.'
+  rationale: 'Five corrections, each argued above (first printed dates as established in the catalogue): Della Valle not a record of 1532, surviving text after July 1570, Pop''s 1545 from Holban''s ''after 1545''; Nicholas 1472-73 (1472, 73) printed in extract 1915 and by Bogrea 1923; Vrancic unrevised and in print by 1798 (Kovachich); Cantemir unavailable to nineteenth-century readers; Junimea 1866 orthography; Costin usually dated 1686-91 (1686, 91; Cartojan) against Giurescu''s 1673-74 (1673, 74).'
+- id: corr-pop
+  kind: source
+  passage: 'The catalogue corrects five points in common retellings and in Pop''s table. Della Valle''s sentence is not a record of 1532: the surviving text was written after July 1570, and Pop''s "1545" is Holban''s "after 1545" read as a death date. The earliest witness to the question is Nicholas''s Latin report of 1472–73, first printed in extract in 1915 and reprinted by Bogrea in 1923, so the modern studies interpret a witness printed long before them [@bogrea1923, p. 369]. Vrančić''s question stands in a part of his book that he never revised, and it was in print by 1798. The Cantemir passage belongs to *De antiquis et hodiernis Moldaviae nominibus*, which nineteenth-century readers could not consult. Junimea did not found the Romanian language: in its own words of 1866 it needed an orthography for it. Costin''s text is usually dated to 1686–91, against Giurescu''s 1673–74.'
+  evidence:
+    citation_id: pop2000
+    locator: p. 48
+    depth: fulltext
+    verified: false
+    verification_note: Pop's table p. 48 gives Della Valle as '(? - 1545)'; Holban 1968 p. 317 has 'după 1545', after 1545.
 - id: why-debate
   kind: source
-  passage: 'The question appears in the record in the 1470s, and the record says why it appears there. Nicholas, Vrančić and Della Valle each place it inside an argument that the Vlachs descend from Rome; Costin and Cantemir place it inside an argument that the people''s true name is the Roman one. The question was written down because it served as evidence of origin in a humanist debate that, as Armbruster and Pop document, was already under way among Italian writers in the fifteenth century [@pop2000, p. 45]. That is a condition of its being recorded, and it explains the selection: the archive keeps the question in the form in which it supports descent.'
+  passage: 'The question appears in the record in the 1470s, and the record says why it appears there. Nicholas, Vrančić and Della Valle each place it inside an argument that the Vlachs descend from Rome; Costin and Cantemir place it inside an argument that the people''s true general name is the Roman one. The question was written down because it served as evidence of origin in a humanist debate that, as Pop documents, was already under way among Italian writers in the fifteenth century [@pop2000, p. 45]. That is a condition of its being recorded, and it explains the selection: the archive keeps the question in the form in which it supports descent.'
   evidence:
     citation_id: pop2000
     locator: p. 45
     depth: fulltext
     verified: false
-    verification_note: Pop pp. 39-45 surveys fifteenth- and sixteenth-century Italian authors on Romanian origin; p. 45 on Della Valle and Andronico. The 1470s is the decade of Nicholas's text (about 1473). Costin and Cantemir argue the true name is the Roman one.
+    verification_note: Pop pp. 39-45 surveys fifteenth- and sixteenth-century Italian authors on Romanian origin; p. 45 on Della Valle and Andronico. The 1470s is the decade of Nicholas's text (1472-73). Costin and Cantemir argue the true general name is the Roman one.
 - id: why-conditions
   kind: interpretation
-  passage: 'The conditions of its being asked are visible in the same texts. The first is a self-name that outsiders heard as "Roman". Every witness to the name renders it with a word from the family of *Roma*: *Romanus* in the Latin authors, *Romei* in Della Valle, *Român* and *Rumân* in Costin''s manuscripts, *Rumenæschte* in Wolf. The witnesses also show that foreigners used other names, Vlach, Wallachian, Bogdan, and that the speakers did not. The second condition is uncertainty about another person''s competence. Nicholas''s Vlachs ask "cum ignotis congressi", on meeting strangers; Cantemir''s question is put to an *alienigena*; the grammar''s speaker is a *nemernic*, a stranger, and Wolf was a newcomer whose Romanian was Transylvanian. The question belongs to encounters across a language boundary in a region where Slavonic, Greek, Hungarian, German and Turkish were also in use, as Nicholas''s own sentence about Slavonic in the church shows.'
-  rationale: 'First condition: the self-name rendered with Roma-family words (Romanus, Romei, Român/Rumân, Rumenæschte) in the witnesses quoted. Second condition: encounters with strangers (cum ignotis congressi; alienigena; nemernic; Wolf as newcomer).'
+  passage: 'The conditions of its being asked are visible in the same texts. The first is a general self-name that outsiders heard as "Roman". The witnesses render it with words from the family of *Roma*: *Romanus* in the Latin authors, *Romei* in Della Valle, *Român* and *Rumân* in Costin''s manuscripts, *rumenește* in Wolf''s answer. Speakers also used regional names, *Moldoveni* in Costin and *moldovenește* in the question put to Wolf, while foreigners used exonyms such as Vlach, Wallachian and Bogdan. The second condition is uncertainty about another person''s competence. Nicholas''s Vlachs ask "cum ignotis congressi", on meeting strangers; Cantemir''s question is put to an *alienigena*; the grammar''s speaker is a *nemernic*, a stranger, and Wolf was a newcomer whose Romanian was Transylvanian. The question belongs to encounters across a language boundary in a region where Slavonic, Greek, Hungarian, German and Turkish were also in use, as Nicholas''s sentence about Slavonic shows.'
+  rationale: 'First condition: the general self-name rendered with Roma-family words (Romanus, Romei, Român/Rumân, rumenește) in the texts quoted, alongside regional names (Moldoveni in Costin p. 48; moldovenește in Wolf p. 179). Second condition: encounters with strangers (cum ignotis congressi; alienigena; nemernic; Wolf as newcomer).'
 - id: why-did
   kind: interpretation
-  passage: 'What the question did follows from those two conditions. Asking someone whether he knows *românește* names the language with the speakers'' own word and asks the addressee to place himself with respect to it. A foreign observer who heard or was told of the question learned the self-name from it, because the adverb carries the name. This is why the outsiders who report the question also report the name, and why they translate it with *Romane* and *Romano*: the question carried the endonym across the language boundary to people who otherwise used exonyms. Costin made the same point from inside when he argued that the question, unlike the ethnonym people answered to, still used the old name. Wolf''s case shows the limit: the question could carry a regional name as easily as the general one, and it settled nothing about whether the two names meant one language until someone said so.'
+  passage: 'What the question did follows from those two conditions. Asking someone whether he knows *românește* names the language with the speakers'' own word and asks the addressee to place himself with respect to it. A foreign observer who heard or was told of the question learned the general name from it, because the adverb carries the name. The outsiders who report the question also report the name and translate it with *Romane* and *Romano*: the question carried the endonym across the language boundary to people who otherwise used exonyms. Costin made the same point from inside when he argued that the question, unlike the regional name people answered to, still used the old general name. Wolf''s case shows the limit: the question could carry a regional name as easily as the general name, and it settled nothing about whether the two names meant the same language until someone said so.'
   rationale: 'Inference from the witnesses: the two conditions above; Wolf''s interlocutors called the two names one language (p. 179).'
 - id: why-boia
   kind: interpretation
-  passage: Boia's warning that origin claims were reshaped by nineteenth-century national projects applies to the reception of these texts more than to their writing [@boia2001]. The texts that contain the question were mostly written long before any national state and printed only in the nineteenth and twentieth centuries, when editors such as Kogălniceanu, Nagy and Giurescu made them readable as a series. The emblem is a product of that printing; the practice it points to is older than the printing by centuries.
-  rationale: Boia 2001 cited for its well-known thesis (identity verified, text not inspected). The nineteenth and twentieth centuries are the first-print dates computed for the witnesses (1845-1976).
+  passage: Boia's argument that origin claims were reshaped by nineteenth-century national projects fits the reception of these texts better than their writing [@boia2001]. Of the 7 texts, most were written long before any national state, and they reached print between 1780 and 1976; editors such as Kovachich for Vrančić, Kogălniceanu for Costin, Nagy for Della Valle and Sabbadini for Nicholas made the manuscript texts readable as a series. The emblem is a product of that printing; the practice the texts describe is older than the printing by centuries.
+  rationale: Boia 2001 cited for its well-known thesis (identity verified, text not inspected). The nineteenth-century projects are Boia's subject.
+- id: boia-7
+  kind: computation
+  passage: Of the 7 texts, most were written long before any national state, and they reached print between 1780 and 1976; editors such as Kovachich for Vrančić, Kogălniceanu for Costin, Nagy for Della Valle and Sabbadini for Nicholas made the manuscript texts readable as a series.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /n_witnesses
+    reported: '7'
+    scale: 1
+    decimals: 0
+    units: witnesses in the set
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: boia-1780
+  kind: computation
+  passage: Of the 7 texts, most were written long before any national state, and they reached print between 1780 and 1976; editors such as Kovachich for Vrančić, Kogălniceanu for Costin, Nagy for Della Valle and Sabbadini for Nicholas made the manuscript texts readable as a series.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /earliest_first_print
+    reported: '1780'
+    scale: 1
+    decimals: 0
+    units: earliest first-print year
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
+- id: boia-1976
+  kind: computation
+  passage: Of the 7 texts, most were written long before any national state, and they reached print between 1780 and 1976; editors such as Kovachich for Vrančić, Kogălniceanu for Costin, Nagy for Della Valle and Sabbadini for Nicholas made the manuscript texts readable as a series.
+  evidence:
+    file: simulation/output/results.json
+    run_id: catalogue
+    pointer: /dates/cantemir/first_print
+    reported: '1976'
+    scale: 1
+    decimals: 0
+    units: first_print of cantemir in the frozen table
+    conditions: frozen table simulation/data/witnesses.csv; Maiorescu 1866 row excluded as endpoint
 - id: byz-1
   kind: source
-  passage: '*Who first called the eastern Romans "Byzantines"?* No single first user exists. Constantine IV used the term in a letter of 678 for Eastern Romans in Rome, as a cultural description of individuals, and late antique and medieval usage commonly applied it to people from Constantinople [@theodoropoulos2021, p. 25]. The modern use for the empire is credited to the sixteenth-century humanist Hieronymus Wolf, who built on a Western tradition of calling the state "the empire of Constantinople", in antiquarian dress "the empire of Byzantium", and for whom it remained "the empire of the Greeks" [@theodoropoulos2021, p. 40]. The people of that empire called themselves *Rhōmaioi*, Romans.'
+  passage: '*Who first called the eastern Romans "Byzantines"?* No single first user exists. Late antique and medieval usage commonly applied the term to people from Constantinople, and Constantine IV used it in a letter of 678 for Eastern Romans in Rome [@theodoropoulos2021, p. 25], as a descriptor of individuals who were culturally Easterners [@theodoropoulos2021, p. 40]. The modern use for the empire is credited to the sixteenth-century humanist Hieronymus Wolf, who built on a Western tradition of calling the state "the empire of Constantinople", in antiquarian dress "the empire of Byzantium", and for whom it remained "the empire of the Greeks" [@theodoropoulos2021, p. 40]. The people of that empire called themselves *Rhōmaioi*, Romans.'
   evidence:
     citation_id: theodoropoulos2021
     locator: pp. 25, 40
     depth: fulltext
     verified: false
-    verification_note: 'Read the article: p. 25 abstract and opening (the 678 Sacra of Constantine IV; Wolf credited with coining ''Byzantine'' in the sixteenth century); p. 40 (Wolf built on ''the empire of Constantinople'' and ''the empire of Byzantium''; for him ''the empire of the Greeks''). No single first user: inference from the article''s account of earlier usage.'
+    verification_note: 'Read the article: p. 25 abstract (the 678 Sacra of Constantine IV; most usages describe individuals from Constantinople; Wolf credited with coining ''Byzantine'' in the sixteenth century); p. 40 (''a descriptor of individuals who were culturally Easterners''; Wolf built on ''the empire of Constantinople'' and ''the empire of Byzantium''; for him ''the empire of the Greeks''). No single first user: inference from the article''s account of earlier usage.'
     quote: Hieronymus Wolf, who is thought to have coined the modern meaning of the term, did not use the term ‘Byzantine’ having in mind the distinction between Eastern and Western Romans.
+- id: byz-2
+  kind: source
+  passage: '*Who first called the eastern Romans "Byzantines"?* No single first user exists. Late antique and medieval usage commonly applied the term to people from Constantinople, and Constantine IV used it in a letter of 678 for Eastern Romans in Rome [@theodoropoulos2021, p. 25], as a descriptor of individuals who were culturally Easterners [@theodoropoulos2021, p. 40]. The modern use for the empire is credited to the sixteenth-century humanist Hieronymus Wolf, who built on a Western tradition of calling the state "the empire of Constantinople", in antiquarian dress "the empire of Byzantium", and for whom it remained "the empire of the Greeks" [@theodoropoulos2021, p. 40]. The people of that empire called themselves *Rhōmaioi*, Romans.'
+  evidence:
+    citation_id: theodoropoulos2021
+    locator: p. 40
+    depth: fulltext
+    verified: false
+    verification_note: 'p. 40: the empire was for Wolf ''the empire of the Greeks''; built on ''the empire of Constantinople''. Answers the question who first used the term: no single first user.'
 - id: rhom-1
   kind: source
-  passage: '*Did România take its name from Rhomania?* The empire''s own name for its realm was *Romania* or *Rhomaiōn basileia*, the territory of Roman imperial authority [@stouraitis2017, p. 73]. The Romanian self-name in the catalogue is a different line: a vernacular word heard by Latin, Italian and German observers as "Roman", recorded from the 1470s, and used in the land name *Ţara Românească* by Costin and Cantemir. Neither the Byzantine name nor the Greek form *Rhōmaioi* appears in any witness as the source of the Romanian word; both descend from *Roma*. The single-word state name *România* does not occur in any witness in the catalogue. The witnesses show the self-name long before the state name, so a claim that the people took the name from the empire is not supported by them.'
+  passage: '*Did România take its name from Rhomania?* The empire''s own name for its realm was *Romania* or *Rhomaiōn basileia*, the territory of Roman imperial authority [@stouraitis2017, p. 73]. The Romanian name in the witnesses is a different line: a vernacular word heard by Latin, Italian and German observers as "Roman", recorded from the 1470s, and used in the land name *Ţara Românească* by Costin and Cantemir. No witness presents the Byzantine name or the Greek form *Rhōmaioi* as the source of the Romanian word; both descend from *Roma*. The single-word state name *România* occurs in none of the texts used here, which record the vernacular name long before the state name.'
   evidence:
     citation_id: stouraitis2017
     locator: p. 73
     depth: fulltext
     verified: false
-    verification_note: 'Read p. 73: ''The term Rhomaiōn politeia – like the terms Rhomaiōn archê, Rhomaiōn basileia or Romania – was bound to the vision of a territorial empire''. The 1470s and the single-word state name refer to the catalogue.'
+    verification_note: 'Read p. 73: ''The term Rhomaiōn politeia – like the terms Rhomaiōn archê, Rhomaiōn basileia or Romania – was bound to the vision of a territorial empire''. The 1470s and the single-word state name refer to the texts in the catalogue.'
     quote: The term Rhomaiōn politeia – like the terms Rhomaiōn archê, Rhomaiōn basileia or Romania – was bound to the vision of a territorial empire sine fine
 - id: jun-1
   kind: interpretation
-  passage: '*Did Junimea found the language around 1860?* Junimea''s 1866 preface asks for an orthography of a language it calls *rumână*; the catalogue shows the question and the self-name in writing from the 1470s onward.'
-  rationale: Restates the Maiorescu 1866 preface and the catalogue from the 1470s (Nicholas about 1473); 1860 is the date in the question as posed.
+  passage: '*Did Junimea found the language around 1860?* Junimea''s 1866 preface asks for an orthography of a language it calls *rumână*; the witnesses record the question from the 1470s onward.'
+  rationale: Restates the Maiorescu 1866 preface and the catalogue from the 1470s (Nicholas 1472-73); 1860 is the date in the question as posed.
+- id: data-2
+  kind: definition
+  passage: The frozen witness table, the counting code, its tests and the execution record are in this paper's repository, https://github.com/piatra-institute/papers-stii-romaneste, under `simulation/` and `verification/`. The historical scans used were Kovachich's 1798 volume (Internet Archive), page 181 of Armbruster's 2012 edition and pages 298-299 of Cartojan's history (Internet Archive), the Giurescu pages reproduced under `sources/giurescu1914/`, the 1857 editions of Vrančić and Della Valle, Giurescu's 1914 edition of Costin, Bogrea's 1923 article, Wolf's 1805 volume, Șincai's 1805 *Elementa*, Veress's 1914 volume (Internet Archive), Picot's 1878 Ureche (Internet Archive, public domain mark), Maiorescu's 1866 pamphlet (Internet Archive, Library of Congress copy), the 1944 Eperjessy edition, the 1976 *Manuscriptum* issue, Holban's 1968 volume and Pavel's 2018 anthology; their locations are listed in `sources.md`. The scans are not redistributed.
+  rationale: Two volumes of 1805 (Wolf; Sincai's Elementa) and two of 1914 (Giurescu; Veress) are listed.
 - id: data-1
   kind: definition
-  passage: The frozen witness table, the counting code, its tests and the execution record are in this paper's repository, https://github.com/piatra-institute/papers-stii-romaneste, under `simulation/` and `verification/`. The historical scans used were the 1857 editions of Vrančić and Della Valle, Giurescu's 1914 edition of Costin, Bogrea's 1923 article, Wolf's 1805 volume, Șincai's 1805 *Elementa*, Picot's 1878 Ureche (Internet Archive, public domain mark), Maiorescu's 1866 pamphlet (Internet Archive, Library of Congress copy), the 1944 Eperjessy edition, the 1976 *Manuscriptum* issue and Pavel's 2018 anthology; their locations are listed in `sources.md`. The scans are not redistributed.
-  rationale: 'Lists the editions inspected: Vrancic and Della Valle 1857, Giurescu 1914, Bogrea 1923, Wolf 1805, Sincai 1805, Picot 1878, Maiorescu 1866, Eperjessy 1944, Manuscriptum 1976, Pavel 2018.'
+  passage: The frozen witness table, the counting code, its tests and the execution record are in this paper's repository, https://github.com/piatra-institute/papers-stii-romaneste, under `simulation/` and `verification/`. The historical scans used were Kovachich's 1798 volume (Internet Archive), page 181 of Armbruster's 2012 edition and pages 298-299 of Cartojan's history (Internet Archive), the Giurescu pages reproduced under `sources/giurescu1914/`, the 1857 editions of Vrančić and Della Valle, Giurescu's 1914 edition of Costin, Bogrea's 1923 article, Wolf's 1805 volume, Șincai's 1805 *Elementa*, Veress's 1914 volume (Internet Archive), Picot's 1878 Ureche (Internet Archive, public domain mark), Maiorescu's 1866 pamphlet (Internet Archive, Library of Congress copy), the 1944 Eperjessy edition, the 1976 *Manuscriptum* issue, Holban's 1968 volume and Pavel's 2018 anthology; their locations are listed in `sources.md`. The scans are not redistributed.
+  rationale: 'Lists the editions inspected: Kovachich 1798, Armbruster 2012 (p. 181), Cartojan (pp. 298-299), Vrancic and Della Valle 1857, Giurescu 1914, Bogrea 1923, Wolf 1805, Sincai 1805, Veress 1914, Picot 1878, Maiorescu 1866, Eperjessy 1944, Manuscriptum 1976, Holban 1968, Pavel 2018.'
 runs:
 - id: catalogue
   required: true

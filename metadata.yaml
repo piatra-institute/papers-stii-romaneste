@@ -1,9 +1,9 @@
 slug: stii-romaneste
 web_slug: stii-romaneste
-title: 'Știi românește?: Early Witnesses to a Question and a Name'
+title: 'Știi românește?: Early Witnesses to a Language Question'
 header: ȘTII ROMÂNEȘTE?
 created: 2026-12
-date: November 2026
+date: December 2026
 paper_dir: paper
 has_simulation: true
 claims_target: claims.yaml
@@ -11,20 +11,26 @@ genre: history from primary sources with a recorded count over a frozen witness 
 coined_terms: []
 repo: git@github.com:piatra-institute/papers-stii-romaneste.git
 github: https://github.com/piatra-institute/papers-stii-romaneste
-status: built
+status: published
 abstract: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called
-  themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks
-  who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove
-  from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting
-  each with page or folio from an inspected scan or edition, and counts them from a frozen table in a
-  recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in
-  Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473
-  that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the
-  first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses
-  with a dated first printing, 4 reached print at least a century after writing; the question first appeared
-  in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument,
-  to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a
-  language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers,
-  it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set
-  of texts, not how often anyone asked.'
+  themselves Romans, dated to a journey of 1532, or credited to Junimea in the 1860s. This paper studies
+  a set of 7 texts, from 1472–73 to 1805, that record a question about knowing the language. It quotes
+  each from an inspected scan or edition with page or folio, codes its remove from the speakers and the
+  interval between writing and first printing, and counts the set in a recorded run over a frozen table.
+  In this set, 5 texts give the question in Romanian words and 2 only in Latin, and 4 come from outsiders.
+  The earliest is Nicholas of Modruš''s Latin report that Vlachs meeting strangers ask whether they can
+  speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording in the set, survives in a recension
+  written after July 1570, which also explains Pop''s misdating of its author. Of the 7, 4 were first
+  printed at least 161 years after writing, and the earliest printing is the 1780 grammar, where the question
+  is a model sentence for learners. Costin''s text is usually dated 1686–91, against Giurescu''s 1673–74;
+  Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language these texts
+  had named since the 1470s. Learned writers recorded the question as evidence of Roman descent; asked
+  of strangers, it carried the speakers'' own general name for their language to outsiders, alongside
+  regional names such as *moldovenește*.'
 checks: 2026-11
+web_blurb: Știi românește?, "Do you know Romanian?", is often quoted as proof that Romanians always called
+  themselves Romans, and dated to a journey of 1532. The paper catalogues the seven early texts that record
+  the question, quoting each from an inspected scan, and dates when each was written and first printed.
+  The earliest is a Latin report written in 1472–73, and the first Romanian wording survives in a text
+  written after 1570, not in 1532. Four of the seven reached print more than 160 years after they were
+  written, and the earliest printing in the set is a model sentence in a grammar of 1780.

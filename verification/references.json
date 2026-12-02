@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "references_sha256": "e1239860fe7067de912ac1c5a9a17386e54d0b47d20d6dc0fa5465f0ad9642e8",
+  "references_sha256": "f5f94c6e80b8b98cb9a8dfd9b74e3de9fb9bceddfa5f32af0d71e92aca5417ca",
   "bibliography_inputs": {
-    "references.yaml": "e1239860fe7067de912ac1c5a9a17386e54d0b47d20d6dc0fa5465f0ad9642e8"
+    "references.yaml": "f5f94c6e80b8b98cb9a8dfd9b74e3de9fb9bceddfa5f32af0d71e92aca5417ca"
   },
   "entries": [
     {
@@ -11,7 +11,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:34.272781+00:00",
+      "fetched_at": "2026-12-02T19:36:55.593858+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -45,9 +45,31 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:35.577990+00:00",
+      "fetched_at": "2026-12-02T19:36:56.152491+00:00",
       "record_sha256": null,
-      "suggestions": [],
+      "suggestions": [
+        {
+          "DOI": "10.2307/j.ctv11qdv87.6",
+          "title": [
+            "Two Ill-Fated Rulers on the Christian-Ottoman Borderline:"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1117/12.633033",
+          "title": [
+            "Time- and wavelength-resolved autofluorescence detection by multi-dimensional TCSPC"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1016/j.hydromet.2005.06.005",
+          "title": [
+            "Gold recovery from chloride solutions with XAD-7: Competitive adsorption of Fe(III) and Te(IV)"
+          ],
+          "registry": "Crossref"
+        }
+      ],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -105,7 +127,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-02T18:14:36.361513+00:00",
+      "fetched_at": "2026-12-02T19:36:56.904866+00:00",
       "record_sha256": "4946dbec03159f86a95ff96acf2e1c10070d8e6eab84dd47a42f66239ab9bc00",
       "suggestions": [],
       "message": "identity matches"
@@ -116,7 +138,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:36.854137+00:00",
+      "fetched_at": "2026-12-02T19:36:57.399400+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -150,9 +172,31 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:37.830636+00:00",
+      "fetched_at": "2026-12-02T19:36:57.821867+00:00",
       "record_sha256": null,
-      "suggestions": [],
+      "suggestions": [
+        {
+          "DOI": "10.1017/cbo9781139175630.016",
+          "title": [
+            "RELAZIONE DI ROMA DI MATTEO DANDOLO 1551 (1)"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1017/cbo9781139175586.004",
+          "title": [
+            "RELAZIONE DI FRANCIA DI MATTEO DANDOLO RITORNATO AMBASCIATORE DA QUELLA CORTE IL 20 AGOSTO 1542 (1)"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1017/cbo9781139175562.006",
+          "title": [
+            "RELAZIONE DI FRANCIA DELL AMBASCIATORE MATTEO DANDOLO LETTA IN SENATO IL DI 17 DECEMBRE 1547"
+          ],
+          "registry": "Crossref"
+        }
+      ],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -162,7 +206,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:38.262029+00:00",
+      "fetched_at": "2026-12-02T19:36:58.290832+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -196,31 +240,9 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:38.995936+00:00",
+      "fetched_at": "2026-12-02T19:36:59.928744+00:00",
       "record_sha256": null,
-      "suggestions": [
-        {
-          "DOI": "10.1163/9789004606203_006",
-          "title": [
-            "Rhetoricorum ad C. Herennium Liber Tertius. Caput I."
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.1515/9783112665404-005",
-          "title": [
-            "LIBER TERTIUS"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.1515/9783110963779.1",
-          "title": [
-            "DE ORIGINE ET SITV GERMANORVM LIBER"
-          ],
-          "registry": "Crossref"
-        }
-      ],
+      "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -230,7 +252,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:39.482371+00:00",
+      "fetched_at": "2026-12-02T19:37:00.680151+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -259,14 +281,174 @@
       "unverified_reason": "no_doi"
     },
     {
-      "id": "armbruster1972",
+      "id": "armbruster2012",
       "doi": null,
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:40.674789+00:00",
+      "fetched_at": "2026-12-02T19:37:01.535555+00:00",
       "record_sha256": null,
-      "suggestions": [],
+      "suggestions": [
+        {
+          "DOI": "10.1515/9783112419243-014",
+          "title": [
+            "Adolf Armbruster — Romanitatea Românilor. Istoria unei idei"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1086/241231",
+          "title": [
+            "<i>Romanitatea Românilor: Istoria unei idei</i>. Adolf Armbruster"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/40126373",
+          "title": [
+            "Istoria unei secunde"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "kovachich1798",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T19:37:02.705060+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.31826/9781463220754-034",
+          "title": [
+            "Le P. Beccari S. J., Rerum aethiopicarum Scriptores occidentales inediti a saeculo XVI ad XIX: t. III et IV"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1163/2451-9537_cmrii_com_26425",
+          "title": [
+            "Rerum Hungaricarum libri XX"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1017/s0035869x00036583",
+          "title": [
+            "Rerum Æthiopicarum Scriptores Occidentales Inediti a sæculo XVI ad XIX curante C. Beccari, S.J. Vol. ii. P. Petri Paez, S.J. <i>Historia Æthiopiæ, i et ii</i>. (Rome: Luigi, 1905.)"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "veress1914",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T19:37:03.893809+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1017/cbo9781139176712.004",
+          "title": [
+            "Acta dominorum Latinorum in partibus Orientis, epistolae Graecorum ad principes Occidentis et acta privata"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1163/9789004668522_024",
+          "title": [
+            "Epistolae Heracliti"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1086/348396",
+          "title": [
+            "<i>Epistolae et epistolae ad eum datae, quas cum proemio ac notis germanice scriptis</i>. Nicolai Stenonis , Gustav Scherz , Joanne Raeder"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "holban1968",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T19:37:04.664165+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.5682/9786062814908",
+          "title": [
+            "Petru Emanoil Efesiu si importanta operei sale pentru muzica bisericeasca de traditie bizantina din Tarile Romane"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/1873032",
+          "title": [
+            "Tarile Romane in contextul politic international (1621-1672)"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/1867326",
+          "title": [
+            "Traditia politica bizantina in tarile romane in secolele XVI-XVIII"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "panaitescu1958",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T19:37:05.306697+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.31261/flpi.2020.02.12",
+          "title": [
+            "Miron Costin – cronista e poeta",
+            "Miron Costin – Chronicler and Poet",
+            "Miron Costin – cronista e poeta [Miron Costin – kronikarz i poeta]"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.51391/trva.2021.10.15.",
+          "title": [
+            "Miron Costin și epoca în care a trăit"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.59295/spd2024u.21",
+          "title": [
+            "European openings in the works of Miron Costin"
+          ],
+          "registry": "Crossref"
+        }
+      ],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -323,7 +505,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-02T18:14:41.318768+00:00",
+      "fetched_at": "2026-12-02T19:37:05.921356+00:00",
       "record_sha256": "a808b0718f9c2f4d98768adbceb2e9cbe6e741f21354ecdffcfb8d195e20a66a",
       "suggestions": [],
       "message": "identity matches"
@@ -334,7 +516,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:41.821306+00:00",
+      "fetched_at": "2026-12-02T19:37:06.399500+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -368,7 +550,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:42.883675+00:00",
+      "fetched_at": "2026-12-02T19:37:08.109340+00:00",
       "record_sha256": null,
       "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
@@ -380,7 +562,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:43.494278+00:00",
+      "fetched_at": "2026-12-02T19:37:08.603833+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -414,7 +596,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:44.198710+00:00",
+      "fetched_at": "2026-12-02T19:37:09.044649+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -448,31 +630,9 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:44.823979+00:00",
+      "fetched_at": "2026-12-02T19:37:10.292285+00:00",
       "record_sha256": null,
-      "suggestions": [
-        {
-          "DOI": "10.1163/9789004525863-cp093518",
-          "title": [
-            "ELEMENTA SYRIACAE LINGUAE PRIMA"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.1163/9789004525863-cpo-a0854eleme",
-          "title": [
-            "ELEMENTA SYRIACAE LINGUAE PRIMA"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.1163/9789004525863_cpo_cp093518",
-          "title": [
-            "ELEMENTA SYRIACAE LINGUAE PRIMA"
-          ],
-          "registry": "Crossref"
-        }
-      ],
+      "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -482,7 +642,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:45.556430+00:00",
+      "fetched_at": "2026-12-02T19:37:11.118571+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -493,16 +653,16 @@
           "registry": "Crossref"
         },
         {
-          "DOI": "10.1163/9789004598119",
+          "DOI": "10.1163/9789004598119_031",
           "title": [
-            "Etymologicum Linguae Graecae, sive Observationes ad singulas verborum nominumque stirpes, secundum ordinem lexici compilati olim a Joanne Scapula"
+            "In Bibliopolio paddenburg et filii, praeter hunc librum habentur et feqq."
           ],
           "registry": "Crossref"
         },
         {
-          "DOI": "10.1163/9789004598119_031",
+          "DOI": "10.1163/9789004598119",
           "title": [
-            "In Bibliopolio paddenburg et filii, praeter hunc librum habentur et feqq."
+            "Etymologicum Linguae Graecae, sive Observationes ad singulas verborum nominumque stirpes, secundum ordinem lexici compilati olim a Joanne Scapula"
           ],
           "registry": "Crossref"
         }
@@ -516,31 +676,9 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:46.079931+00:00",
+      "fetched_at": "2026-12-02T19:37:12.240397+00:00",
       "record_sha256": null,
-      "suggestions": [
-        {
-          "DOI": "10.35923/qr.10.01.28",
-          "title": [
-            "Names of countries and nations in linguistic normative works of Scoala Ardeleana"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.17684/i2a31ro",
-          "title": [
-            "Ion Budai-Deleanu, Opere. Țiganiada. Trei viteji. Scrieri lingvistice. Scrieri istorice. Traduceri, ediție îngrijită, cronologie, note și comentarii, glosar și repere critice de Gh. Chivu și Eugen Pavel, studiu introductiv de E. Simion, Academia Română, Editura Fundației Naționale pentru Știință și Artă, București, 2011, 1354 p."
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.17684/i2a31en",
-          "title": [
-            "Ion Budai-Deleanu, Opere. Țiganiada. Trei viteji. Scrieri lingvistice. Scrieri istorice. Traduceri, ediție îngrijită, cronologie, note și comentarii, glosar și repere critice de Gh. Chivu și Eugen Pavel, studiu introductiv de E. Simion, Academia Română, Editura Fundației Naționale pentru Știință și Artă, București, 2011, 1354 p."
-          ],
-          "registry": "Crossref"
-        }
-      ],
+      "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -550,9 +688,31 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:47.347053+00:00",
+      "fetched_at": "2026-12-02T19:37:12.965407+00:00",
       "record_sha256": null,
-      "suggestions": [],
+      "suggestions": [
+        {
+          "DOI": "10.1515/9783110826593-029",
+          "title": [
+            "Erster Teil: Bestandteile des Landes"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/1769795",
+          "title": [
+            "Deutsche Dramentheorien. Beitrage zu Einer Historischen Poetik Des Dramas in Deutschland"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9783110826593-013",
+          "title": [
+            "Erster Abschnitt: Die Altmark"
+          ],
+          "registry": "Crossref"
+        }
+      ],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -562,7 +722,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-02T18:14:48.100234+00:00",
+      "fetched_at": "2026-12-02T19:37:13.625992+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -645,7 +805,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-02T18:14:48.772394+00:00",
+      "fetched_at": "2026-12-02T19:37:14.260291+00:00",
       "record_sha256": "33f7abdf4715643cedd04011d41642ef62eb42171e8ae479df07ae91ae7a0d19",
       "suggestions": [],
       "message": "identity matches"
@@ -688,12 +848,12 @@
           "match": true
         },
         "volume": {
-          "reference": "5",
+          "reference": null,
           "registry": "medieval worlds",
           "match": false
         },
         "issue": {
-          "reference": null,
+          "reference": "5",
           "registry": "Volume 5. 2017",
           "match": false
         },
@@ -704,10 +864,44 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-02T18:14:49.392620+00:00",
+      "fetched_at": "2026-12-02T19:37:14.986522+00:00",
       "record_sha256": "4d1d7e7e948002c2c73e8088913d473ddc1a21fc9cd810c5ffe2451beef80fec",
       "suggestions": [],
       "message": "different fields: volume, issue"
+    },
+    {
+      "id": "cartojan1980",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T19:37:15.407349+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.2307/2908120",
+          "title": [
+            "Explorari in Istoria Literaturii Romane."
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/40135394",
+          "title": [
+            "Istoria literaturii române: Studii"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/40123626",
+          "title": [
+            "Istoria literaturii române. II"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
     }
   ]
 }

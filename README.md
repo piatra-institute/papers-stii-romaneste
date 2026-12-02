@@ -1,6 +1,6 @@
-# Știi românește?: Early Witnesses to a Question and a Name
+# Știi românește?: Early Witnesses to a Language Question
 
-A dated and located catalogue of the early witnesses to the Romanian question *Știi românește?* ("Do you know Romanian?") and to the self-name *rumân/român*, from Nicholas of Modruš about 1473 to Andreas Wolf's book of 1805, with Junimea's 1866 orthography pamphlet as endpoint. Each witness is quoted from an inspected scan or edition, with its remove from the speakers and the dates of writing and first printing; a recorded run counts the witnesses from a frozen table.
+A dated and located catalogue of the seven early texts that record the Romanian question *Știi românește?* ("Do you know Romanian?"), from Nicholas of Modruš in 1472-73 to Andreas Wolf's book of 1805, read against Junimea's 1866 orthography pamphlet. Each witness is quoted from an inspected scan or edition, with its remove from the speakers and the interval between writing and first printing; a recorded run counts the set from a frozen table and reports the gaps as bounds.
 
 [Read the paper](https://piatra.institute/papers/stii-romaneste.pdf)
 

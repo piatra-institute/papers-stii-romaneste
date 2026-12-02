@@ -5,10 +5,13 @@
       given: Vasile
   title: Mărturii despre latinitatea noastră la umaniști italieni
   container-title: Cugetul Românesc
+  volume: '2'
+  issue: 4-5
   issued:
     date-parts:
       - [1923]
   page: 369-370
+  URL: https://pdf.bjt.ro/data/Cugetul_Romanesc_1922-1968/Cugetul_Romanesc_1923-Nr4-5_33.103.pdf
   language: ro
 - id: manea2005
   type: article-journal
@@ -17,7 +20,8 @@
       given: Castilia
   title: Biskup Nikola Modruški o vlaškom knezu Vladu III. Drakuli-Ţepeşu te o podrijetlu i jeziku Rumunja
   container-title: Povijesni prilozi
-  volume: '28'
+  volume: '24'
+  issue: '28'
   issued:
     date-parts:
       - [2005]
@@ -38,7 +42,7 @@
       - [2019]
   DOI: 10.1017/rqx.2019.2
 - id: dellavalle1857
-  type: chapter
+  type: article-journal
   author:
     - family: Della Valle
       given: Francesco
@@ -48,6 +52,7 @@
     - family: Nagy
       given: Iván
   volume: '3'
+  page: 13-60
   publisher-place: Pest
   issued:
     date-parts:
@@ -115,17 +120,72 @@
     date-parts:
       - [2000]
   URL: http://dspace.bcucluj.ro/handle/123456789/48176
-- id: armbruster1972
+- id: armbruster2012
   type: book
   author:
     - family: Armbruster
       given: Adolf
   title: 'Romanitatea românilor: istoria unei idei'
-  publisher: Editura Academiei Republicii Socialiste România
+  edition: 2nd, revised
+  publisher: Editura Enciclopedică
   publisher-place: Bucharest
   issued:
     date-parts:
+      - [2012]
+  original-date:
+    date-parts:
       - [1972]
+  language: ro
+- id: kovachich1798
+  type: book
+  editor:
+    - family: Kovachich
+      given: Martinus Georgius
+  title: Scriptores rerum Hungaricarum minores hactenus inediti
+  volume: '2'
+  publisher: Typis Regiae Universitatis
+  publisher-place: Buda
+  issued:
+    date-parts:
+      - [1798]
+  URL: https://archive.org/details/bub_gb_LvtBAAAAYAAJ
+  language: la
+- id: veress1914
+  type: book
+  editor:
+    - family: Veress
+      given: Andreas
+  title: Acta et epistolae relationum Transylvaniae Hungariaeque cum Moldavia et Valachia. Vol. 1, 1468-1540
+  collection-title: Fontes rerum Transylvanicarum
+  publisher-place: Budapest
+  issued:
+    date-parts:
+      - [1914]
+  URL: https://archive.org/details/actaetepistolaer01vereuoft
+  language: la
+- id: holban1968
+  type: book
+  editor:
+    - family: Holban
+      given: Maria
+  title: Călători străini despre Țările Române. Vol. 1
+  publisher: Editura Științifică
+  publisher-place: Bucharest
+  issued:
+    date-parts:
+      - [1968]
+  language: ro
+- id: panaitescu1958
+  type: book
+  title: 'Miron Costin: Opere'
+  editor:
+    - family: Panaitescu
+      given: P. P.
+  publisher: Editura de Stat pentru Literatură și Artă
+  publisher-place: Bucharest
+  issued:
+    date-parts:
+      - [1958]
   language: ro
 - id: boia2001
   type: book
@@ -160,10 +220,7 @@
   language: fr
 - id: giurescu1914
   type: book
-  author:
-    - family: Costin
-      given: Miron
-  title: De neamul Moldovenilor, din ce țară au eșit strămoșii lor
+  title: 'Miron Costin: De neamul Moldovenilor, din ce țară au eșit strămoșii lor'
   editor:
     - family: Giurescu
       given: Constantin
@@ -291,9 +348,22 @@
       given: Yannis
   title: Reinventing Roman Ethnicity in High and Late Medieval Byzantium
   container-title: Medieval Worlds
-  volume: '5'
+  issue: '5'
   page: 70-94
   issued:
     date-parts:
       - [2017]
   DOI: 10.1553/medievalworlds_no5_2017s70
+- id: cartojan1980
+  type: book
+  author:
+    - family: Cartojan
+      given: Nicolae
+  title: Istoria literaturii române vechi
+  publisher: Minerva
+  publisher-place: Bucharest
+  issued:
+    date-parts:
+      - [1980]
+  URL: https://archive.org/details/cartojan-n-istoria-literaturii-romane-vechi_202508
+  language: ro

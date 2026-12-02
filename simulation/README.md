@@ -1,6 +1,6 @@
 # Witness catalogue counts
 
-`data/witnesses.csv` is a hand-coded, frozen table of the witnesses discussed in the paper: who reports the question or the self-name, in what language, at what remove from the speaker, with the date range of the surviving text and the year of first printing where the sources inspected establish it. `run_all.py` counts witnesses by type and remove and computes the years between composition and first printing; it writes `output/results.json`.
+`data/witnesses.csv` is a hand-coded, frozen table of the seven texts in the paper that record the question about knowing the language: who reports it, in what language, at what remove from the speaker, the date of the surviving text as an interval (an empty bound is open), and the year of first printing. `run_all.py` counts the witnesses by type and remove and reports the years between writing and first printing as bounds; it writes `output/results.json`.
 
 Run: `uv run python run_all.py`. Tests: `uv run python -m unittest test_catalogue`.
 
