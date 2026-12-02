@@ -76,7 +76,7 @@ SPECS = [
     other("claim-statement", "interpretation", CLAIM,
           "Restates findings argued witness by witness: recension after July 1570 (Gullino; Della Valle pp. 13-14); Junimea's 1866 preface (Maiorescu); Nicholas's text in the 1470s. 'First' means first in the set."),
     other("prior-work", "interpretation", PRIOR,
-          "Positions the paper: Armbruster 2012 (p. 182 only), Holban 1968 (pp. 243-244, 317-318, 395 read), Pop 2000 (read in full), Manea-Grgin 2005 (read), Spoljaric 2019 (abstract), Boia 2001 (identity only). Pop's subject is the sixteenth century. 'One item' is a figure of speech for a single piece of evidence."),
+          "Positions the paper: Armbruster 2012 (p. 182 only, for the dating of Costin), Holban 1968 (pp. 243-244, 317-318, 395 read), Pop 2000 (read in full), Manea-Grgin 2005 (read), Spoljaric 2019 (abstract), Boia 2001 (identity only). Pop's subject is the sixteenth century. 'One item' is a figure of speech for a single piece of evidence."),
     other("def-witness", "definition", "A witness here is a text that records a question about knowing the language",
           "Inclusion criterion of the catalogue; self-name-only texts are context."),
     other("def-dates", "definition", "Each witness has up to three dates",

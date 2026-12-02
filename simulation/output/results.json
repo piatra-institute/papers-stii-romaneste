@@ -105,7 +105,7 @@
   "wolf_event_to_print_years": 25,
   "dellavalle_journey_to_recension_min_years": 38,
   "provenance": {
-    "data_sha256": "408c1e0e6be0ebd04206a2388b9d0ac72f11e5f3d4a9c9187464174cb460ed8a",
+    "data_sha256": "9b0f71c97f27c754752c0c96f058a4aea14bc2870c65d1e63c88e32449289442",
     "python": "3.14.3"
   }
 }
