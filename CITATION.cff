@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: 'Știi românește?: Early Witnesses to a Question and a Name'
+authors:
+- name: PIATRA Institute
+date-released: '2026-11-01'
+url: https://piatra.institute/papers/stii-romaneste.pdf
+repository-code: https://github.com/piatra-institute/papers-stii-romaneste
+abstract: '*Știi românește?*, "Do you know Romanian?", is quoted as proof that Romanians always called themselves Romans, dated to a journey of 1532, or credited to the nineteenth century. This paper asks who recorded the question and the self-name *rumân/român* before 1866, in what words, at what remove from the speakers, and when the records were written and printed. It catalogues the witnesses, quoting each with page or folio from an inspected scan or edition, and counts them from a frozen table in a recorded run. Of 9 early witnesses, 7 record the question; 5 give it in Romanian words and 2 only in Latin, and 4 of the 7 are outsiders. The earliest is Nicholas of Modruš''s Latin report of about 1473 that Vlachs meeting strangers ask whether they can speak Roman. Della Valle''s *sti Rominest''*, the first Romanian wording, survives in a recension written after July 1570. Of the 6 question witnesses with a dated first printing, 4 reached print at least a century after writing; the question first appeared in print in 1780, as a model sentence in a grammar. Costin''s work dates, on its editor''s argument, to 1673 to 1674; Cantemir''s was first printed in 1976; Junimea in 1866 sought an orthography for a language it already named. Humanists recorded the question as evidence of Roman descent; asked of strangers, it carried the speakers'' own name for their language to outsiders. The counts describe a chosen set of texts, not how often anyone asked.'
+preferred-citation:
+  type: article
+  title: 'Știi românește?: Early Witnesses to a Question and a Name'
+  authors:
+  - name: PIATRA Institute
+  date-published: '2026-11-01'
+  url: https://piatra.institute/papers/stii-romaneste.pdf
+  repository-code: https://github.com/piatra-institute/papers-stii-romaneste

@@ -1,0 +1,299 @@
+- id: bogrea1923
+  type: article-journal
+  author:
+    - family: Bogrea
+      given: Vasile
+  title: Mărturii despre latinitatea noastră la umaniști italieni
+  container-title: Cugetul Românesc
+  issued:
+    date-parts:
+      - [1923]
+  page: 369-370
+  language: ro
+- id: manea2005
+  type: article-journal
+  author:
+    - family: Manea-Grgin
+      given: Castilia
+  title: Biskup Nikola Modruški o vlaškom knezu Vladu III. Drakuli-Ţepeşu te o podrijetlu i jeziku Rumunja
+  container-title: Povijesni prilozi
+  volume: '28'
+  issued:
+    date-parts:
+      - [2005]
+  page: 107-133
+  language: hr
+- id: spoljaric2019
+  type: article-journal
+  author:
+    - family: Špoljarić
+      given: Luka
+  title: 'Nicholas of Modruš and His De Bellis Gothorum: Politics and National History in the Fifteenth-Century Adriatic'
+  container-title: Renaissance Quarterly
+  volume: '72'
+  issue: '2'
+  page: 457-491
+  issued:
+    date-parts:
+      - [2019]
+  DOI: 10.1017/rqx.2019.2
+- id: dellavalle1857
+  type: chapter
+  author:
+    - family: Della Valle
+      given: Francesco
+  title: Una breve narracione della grandezza, virtù, valore, et della infelice morte dell'Illmo Sigr Conte Alouise Gritti
+  container-title: Magyar Történelmi Tár
+  editor:
+    - family: Nagy
+      given: Iván
+  volume: '3'
+  publisher-place: Pest
+  issued:
+    date-parts:
+      - [1857]
+  language: it
+- id: gullino1986
+  type: entry-encyclopedia
+  author:
+    - family: Gullino
+      given: Giuseppe
+  title: Dandolo, Matteo
+  container-title: Dizionario Biografico degli Italiani
+  volume: '32'
+  publisher: Istituto della Enciclopedia Italiana
+  publisher-place: Rome
+  issued:
+    date-parts:
+      - [1986]
+  URL: https://www.treccani.it/enciclopedia/matteo-dandolo_(Dizionario-Biografico)/
+  language: it
+- id: vrancic1857
+  type: book
+  author:
+    - family: Verancsics
+      given: Antal
+  title: Verancsics Antal összes munkái. Első kötet
+  editor:
+    - family: Szalay
+      given: László
+  collection-title: Monumenta Hungariae Historica. Scriptores
+  collection-number: '2'
+  publisher: Eggenberger
+  publisher-place: Pest
+  issued:
+    date-parts:
+      - [1857]
+  language: hu
+- id: vrancic1944
+  type: book
+  author:
+    - family: Wrancius
+      given: Antonius
+  title: Expeditionis Solymani in Moldaviam et Transsylvaniam libri duo. De situ Transsylvaniae, Moldaviae et Transalpinae liber tertius
+  editor:
+    - family: Eperjessy
+      given: Colomannus
+  collection-title: Bibliotheca scriptorum medii recentisque aevorum
+  publisher: K. M. Egyetemi Nyomda
+  publisher-place: Budapest
+  issued:
+    date-parts:
+      - [1944]
+  language: la
+- id: pop2000
+  type: article-journal
+  author:
+    - family: Pop
+      given: Ioan-Aurel
+  title: Italian Authors and the Romanian Identity in the 16th Century
+  container-title: Revue roumaine d'histoire
+  volume: '39'
+  issue: 1-4
+  page: 39-49
+  issued:
+    date-parts:
+      - [2000]
+  URL: http://dspace.bcucluj.ro/handle/123456789/48176
+- id: armbruster1972
+  type: book
+  author:
+    - family: Armbruster
+      given: Adolf
+  title: 'Romanitatea românilor: istoria unei idei'
+  publisher: Editura Academiei Republicii Socialiste România
+  publisher-place: Bucharest
+  issued:
+    date-parts:
+      - [1972]
+  language: ro
+- id: boia2001
+  type: book
+  author:
+    - family: Boia
+      given: Lucian
+  title: History and Myth in Romanian Consciousness
+  publisher: Central European University Press
+  publisher-place: Budapest
+  issued:
+    date-parts:
+      - [2001]
+  DOI: 10.1515/9789633860045
+- id: picot1878
+  type: book
+  author:
+    - family: Ureche
+      given: Grigore
+  title: Chronique de Moldavie depuis le milieu du XIVe siècle jusqu'à l'an 1594
+  editor:
+    - family: Picot
+      given: Émile
+  translator:
+    - family: Picot
+      given: Émile
+  publisher: Ernest Leroux
+  publisher-place: Paris
+  issued:
+    date-parts:
+      - [1878]
+  URL: https://archive.org/details/bub_gb_H8oGAAAAQAAJ
+  language: fr
+- id: giurescu1914
+  type: book
+  author:
+    - family: Costin
+      given: Miron
+  title: De neamul Moldovenilor, din ce țară au eșit strămoșii lor
+  editor:
+    - family: Giurescu
+      given: Constantin
+  publisher: Atelierele Grafice Socec
+  publisher-place: Bucharest
+  issued:
+    date-parts:
+      - [1914]
+  language: ro
+- id: cantemir1976
+  type: article-journal
+  author:
+    - family: Cantemir
+      given: Dimitrie
+  title: Despre numele antice și de astăzi ale Moldovei (De antiquis et hodiernis Moldaviae nominibus), II
+  translator:
+    - family: Slușanschi
+      given: Dan
+  container-title: Manuscriptum
+  volume: '7'
+  issue: '3'
+  page: 12-28
+  issued:
+    date-parts:
+      - [1976]
+  language: ro
+- id: tarnauceanu2019
+  type: article-journal
+  author:
+    - family: Tărnăuceanu
+      given: Claudia
+  title: O ediție din Stephanus Byzantinus, sursă a lui Dimitrie Cantemir
+  container-title: Philologica Jassyensia
+  volume: '15'
+  issue: '1'
+  page: 151-156
+  issued:
+    date-parts:
+      - [2019]
+  language: ro
+- id: micu1780
+  type: book
+  author:
+    - family: Micu
+      given: Samuil
+    - family: Șincai
+      given: Gheorghe
+  title: Elementa linguae daco-romanae sive valachicae
+  publisher: Joseph von Kurzböck
+  publisher-place: Vienna
+  issued:
+    date-parts:
+      - [1780]
+  language: la
+- id: sincai1805
+  type: book
+  author:
+    - family: Șincai
+      given: Gheorghe
+  title: Elementa linguae daco-romanae sive valachicae, emendata, facilitata, et in meliorem ordinem redacta
+  publisher: Typis Regiae Universitatis Pestanae
+  publisher-place: Buda
+  issued:
+    date-parts:
+      - [1805]
+  URL: https://dspace.bcu-iasi.ro/handle/123456789/62826
+  language: la
+- id: pavel2018
+  type: book
+  editor:
+    - family: Pavel
+      given: Eugen
+  title: 'Școala Ardeleană. Vol. 2: Scrieri lingvistice, scrieri literare'
+  publisher: Editura Fundației Naționale pentru Știință și Artă
+  publisher-place: Bucharest
+  issued:
+    date-parts:
+      - [2018]
+  ISBN: 978-606-555-234-0
+  language: ro
+- id: wolf1805
+  type: book
+  author:
+    - family: Wolf
+      given: Andreas
+  title: Beiträge zu einer statistisch-historischen Beschreibung des Fürstenthums Moldau. Erster Theil
+  publisher: Martin Hochmeister
+  publisher-place: Hermannstadt
+  issued:
+    date-parts:
+      - [1805]
+  URL: https://dspace.bcu-iasi.ro/handle/123456789/62313
+  language: de
+- id: maiorescu1866
+  type: book
+  author:
+    - family: Maiorescu
+      given: Titu
+  title: Despre scrierea limbei rumăne
+  publisher: Edițiunea și Imprimeria Societății Junimea
+  publisher-place: Iași
+  issued:
+    date-parts:
+      - [1866]
+  URL: https://archive.org/details/desprescriereali00maio
+  language: ro
+- id: theodoropoulos2021
+  type: article-journal
+  author:
+    - family: Theodoropoulos
+      given: Panagiotis
+  title: 'Did the Byzantines call themselves Byzantines? Elements of Eastern Roman identity in the imperial discourse of the seventh century'
+  container-title: Byzantine and Modern Greek Studies
+  volume: '45'
+  issue: '1'
+  page: 25-41
+  issued:
+    date-parts:
+      - [2021]
+  DOI: 10.1017/byz.2020.28
+- id: stouraitis2017
+  type: article-journal
+  author:
+    - family: Stouraitis
+      given: Yannis
+  title: Reinventing Roman Ethnicity in High and Late Medieval Byzantium
+  container-title: Medieval Worlds
+  volume: '5'
+  page: 70-94
+  issued:
+    date-parts:
+      - [2017]
+  DOI: 10.1553/medievalworlds_no5_2017s70

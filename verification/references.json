@@ -1,0 +1,713 @@
+{
+  "schema": 1,
+  "references_sha256": "e1239860fe7067de912ac1c5a9a17386e54d0b47d20d6dc0fa5465f0ad9642e8",
+  "bibliography_inputs": {
+    "references.yaml": "e1239860fe7067de912ac1c5a9a17386e54d0b47d20d6dc0fa5465f0ad9642e8"
+  },
+  "entries": [
+    {
+      "id": "bogrea1923",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:34.272781+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.2139/ssrn.6751222",
+          "title": [
+            "La limitation de la liberté d’expression en ligne dans la jurisprudence de la Cour européenne des droits de l’homme"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.36253/bsgi-5039",
+          "title": [
+            "Due umanisti siciliani in Ispagna contemporanei del Colombo e le loro descrizioni della Spagna."
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.61789/rm.2024.02",
+          "title": [
+            "Proiecte artistice despre incluziune și diversitate la MNAC și MNHCV. O analiză din perspectiva studiilor despre dizabilitate"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "manea2005",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:35.577990+00:00",
+      "record_sha256": null,
+      "suggestions": [],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "spoljaric2019",
+      "doi": "10.1017/rqx.2019.2",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Nicholas of Modruš and His De Bellis Gothorum: Politics and National History in the Fifteenth-Century Adriatic",
+          "registry": [
+            "Nicholas of Modruš and His\n                    <i>De Bellis Gothorum</i>\n                    : Politics and National History in the Fifteenth-Century Adriatic"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "spoljaric",
+          "registry": "spoljaric",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2019
+          ],
+          "registry": [
+            2019,
+            2019,
+            2019
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Renaissance Quarterly",
+          "registry": [
+            "Renaissance Quarterly"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "72",
+          "registry": "72",
+          "match": true
+        },
+        "issue": {
+          "reference": "2",
+          "registry": "2",
+          "match": true
+        },
+        "page": {
+          "reference": "457-491",
+          "registry": "457-491",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-02T18:14:36.361513+00:00",
+      "record_sha256": "4946dbec03159f86a95ff96acf2e1c10070d8e6eab84dd47a42f66239ab9bc00",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "dellavalle1857",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:36.854137+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.47517/1916-000-009.010-007",
+          "title": [
+            "Gli Intermezzi Nella Festa Rinascimentale:, L’autorappresentazione Della Grandezza Della Corte E Della Personalità Del Principe"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1093/ww/9780199540884.013.u223783",
+          "title": [
+            "Ciano, Conte di Cortellazzo, Galeazzo, (18 March 1903–11 Jan. 1944), Cavaliere dell’ Ordine Supremo della SS Annunziata; Cav. di. Gran Croce dei SS Maurizio e Lazzaro, Cav. di Gran Croce della Corona d’Italia, Cav. di Gran Croce dell’ Ordine Coloniale della Stella d’Italia"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.36253/bsgi-3990",
+          "title": [
+            "Della grandezza della Terra secondo Leon Battista Alberti"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "gullino1986",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:37.830636+00:00",
+      "record_sha256": null,
+      "suggestions": [],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "vrancic1857",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:38.262029+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1556/080.2018.67.1.1",
+          "title": [
+            "Arckép és önarckép Verancsics Antal (1504–1573) és a művészetek"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.14232/phd.9777",
+          "title": [
+            "A testvér és a fiú árnyékában"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.17161/scn.1808.9954",
+          "title": [
+            "Review: Verancsics Faustus Dictionariuma a korabeli európai kontextusban (Dictionarium Fausta Vrančića u onodobnome europskome kontekstu)"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "vrancic1944",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:38.995936+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1163/9789004606203_006",
+          "title": [
+            "Rhetoricorum ad C. Herennium Liber Tertius. Caput I."
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9783112665404-005",
+          "title": [
+            "LIBER TERTIUS"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9783110963779.1",
+          "title": [
+            "DE ORIGINE ET SITV GERMANORVM LIBER"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "pop2000",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:39.482371+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1093/omo/9781561592630.013.90000382130",
+          "title": [
+            "16th century Italian madrigal"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.25136/2409-8698.2023.9.43777",
+          "title": [
+            "Features of the functioning of the article in comedies of Italian authors of the 16th century"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1163/9789004455030_009",
+          "title": [
+            "Too Late? Recent Developments in Romanian Cinema"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "armbruster1972",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:40.674789+00:00",
+      "record_sha256": null,
+      "suggestions": [],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "boia2001",
+      "doi": "10.1515/9789633860045",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "History and Myth in Romanian Consciousness",
+          "registry": [
+            "History and Myth in Romanian Consciousness"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "boia",
+          "registry": "boia",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2001
+          ],
+          "registry": [
+            2001,
+            2001,
+            2001,
+            2022
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": [],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-02T18:14:41.318768+00:00",
+      "record_sha256": "a808b0718f9c2f4d98768adbceb2e9cbe6e741f21354ecdffcfb8d195e20a66a",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "picot1878",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:41.821306+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.4000/acrh.6165",
+          "title": [
+            "Migrations et mutations identitaires dans l'Europe du Sud-Est (vues de Valachie et de Moldavie, XIVe-XVIIe siècles)"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.4000/hispanismes.8643",
+          "title": [
+            "Ferrán Sánchez de Valladolid et le molinismo : la représentation du pouvoir dans la Chronique de trois rois et la Chronique d’Alphonse XI (milieu XIVe siècle)"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.3406/rjuiv.1923.5420",
+          "title": [
+            "Histoire des Juifs d'Alsace et particulièrement de Strasbourg depuis le milieu du XIIIe jusqu'à la fin du XIVe siècle"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "giurescu1914",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:42.883675+00:00",
+      "record_sha256": null,
+      "suggestions": [],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "cantemir1976",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:43.494278+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.17684/i5a68ro",
+          "title": [
+            "Note despre numele proprii în traducerile românești din secolul al XVIII-lea ale Vieții lui Petru (de Antonio Catiforo)"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.52846/scol.2024.1-2.08",
+          "title": [
+            "Nume de familie derivate din numele anotimpurilor, ale lunilor și ale  zilelor"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.55201/ezdd8994",
+          "title": [
+            "Anotimpuri ale mortii. Date despre o metoda arheologico-astronomica pentru studierea riturilor funerare antice / Seasons of Death. Towards an Archaeological-Astronomical Method for Studying Ancient Burial Rites"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "tarnauceanu2019",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:44.198710+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.59277/scl.2023.2.12",
+          "title": [
+            "Procedee retorice în Divanul lui Dimitrie Cantemir"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.35923/qr.10.01.09",
+          "title": [
+            "Expressions of Interculturality in Dimitrie Cantemir’s Work"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.59277/stcl.53.54.03",
+          "title": [
+            "Scrisoarea lui Dimitrie Cantemir către Ieremia Cacavelas: o încercare în filosofia cunoaşterii"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "micu1780",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:44.823979+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1163/9789004525863-cp093518",
+          "title": [
+            "ELEMENTA SYRIACAE LINGUAE PRIMA"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1163/9789004525863-cpo-a0854eleme",
+          "title": [
+            "ELEMENTA SYRIACAE LINGUAE PRIMA"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1163/9789004525863_cpo_cp093518",
+          "title": [
+            "ELEMENTA SYRIACAE LINGUAE PRIMA"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "sincai1805",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:45.556430+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1163/9789004598119_004",
+          "title": [
+            "Prolegomena ad Etymologicum Linguae Graecae."
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1163/9789004598119",
+          "title": [
+            "Etymologicum Linguae Graecae, sive Observationes ad singulas verborum nominumque stirpes, secundum ordinem lexici compilati olim a Joanne Scapula"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1163/9789004598119_031",
+          "title": [
+            "In Bibliopolio paddenburg et filii, praeter hunc librum habentur et feqq."
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "pavel2018",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:46.079931+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.35923/qr.10.01.28",
+          "title": [
+            "Names of countries and nations in linguistic normative works of Scoala Ardeleana"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.17684/i2a31ro",
+          "title": [
+            "Ion Budai-Deleanu, Opere. Țiganiada. Trei viteji. Scrieri lingvistice. Scrieri istorice. Traduceri, ediție îngrijită, cronologie, note și comentarii, glosar și repere critice de Gh. Chivu și Eugen Pavel, studiu introductiv de E. Simion, Academia Română, Editura Fundației Naționale pentru Știință și Artă, București, 2011, 1354 p."
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.17684/i2a31en",
+          "title": [
+            "Ion Budai-Deleanu, Opere. Țiganiada. Trei viteji. Scrieri lingvistice. Scrieri istorice. Traduceri, ediție îngrijită, cronologie, note și comentarii, glosar și repere critice de Gh. Chivu și Eugen Pavel, studiu introductiv de E. Simion, Academia Română, Editura Fundației Naționale pentru Știință și Artă, București, 2011, 1354 p."
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "wolf1805",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:47.347053+00:00",
+      "record_sha256": null,
+      "suggestions": [],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "maiorescu1866",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-02T18:14:48.100234+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.62610/rjor.2025.1.17.67",
+          "title": [
+            "COMPARATIVE EVALUATION OF NOVEL DENTAL MATERIALS UNDER CORROSIVE ATTACK BY ARTIFICIAL SALIVA IMMERSION"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1201/9781315098425",
+          "title": [
+            "Quality Management in Construction Projects"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.25122/jml-2025-0130",
+          "title": [
+            "Electrochemical corrosion behavior of cast and SLM Co-Cr dental alloys in artificial saliva with variable pH"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "theodoropoulos2021",
+      "doi": "10.1017/byz.2020.28",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Did the Byzantines call themselves Byzantines? Elements of Eastern Roman identity in the imperial discourse of the seventh century",
+          "registry": [
+            "Did the Byzantines call themselves Byzantines? Elements of Eastern Roman identity in the imperial discourse of the seventh century"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "theodoropoulos",
+          "registry": "theodoropoulos",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2021
+          ],
+          "registry": [
+            2021,
+            2021,
+            2021,
+            2021
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Byzantine and Modern Greek Studies",
+          "registry": [
+            "Byzantine and Modern Greek Studies"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "45",
+          "registry": "45",
+          "match": true
+        },
+        "issue": {
+          "reference": "1",
+          "registry": "1",
+          "match": true
+        },
+        "page": {
+          "reference": "25-41",
+          "registry": "25-41",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-02T18:14:48.772394+00:00",
+      "record_sha256": "33f7abdf4715643cedd04011d41642ef62eb42171e8ae479df07ae91ae7a0d19",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "stouraitis2017",
+      "doi": "10.1553/medievalworlds_no5_2017s70",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "Reinventing Roman Ethnicity in High and Late Medieval Byzantium",
+          "registry": [
+            "Reinventing Roman Ethnicity in High and Late Medieval Byzantium"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "stouraitis",
+          "registry": "stouraitis",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2017
+          ],
+          "registry": [
+            2017,
+            2017,
+            2017
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Medieval Worlds",
+          "registry": [
+            "Medieval Worlds"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "5",
+          "registry": "medieval worlds",
+          "match": false
+        },
+        "issue": {
+          "reference": null,
+          "registry": "Volume 5. 2017",
+          "match": false
+        },
+        "page": {
+          "reference": "70-94",
+          "registry": "70-94",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-02T18:14:49.392620+00:00",
+      "record_sha256": "4d1d7e7e948002c2c73e8088913d473ddc1a21fc9cd810c5ffe2451beef80fec",
+      "suggestions": [],
+      "message": "different fields: volume, issue"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "n_rows": 10,
+  "n_early_witnesses": 9,
+  "question": {
+    "n": 7,
+    "in_romanian_words": 5,
+    "latin_only": 2,
+    "insiders": 3,
+    "outsiders": 4,
+    "by_remove": {
+      "constructed": 1,
+      "heard": 1,
+      "reported": 5
+    }
+  },
+  "self_name": {
+    "n": 5
+  },
+  "by_remove": {
+    "constructed": 1,
+    "copied": 1,
+    "heard": 1,
+    "reported": 6
+  },
+  "by_report_language": {
+    "German": 1,
+    "Italian": 1,
+    "Latin": 4,
+    "Romanian": 3
+  },
+  "print_gap_years": {
+    "cantemir": 260,
+    "costin": 178,
+    "dellavalle": 287,
+    "elementa": 0,
+    "nicholas": 442,
+    "ureche": 195,
+    "wolf": 0
+  },
+  "question_print_gap": {
+    "n_dated": 6,
+    "n_undated": 1,
+    "n_at_least_century": 4,
+    "n_printed_at_composition": 2,
+    "max_years": 442,
+    "earliest_print_year": 1780
+  },
+  "wolf_event_to_print_years": 25,
+  "dellavalle_journey_to_surviving_recension_min_years": 38,
+  "provenance": {
+    "data_sha256": "8268b423a568b0bbb372386db8dd51601e2114b7e2e39ad60903cc86ec431fc2",
+    "python": "3.14.3"
+  }
+}
